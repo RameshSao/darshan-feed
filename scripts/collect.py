@@ -121,15 +121,17 @@ def live_now(channel_id: str) -> dict | None:
     upcoming stream.
     """
     html = fetch(LIVE_PAGE.format(channel_id)).decode("utf-8", "ignore")
-    marker = "ytInitialPlayerResponse = "
-    i = html.find(marker)
+    # The player data sits in different scripts depending on the page variant
+    # (servers abroad get a lighter page), so look for videoDetails anywhere.
     details = {}
-    if i >= 0:
+    for m in re.finditer(r'"videoDetails":\s*\{', html):
         try:
-            player, _ = json.JSONDecoder().raw_decode(html[i + len(marker):])
-            details = player.get("videoDetails") or {}
+            obj, _ = json.JSONDecoder().raw_decode(html[m.end() - 1:])
         except ValueError:
-            pass
+            continue
+        if obj.get("videoId"):
+            details = obj
+            break
     vid = details.get("videoId", "")
     live = (details.get("isLive") is True and not details.get("isUpcoming")
             and details.get("channelId") in (None, channel_id)
@@ -137,7 +139,9 @@ def live_now(channel_id: str) -> dict | None:
     if "--debug-live" in sys.argv:
         print(f"    live? {channel_id}: player={'yes' if details else 'no'} "
               f"isLive={details.get('isLive')} upcoming={details.get('isUpcoming')} "
-              f"-> {'LIVE ' + vid if live else 'no'}", file=sys.stderr)
+              f"-> {'LIVE ' + vid if live else 'no'} "
+              f"[{len(html)}b, isLive:true x{html.count(chr(34) + 'isLive' + chr(34) + ':true')}, "
+              f"videoId x{html.count(chr(34) + 'videoId' + chr(34))}]", file=sys.stderr)
     if not live:
         return None
     return {"video_id": vid, "title": str(details.get("title", ""))[:160]}
