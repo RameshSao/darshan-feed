@@ -19,7 +19,6 @@ import sys
 import time
 import urllib.request
 import xml.etree.ElementTree as ET
-from html import unescape
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -117,23 +116,31 @@ def parse_feed(xml: bytes) -> list[dict]:
 def live_now(channel_id: str) -> dict | None:
     """The channel's current live stream, or None.
 
-    youtube.com/channel/<id>/live points at the running stream when there is one
-    (canonical watch URL and "isLive":true); otherwise it shows the channel page
-    or an upcoming stream.
+    youtube.com/channel/<id>/live carries the player data of the running stream
+    when there is one (videoDetails.isLive); otherwise the channel page or an
+    upcoming stream.
     """
     html = fetch(LIVE_PAGE.format(channel_id)).decode("utf-8", "ignore")
-    m = re.search(r'<link rel="canonical" href="https://www\.youtube\.com/watch\?v=([A-Za-z0-9_-]{11})"', html)
-    if not m or '"isLive":true' not in html or '"isUpcoming":true' in html:
-        if "--debug-live" in sys.argv:
-            canon = re.search(r'<link rel="canonical" href="([^"]+)"', html)
-            title = re.search(r"<title>([^<]*)</title>", html)
-            print(f"    live? {channel_id}: {len(html)} bytes, canonical="
-                  f"{canon.group(1) if canon else None}, title={title.group(1)[:60] if title else None}, "
-                  f"isLive={'\"isLive\":true' in html}", file=sys.stderr)
+    marker = "ytInitialPlayerResponse = "
+    i = html.find(marker)
+    details = {}
+    if i >= 0:
+        try:
+            player, _ = json.JSONDecoder().raw_decode(html[i + len(marker):])
+            details = player.get("videoDetails") or {}
+        except ValueError:
+            pass
+    vid = details.get("videoId", "")
+    live = (details.get("isLive") is True and not details.get("isUpcoming")
+            and details.get("channelId") in (None, channel_id)
+            and re.fullmatch(r"[A-Za-z0-9_-]{11}", vid or ""))
+    if "--debug-live" in sys.argv:
+        print(f"    live? {channel_id}: player={'yes' if details else 'no'} "
+              f"isLive={details.get('isLive')} upcoming={details.get('isUpcoming')} "
+              f"-> {'LIVE ' + vid if live else 'no'}", file=sys.stderr)
+    if not live:
         return None
-    title = re.search(r'<meta name="title" content="([^"]*)"', html)
-    return {"video_id": m.group(1),
-            "title": unescape(title.group(1))[:160] if title else ""}
+    return {"video_id": vid, "title": str(details.get("title", ""))[:160]}
 
 
 def is_darshan(title: str) -> bool:
