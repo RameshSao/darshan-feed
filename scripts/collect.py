@@ -19,13 +19,16 @@ import sys
 import time
 import urllib.request
 import xml.etree.ElementTree as ET
+from html import unescape
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 TEMPLES = ROOT / "data" / "temples.json"
+TIMINGS = ROOT / "data" / "timings.json"
 OUT = ROOT / "data" / "darshan.json"
 
 FEED = "https://www.youtube.com/feeds/videos.xml?channel_id={}"
+LIVE_PAGE = "https://www.youtube.com/channel/{}/live"
 NS = {
     "a": "http://www.w3.org/2005/Atom",
     "yt": "http://www.youtube.com/xml/schemas/2015",
@@ -103,6 +106,22 @@ def parse_feed(xml: bytes) -> list[dict]:
     return videos
 
 
+def live_now(channel_id: str) -> dict | None:
+    """The channel's current live stream, or None.
+
+    youtube.com/channel/<id>/live points at the running stream when there is one
+    (canonical watch URL and "isLive":true); otherwise it shows the channel page
+    or an upcoming stream.
+    """
+    html = fetch(LIVE_PAGE.format(channel_id)).decode("utf-8", "ignore")
+    m = re.search(r'<link rel="canonical" href="https://www\.youtube\.com/watch\?v=([A-Za-z0-9_-]{11})"', html)
+    if not m or '"isLive":true' not in html or '"isUpcoming":true' in html:
+        return None
+    title = re.search(r'<meta name="title" content="([^"]*)"', html)
+    return {"video_id": m.group(1),
+            "title": unescape(title.group(1))[:160] if title else ""}
+
+
 def is_darshan(title: str) -> bool:
     return bool(DARSHAN.search(title)) and not NOT_DARSHAN.search(title)
 
@@ -133,6 +152,8 @@ def load_previous() -> dict:
 def main() -> int:
     check_only = "--check" in sys.argv
     registry = json.loads(TEMPLES.read_text(encoding="utf-8"))
+    timings = (json.loads(TIMINGS.read_text(encoding="utf-8")).get("temples", {})
+               if TIMINGS.exists() else {})
     previous = load_previous()
     now = dt.datetime.now(dt.timezone.utc)
 
@@ -154,11 +175,18 @@ def main() -> int:
             # Keep yesterday's picture; it is no longer "today".
             out["today"] = None
             out["latest"] = prev.get("latest") or prev.get("today")
+        try:
+            out["live"] = live_now(cid)
+        except Exception as exc:
+            print(f"  ! {t['id']} live check: {exc}", file=sys.stderr)
+            out["live"] = None
+        out["timings"] = timings.get(t["id"])
         temples.append(out)
         time.sleep(0.4)  # be polite to YouTube
 
     with_today = sum(1 for t in temples if t["today"])
-    print(f"{len(temples)} temples, {with_today} with today's darshan, "
+    live = sum(1 for t in temples if t["live"])
+    print(f"{len(temples)} temples, {with_today} with today's darshan, {live} live now, "
           f"{len(failed)} failed{': ' + ', '.join(failed) if failed else ''}")
 
     if len(failed) > len(temples) // 2:
@@ -167,13 +195,15 @@ def main() -> int:
     if check_only:
         for t in temples:
             v = t["today"] or t["latest"]
-            mark = "TODAY " if t["today"] else ("old   " if v else "none  ")
+            mark = "LIVE  " if t["live"] else "TODAY " if t["today"] else ("old   " if v else "none  ")
             print(f"  {mark}{t['id']:22} {v['title'][:60] if v else ''}")
         return 0
 
     feed = {
         "schema": 1,
         "generated_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
+        # "live" is only true around this time; the app hides it once it is old.
+        "live_checked_at": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "categories": registry["categories"],
         "regions": registry["regions"],
         "temples": temples,
