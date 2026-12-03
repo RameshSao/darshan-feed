@@ -136,6 +136,13 @@ def live_now(channel_id: str) -> dict | None:
     live = (details.get("isLive") is True and not details.get("isUpcoming")
             and details.get("channelId") in (None, channel_id)
             and re.fullmatch(r"[A-Za-z0-9_-]{11}", vid or ""))
+    if "--debug-live" in sys.argv and not details:
+        k = html.find('"isLive":true')
+        ps = re.search(r'"playabilityStatus":\{"status":"([A-Z_]+)"', html)
+        cv = re.search(r'"currentVideoEndpoint":\{.{0,400}?"videoId":"([A-Za-z0-9_-]{11})"', html)
+        print(f"    ctx {channel_id}: status={ps.group(1) if ps else None} "
+              f"current={cv.group(1) if cv else None} "
+              f"around={html[max(0, k - 160):k + 40]!r}", file=sys.stderr)
     if "--debug-live" in sys.argv:
         print(f"    live? {channel_id}: player={'yes' if details else 'no'} "
               f"isLive={details.get('isLive')} upcoming={details.get('isUpcoming')} "
