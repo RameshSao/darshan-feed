@@ -40,6 +40,47 @@
       "last_photo_seen": "2026-12-02",
       "official_evidence": "The channel is named 'ISKCON Vrindavan Official' (8.03K subscribers). Its description links to iskconvrindavan.com (the website listed in temples.json) and the temple's YouTube channel @ISKCONVrndavan. Each darshan post links back to the full gallery at iskconvrindavan.com/daily-darshan-gallery/. The temple website itself does not link to the channel. The website's own gallery is rendered by JavaScript, so a script cannot read photos from it.",
       "credit": "ISKCON Vrindavan (Sri Sri Krishna Balaram Mandir)"
+    },
+    "iskcon-bangalore": {
+      "type": "website",
+      "url": "https://www.iskconbangalore.org/daily-darshan/",
+      "extract": "One sgb-gallery block per temple; use the block headed 'ISKCON Hare Krishna Hill, Rajajinagar (D Mon YYYY)'. Thumbnails are -WxH.jpeg; drop the size for the full photo.",
+      "official_evidence": "The temple's own domain; Daily Darshan is in its main menu and photos are hosted there.",
+      "credit": "ISKCON Bangalore (iskconbangalore.org)"
+    },
+    "iskcon-chowpatty": {
+      "type": "telegram",
+      "url": "https://t.me/s/iskconchowpatty",
+      "channel": "iskconchowpatty",
+      "caption_match": "(Mangal|Shringar|Sringar) Darshan",
+      "extract": "Telegram public preview: split on tgme_widget_message_wrap, keep photo albums whose caption matches caption_match; photo URLs from background-image:url('https://cdnN.telesco.pe/file/...'). Telegram file URLs are signed and expire, so they are re-read every run.",
+      "official_evidence": "Channel says 'This is an official channel of ISKCON Chowpatty'; iskconchowpatty.com links to it.",
+      "credit": "ISKCON Chowpatty, Sri Sri Radha Gopinath Temple, Mumbai"
+    },
+    "iskcon-london": {
+      "type": "telegram",
+      "url": "https://t.me/s/ISKCONLondon",
+      "channel": "ISKCONLondon",
+      "caption_match": "^Darshan \\d{2}\\.\\d{2}\\.\\d{2}",
+      "extract": "Telegram public preview: split on tgme_widget_message_wrap, keep photo albums whose caption matches caption_match; photo URLs from background-image:url('https://cdnN.telesco.pe/file/...'). Telegram file URLs are signed and expire, so they are re-read every run.",
+      "official_evidence": "iskcon.london links to t.me/ISKCONLondon; the channel links back to iskcon.london.",
+      "credit": "ISKCON London, Radha-Krishna Temple, Soho"
+    },
+    "baps-neasden-london": {
+      "type": "website",
+      "url": "https://londonmandir.baps.org/daily-murti-darshan/",
+      "extract": "?pageDate=YYYYMMDD; image: '/wp-content/themes/BAPS/images/daily-murti/YYYYMMDD/<name>_DD.jpg'. Today's files return 403 until uploaded, so the first is checked and yesterday is used until then.",
+      "official_evidence": "Official BAPS subdomain of the Neasden Temple; Daily Murti Darshan is in its menu.",
+      "credit": "BAPS Shri Swaminarayan Mandir, London (Neasden Temple)"
+    },
+    "baps-abu-dhabi": {
+      "type": "telegram",
+      "url": "https://t.me/s/AbuDhabiMandir",
+      "channel": "AbuDhabiMandir",
+      "caption_match": "Murti Darshan",
+      "extract": "Telegram public preview: split on tgme_widget_message_wrap, keep photo albums whose caption matches caption_match; photo URLs from background-image:url('https://cdnN.telesco.pe/file/...'). Telegram file URLs are signed and expire, so they are re-read every run.",
+      "official_evidence": "mandir.ae links to t.me/AbuDhabiMandir; channel titled 'BAPS Hindu Mandir, Abu Dhabi'.",
+      "credit": "BAPS Hindu Mandir, Abu Dhabi"
     }
   }
 }

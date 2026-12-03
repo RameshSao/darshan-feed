@@ -214,19 +214,33 @@ def _photos_khatu(src: dict) -> list[dict]:
 
 def _photos_telegram(src: dict) -> list[dict]:
     html = _text(f"https://t.me/s/{src['channel']}")
-    out = []
+    posts = []
     for block in html.split('<div class="tgme_widget_message_wrap')[1:]:
-        if "tgme_widget_message_photo_wrap" not in block:
-            continue
         when = re.search(r'<time datetime="(\d{4}-\d{2}-\d{2})T', block)
         caption = re.search(r'tgme_widget_message_text[^>]*>(.*?)</div>', block, re.S)
         text = re.sub(r"<[^>]+>", " ", caption.group(1)) if caption else ""
-        text = " ".join(unescape(text).split())[:120]
-        for url in re.findall(
+        posts.append({
+            "date": when.group(1) if when else "",
+            "text": " ".join(unescape(text).split())[:120],
+            "photos": re.findall(
                 r"tgme_widget_message_photo_wrap[^>]*background-image:url\('(https://cdn\d*\.telesco\.pe/file/[^']+)'\)",
-                block):
-            out.append({"url": url, "date": when.group(1) if when else "", "caption": text})
-    return out
+                block),
+        })
+    albums = []
+    for i, post in enumerate(posts):
+        if not post["photos"]:
+            continue
+        text = post["text"]
+        # Some channels post the album first and its caption as the next message.
+        if not text and i + 1 < len(posts) and not posts[i + 1]["photos"]:
+            text = posts[i + 1]["text"]
+        # Channels that also post event photos: keep only darshan albums.
+        if src.get("caption_match") and not re.search(src["caption_match"], text, re.I):
+            continue
+        albums.append([{"url": url, "date": post["date"], "caption": text}
+                       for url in post["photos"]])
+    # The page lists oldest first; the newest album leads.
+    return [p for album in reversed(albums) for p in album]
 
 
 MAHAKAL_MEDIA = "https://prod-api.mahakal.brainabove.net/public/api/v1/media?date={}"
@@ -253,7 +267,63 @@ def _photos_mahakal(src: dict) -> list[dict]:
     return []
 
 
+MONTHS = {m: i + 1 for i, m in enumerate(
+    "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split())}
+
+
+def _photos_iskcon_bangalore(src: dict) -> list[dict]:
+    """The Hare Krishna Hill (Rajajinagar) gallery on the temple's daily page."""
+    html = _text(src["url"])
+    for m in re.finditer("sgb-gallery", html):
+        before = " ".join(re.sub(r"<[^>]+>", " ", html[max(0, m.start() - 1500):m.start()]).split())
+        # The gallery's heading is the last "Temple name (D Mon YYYY)" before it.
+        headings = re.findall(r"([^()]*)\((\d{1,2}) ([A-Z][a-z]{2}) (\d{4})\)", before)
+        heading = headings[-1] if headings else None
+        if not heading or "Rajajinagar" not in heading[0]:
+            continue
+        day, mon, year = int(heading[1]), MONTHS.get(heading[2]), int(heading[3])
+        if not mon:
+            return []
+        date = f"{year}-{mon:02d}-{day:02d}"
+        block = html[m.start():html.find("</noscript>", m.start())]
+        out = []
+        for u in re.finditer(
+                r'src="(https://www\.iskconbangalore\.org/wp-content/uploads/\d{4}/\d{2}/[^"]+?)-(\d+x\d+)(\.jpe?g)"',
+                block):
+            out.append({"url": u.group(1) + u.group(3), "date": date, "caption": "",
+                        "thumb": u.group(1) + "-" + u.group(2) + u.group(3)})
+        return out
+    return []
+
+
+BAPS_LONDON = "https://londonmandir.baps.org"
+
+
+def _image_ok(url: str) -> bool:
+    try:
+        req = urllib.request.Request(url, method="HEAD", headers=HEADERS)
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            return resp.status == 200 and resp.headers.get("Content-Type", "").startswith("image/")
+    except Exception:
+        return False
+
+
+def _photos_baps_london(src: dict) -> list[dict]:
+    """Daily murti darshan; today's files appear only once uploaded."""
+    today = dt.datetime.now(dt.timezone.utc).date()
+    for day in (today, today - dt.timedelta(days=1)):
+        stamp = day.strftime("%Y%m%d")
+        html = _text(f"{BAPS_LONDON}/daily-murti-darshan/?pageDate={stamp}")
+        paths = list(dict.fromkeys(re.findall(
+            rf"image: '(/wp-content/themes/BAPS/images/daily-murti/{stamp}/[a-z_]+_\d{{2}}\.jpg)'", html)))
+        if paths and _image_ok(BAPS_LONDON + paths[0]):
+            return [{"url": BAPS_LONDON + p, "date": day.isoformat(), "caption": ""} for p in paths]
+    return []
+
+
 PHOTO_READERS = {
+    "iskcon-bangalore": _photos_iskcon_bangalore,
+    "baps-neasden-london": _photos_baps_london,
     "mahakaleshwar": _photos_mahakal,
     "salangpur": _photos_salangpur,
     "mayapur": _photos_mayapur,
@@ -302,15 +372,19 @@ def main() -> int:
 
     temples, failed = [], []
     for t in registry["temples"]:
-        cid = t["channel_id"]
-        out = {k: t[k] for k in ("id", "name", "deity", "city", "state", "region",
-                                 "categories", "channel_id", "website", "needs_check")}
-        out["channel_url"] = f"https://www.youtube.com/channel/{cid}"
-        out["live_url"] = f"https://www.youtube.com/channel/{cid}/live"
+        cid = t.get("channel_id") or ""
+        out = {k: t.get(k, "") for k in ("id", "name", "deity", "city", "state", "region",
+                                         "categories", "channel_id", "website", "needs_check")}
+        if t.get("country"):
+            out["country"] = t["country"]
+        out["channel_url"] = f"https://www.youtube.com/channel/{cid}" if cid else ""
+        out["live_url"] = f"https://www.youtube.com/channel/{cid}/live" if cid else ""
+        out["today"] = out["latest"] = out["live"] = None
         try:
-            today, latest = pick(parse_feed(fetch(FEED.format(cid))), now,
-                                 match_any=t.get("match") == "any")
-            out["today"], out["latest"] = today, latest
+            if cid:
+                today, latest = pick(parse_feed(fetch(FEED.format(cid))), now,
+                                     match_any=t.get("match") == "any")
+                out["today"], out["latest"] = today, latest
         except Exception as exc:
             failed.append(t["id"])
             print(f"  ! {t['id']}: {exc}", file=sys.stderr)
@@ -319,7 +393,7 @@ def main() -> int:
             out["today"] = None
             out["latest"] = prev.get("latest") or prev.get("today")
         try:
-            out["live"] = live_now(cid)
+            out["live"] = live_now(cid) if cid else None
         except Exception as exc:
             print(f"  ! {t['id']} live check: {exc}", file=sys.stderr)
             out["live"] = None

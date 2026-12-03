@@ -21,7 +21,8 @@
     {"id": "central", "label": "Central"},
     {"id": "west", "label": "West"},
     {"id": "east", "label": "East"},
-    {"id": "south", "label": "South"}
+    {"id": "south", "label": "South"},
+    {"id": "international", "label": "Outside India"}
   ],
   "temples": [
     {"id": "ram-mandir-ayodhya", "name": "Shri Ram Janmabhoomi Mandir", "deity": "Shri Ram Lalla", "city": "Ayodhya", "state": "Uttar Pradesh", "region": "north", "channel_id": "UCIbhcJEGjI7fRfKiG_p0Mqg", "website": "https://srjbtkshetra.org", "needs_check": false, "categories": ["ram"]},
@@ -53,7 +54,7 @@
     {"id": "kamakhya", "name": "Maa Kamakhya", "deity": "Maa Kamakhya", "city": "Guwahati", "state": "Assam", "region": "east", "channel_id": "UC5Z7J1X1DmWLHCoMEXS6DAA", "website": "", "needs_check": true, "categories": ["shakti-peeth", "devi"]},
     {"id": "tirumala", "name": "Tirumala Tirupati (SVBC)", "deity": "Lord Venkateswara", "city": "Tirupati", "state": "Andhra Pradesh", "region": "south", "channel_id": "UCS2Y83GD-fc7qqgNW5uj41g", "website": "https://www.tirumala.org", "needs_check": false, "categories": ["vishnu"]},
     {"id": "kanaka-durga", "name": "Sri Kanaka Durga Temple", "deity": "Maa Kanaka Durga", "city": "Vijayawada", "state": "Andhra Pradesh", "region": "south", "channel_id": "UCh82LJ6iwg68CLTHmy4BX1w", "website": "", "needs_check": true, "categories": ["devi"]},
-    {"id": "mantralayam", "name": "Sri Raghavendra Swamy Mutt", "deity": "Sri Raghavendra Swamy", "city": "Mantralayam", "state": "Andhra Pradesh", "region": "south", "channel_id": "UCc3Qt9Uwwg19RnvpEAHUMTA", "website": "https://www.srsmutt.org", "needs_check": true, "categories": ["saints"]},
+    {"id": "mantralayam", "name": "Sri Raghavendra Swamy Mutt", "deity": "Sri Raghavendra Swamy", "city": "Mantralayam", "state": "Andhra Pradesh", "region": "south", "channel_id": "UCc3Qt9Uwwg19RnvpEAHUMTA", "website": "", "needs_check": true, "categories": ["saints"]},
     {"id": "guruvayur", "name": "Guruvayur Sri Krishna Temple", "deity": "Guruvayurappan", "city": "Guruvayur", "state": "Kerala", "region": "south", "channel_id": "UCgYLLt5Drs2Scd-J--JqDzQ", "website": "https://guruvayurdevaswom.in", "needs_check": false, "categories": ["krishna"]},
     {"id": "dharmasthala", "name": "Sri Kshetra Dharmasthala", "deity": "Sri Manjunatha Swamy", "city": "Dharmasthala", "state": "Karnataka", "region": "south", "channel_id": "UCgD17OSGI8nByB17TT98CcA", "website": "https://www.shridharmasthala.org", "needs_check": false, "categories": ["shiva"]},
     {"id": "meenakshi", "name": "Madurai Meenakshi Amman", "deity": "Maa Meenakshi", "city": "Madurai", "state": "Tamil Nadu", "region": "south", "channel_id": "UCotHxqZyV7edB_gF7TmSnZw", "website": "https://maduraimeenakshi.hrce.tn.gov.in", "needs_check": true, "categories": ["devi"]},
@@ -66,6 +67,11 @@
     {"id": "rameswaram", "name": "Arulmigu Ramanathaswamy", "deity": "Lord Shiva (Jyotirlinga)", "city": "Rameswaram", "state": "Tamil Nadu", "region": "south", "channel_id": "UC9CgVhkj8XZ2g__MWbVWr2g", "website": "https://rameswaramramanathar.hrce.tn.gov.in", "needs_check": true, "categories": ["jyotirlinga", "char-dham", "shiva"]},
     {"id": "naina-devi", "name": "Shri Naina Devi Ji", "deity": "Mata Naina Devi", "city": "Bilaspur", "state": "Himachal Pradesh", "region": "north", "channel_id": "UCeHrvDbvedJ6b_RPJWmQJFw", "website": "", "needs_check": false, "categories": ["shakti-peeth", "devi"]},
     {"id": "kalighat", "name": "Kalighat Kali Temple", "deity": "Maa Kali", "city": "Kolkata", "state": "West Bengal", "region": "east", "channel_id": "UCX_Q45N6NAkQ8RQQPyNgJJg", "website": "", "needs_check": true, "categories": ["shakti-peeth", "devi"]},
-    {"id": "tarapith", "name": "Maa Tara, Tarapith", "deity": "Maa Tara", "city": "Tarapith", "state": "West Bengal", "region": "east", "channel_id": "UCeuN5Gm-KzMP9sB5Ae-5mVw", "website": "", "needs_check": true, "categories": ["shakti-peeth", "devi"]}
+    {"id": "tarapith", "name": "Maa Tara, Tarapith", "deity": "Maa Tara", "city": "Tarapith", "state": "West Bengal", "region": "east", "channel_id": "UCeuN5Gm-KzMP9sB5Ae-5mVw", "website": "", "needs_check": true, "categories": ["shakti-peeth", "devi"]},
+    {"id": "iskcon-bangalore", "name": "ISKCON Bangalore", "deity": "Sri Sri Radha Krishnachandra", "city": "Bengaluru", "state": "Karnataka", "region": "south", "channel_id": "", "website": "https://www.iskconbangalore.org", "needs_check": false, "categories": ["krishna"]},
+    {"id": "iskcon-chowpatty", "name": "ISKCON Chowpatty", "deity": "Sri Sri Radha Gopinath", "city": "Mumbai", "state": "Maharashtra", "region": "west", "channel_id": "", "website": "https://iskconchowpatty.com", "needs_check": false, "categories": ["krishna"]},
+    {"id": "iskcon-london", "name": "ISKCON London (Soho)", "deity": "Sri Sri Radha Londonishvara", "city": "London", "state": "United Kingdom", "country": "United Kingdom", "region": "international", "channel_id": "", "website": "https://iskcon.london", "needs_check": false, "categories": ["krishna"]},
+    {"id": "baps-neasden-london", "name": "BAPS Shri Swaminarayan Mandir, Neasden", "deity": "Bhagwan Swaminarayan", "city": "London", "state": "United Kingdom", "country": "United Kingdom", "region": "international", "channel_id": "", "website": "https://londonmandir.baps.org", "needs_check": false, "categories": ["saints"]},
+    {"id": "baps-abu-dhabi", "name": "BAPS Hindu Mandir, Abu Dhabi", "deity": "Bhagwan Swaminarayan", "city": "Abu Dhabi", "state": "United Arab Emirates", "country": "United Arab Emirates", "region": "international", "channel_id": "", "website": "https://www.mandir.ae", "needs_check": false, "categories": ["saints"]}
   ]
 }
