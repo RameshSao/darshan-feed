@@ -196,7 +196,8 @@ def _photos_mayapur(src: dict) -> list[dict]:
     for key in dict.fromkeys(re.findall(
             rf'/storage/albums/{album}/(\w+)_thumbnail\.jfif', page)):
         out.append({"url": f"https://www.mayapur.com/storage/albums/{album}/{key}_image.jfif",
-                    "date": f"{year}-{month}-{day}", "caption": ""})
+                    "date": f"{year}-{month}-{day}", "caption": "",
+                    "thumb": f"https://www.mayapur.com/storage/albums/{album}/{key}_thumbnail.jfif"})
     return out
 
 
@@ -228,7 +229,32 @@ def _photos_telegram(src: dict) -> list[dict]:
     return out
 
 
+MAHAKAL_MEDIA = "https://prod-api.mahakal.brainabove.net/public/api/v1/media?date={}"
+MAHAKAL_FILES = re.compile(r"https://sgp1\.digitaloceanspaces\.com/mahakal-web/mahakal-prod/media/[\w./-]+\.(?:jpe?g|png|webp)")
+
+
+def _photos_mahakal(src: dict) -> list[dict]:
+    """The temple's own daily media API: photos grouped by aarti, IST dates."""
+    today = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=5, minutes=30)).date()
+    for day in (today, today - dt.timedelta(days=1)):
+        data = json.loads(fetch(MAHAKAL_MEDIA.format(day.isoformat()))).get("data") or {}
+        items = [x for group in data.values() if isinstance(group, list) for x in group
+                 if isinstance(x, dict) and x.get("media_type") == "image"
+                 and MAHAKAL_FILES.fullmatch(str(x.get("media_url", "")))]
+        if items:
+            items.sort(key=lambda x: str(x.get("created_at", "")), reverse=True)
+            out = []
+            for x in items:
+                thumb = str(x.get("thumbnail_url", ""))
+                out.append({"url": x["media_url"], "date": day.isoformat(),
+                            "caption": " ".join(str(x.get("category", "")).split())[:60],
+                            "thumb": thumb if MAHAKAL_FILES.fullmatch(thumb) else ""})
+            return out
+    return []
+
+
 PHOTO_READERS = {
+    "mahakaleshwar": _photos_mahakal,
     "salangpur": _photos_salangpur,
     "mayapur": _photos_mayapur,
     "khatu-shyam": _photos_khatu,

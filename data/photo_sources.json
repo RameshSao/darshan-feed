@@ -1,6 +1,13 @@
 {
   "_about": "Official daily darshan photo sources. Only verified sources.",
   "sources": {
+    "mahakaleshwar": {
+      "type": "api",
+      "url": "https://prod-api.mahakal.brainabove.net/public/api/v1/media?date=YYYY-MM-DD",
+      "extract": "JSON data is a map of aarti name to items. Keep media_type image; media_url is the full photo (several MB), thumbnail_url a small JPEG. Dates are IST. Videos (mp4) are also listed but not used.",
+      "official_evidence": "The media API used by the temple's official website (shrimahakaleshwar.mp.gov.in) for its daily darshan gallery.",
+      "credit": "Shri Mahakaleshwar Temple Management Committee, Ujjain"
+    },
     "salangpur": {
       "type": "website",
       "url": "https://salangpurhanumanji.org/devdarshan/",
