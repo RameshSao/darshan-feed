@@ -425,7 +425,8 @@ def main() -> int:
                 if not out["photos"]:
                     problems[t["id"] + " (photos)"] = (
                         f"No official photos in the last {PHOTO_DAYS} days ({src.get('type') or 'website'})")
-        if cid and t["id"] not in problems and not out["today"] and not out["latest"]:
+        # "rare": an official channel that posts darshan only now and then.
+        if cid and not t.get("rare") and t["id"] not in problems and not out["today"] and not out["latest"]:
             problems[t["id"]] = f"No darshan video on its channel in {LATEST_DAYS} days"
         if not cid and not src:
             problems[t["id"]] = "No YouTube channel and no photo source"
