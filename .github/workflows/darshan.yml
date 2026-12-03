@@ -40,7 +40,7 @@ jobs:
             -o data/darshan.json || echo "No earlier feed yet."
 
       - name: Collect today's darshan
-        run: python3 -I scripts/collect.py
+        run: python3 -I scripts/collect.py --debug-live
 
       - name: Check the file before publishing
         run: |

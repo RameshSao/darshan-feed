@@ -74,11 +74,19 @@ NOT_DARSHAN = re.compile(
 )
 
 
+# Skip YouTube's cookie-consent page, which servers outside India can get.
+HEADERS = {
+    "User-Agent": USER_AGENT,
+    "Accept-Language": "en-IN,en;q=0.9",
+    "Cookie": "SOCS=CAI; CONSENT=YES+1",
+}
+
+
 def fetch(url: str, tries: int = 3) -> bytes:
     last = None
     for attempt in range(tries):
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+            req = urllib.request.Request(url, headers=HEADERS)
             with urllib.request.urlopen(req, timeout=25) as resp:
                 return resp.read()
         except Exception as exc:  # network blips: retry with backoff
@@ -116,6 +124,12 @@ def live_now(channel_id: str) -> dict | None:
     html = fetch(LIVE_PAGE.format(channel_id)).decode("utf-8", "ignore")
     m = re.search(r'<link rel="canonical" href="https://www\.youtube\.com/watch\?v=([A-Za-z0-9_-]{11})"', html)
     if not m or '"isLive":true' not in html or '"isUpcoming":true' in html:
+        if "--debug-live" in sys.argv:
+            canon = re.search(r'<link rel="canonical" href="([^"]+)"', html)
+            title = re.search(r"<title>([^<]*)</title>", html)
+            print(f"    live? {channel_id}: {len(html)} bytes, canonical="
+                  f"{canon.group(1) if canon else None}, title={title.group(1)[:60] if title else None}, "
+                  f"isLive={'\"isLive\":true' in html}", file=sys.stderr)
         return None
     title = re.search(r'<meta name="title" content="([^"]*)"', html)
     return {"video_id": m.group(1),
