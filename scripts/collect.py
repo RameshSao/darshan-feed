@@ -19,6 +19,7 @@ import sys
 import time
 import urllib.request
 import xml.etree.ElementTree as ET
+from html import unescape
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -163,6 +164,98 @@ def pick(videos: list[dict], now: dt.datetime,
     return today, latest
 
 
+PHOTO_SOURCES = ROOT / "data" / "photo_sources.json"
+# A photo counts while it is this new; older photos are not "today's darshan".
+PHOTO_DAYS = 2
+MAX_PHOTOS = 8
+
+
+def _text(url: str) -> str:
+    return fetch(url).decode("utf-8", "ignore")
+
+
+def _photos_salangpur(src: dict) -> list[dict]:
+    html = _text(src["url"])
+    out = []
+    for m in re.finditer(r'https://old\.salangpurhanumanji\.org/uploads/[0-9a-f]{32}_(\d{14})\.jpg', html):
+        stamp = m.group(1)
+        out.append({"url": m.group(0),
+                    "date": f"{stamp[:4]}-{stamp[4:6]}-{stamp[6:8]}",
+                    "caption": ""})
+    return out
+
+
+def _photos_mayapur(src: dict) -> list[dict]:
+    html = _text(src["url"])
+    m = re.search(r'<p>(\d{2})\.(\d{2})\.(\d{4})</p>.{0,400}?media/album/(\d+)', html, re.S)
+    if not m:
+        return []
+    day, month, year, album = m.groups()
+    page = _text(f"https://www.mayapur.com/media/album/{album}")
+    out = []
+    for key in dict.fromkeys(re.findall(
+            rf'/storage/albums/{album}/(\w+)_thumbnail\.jfif', page)):
+        out.append({"url": f"https://www.mayapur.com/storage/albums/{album}/{key}_image.jfif",
+                    "date": f"{year}-{month}-{day}", "caption": ""})
+    return out
+
+
+def _photos_khatu(src: dict) -> list[dict]:
+    html = _text(src["url"])
+    out = []
+    for m in re.finditer(
+            r'data-date="(\d{4}-\d{2}-\d{2})T[^"]*".{0,3000}?'
+            r'src="(https://www\.shrishyammandir\.com/wp-content/uploads/[^"]+?)(?:-\d+x\d+)?\.(jpe?g|png|webp)"',
+            html, re.S):
+        out.append({"url": f"{m.group(2)}.{m.group(3)}", "date": m.group(1), "caption": ""})
+    return out
+
+
+def _photos_telegram(src: dict) -> list[dict]:
+    html = _text(f"https://t.me/s/{src['channel']}")
+    out = []
+    for block in html.split('<div class="tgme_widget_message_wrap')[1:]:
+        if "tgme_widget_message_photo_wrap" not in block:
+            continue
+        when = re.search(r'<time datetime="(\d{4}-\d{2}-\d{2})T', block)
+        caption = re.search(r'tgme_widget_message_text[^>]*>(.*?)</div>', block, re.S)
+        text = re.sub(r"<[^>]+>", " ", caption.group(1)) if caption else ""
+        text = " ".join(unescape(text).split())[:120]
+        for url in re.findall(
+                r"tgme_widget_message_photo_wrap[^>]*background-image:url\('(https://cdn\d*\.telesco\.pe/file/[^']+)'\)",
+                block):
+            out.append({"url": url, "date": when.group(1) if when else "", "caption": text})
+    return out
+
+
+PHOTO_READERS = {
+    "salangpur": _photos_salangpur,
+    "mayapur": _photos_mayapur,
+    "khatu-shyam": _photos_khatu,
+}
+
+
+def photos_for(temple_id: str, src: dict, now: dt.datetime) -> list[dict]:
+    """The newest day's official darshan photos, if they are recent."""
+    reader = _photos_telegram if src.get("type") == "telegram" else PHOTO_READERS.get(temple_id)
+    if reader is None:
+        return []
+    photos = [p for p in reader(src)
+              if p["date"] and p["url"].startswith("https://")]
+    if not photos:
+        return []
+    newest = max(p["date"] for p in photos)
+    age = (now.date() - dt.date.fromisoformat(newest)).days
+    if age > PHOTO_DAYS:
+        return []
+    seen, out = set(), []
+    for p in photos:
+        if p["date"] == newest and p["url"] not in seen:
+            seen.add(p["url"])
+            out.append(p)
+    return out[:MAX_PHOTOS]
+
+
 def load_previous() -> dict:
     try:
         old = json.loads(OUT.read_text(encoding="utf-8"))
@@ -176,6 +269,8 @@ def main() -> int:
     registry = json.loads(TEMPLES.read_text(encoding="utf-8"))
     timings = (json.loads(TIMINGS.read_text(encoding="utf-8")).get("temples", {})
                if TIMINGS.exists() else {})
+    photo_sources = (json.loads(PHOTO_SOURCES.read_text(encoding="utf-8")).get("sources", {})
+                     if PHOTO_SOURCES.exists() else {})
     previous = load_previous()
     now = dt.datetime.now(dt.timezone.utc)
 
@@ -203,12 +298,23 @@ def main() -> int:
             print(f"  ! {t['id']} live check: {exc}", file=sys.stderr)
             out["live"] = None
         out["timings"] = timings.get(t["id"])
+        out["photos"], out["photo_credit"] = [], ""
+        src = photo_sources.get(t["id"])
+        if src:
+            out["photo_credit"] = src.get("credit", "")
+            try:
+                out["photos"] = photos_for(t["id"], src, now)
+            except Exception as exc:
+                print(f"  ! {t['id']} photos: {exc}", file=sys.stderr)
+                prev = previous.get(t["id"], {})
+                out["photos"] = prev.get("photos") or []
         temples.append(out)
         time.sleep(0.4)  # be polite to YouTube
 
     with_today = sum(1 for t in temples if t["today"])
     live = sum(1 for t in temples if t["live"])
-    print(f"{len(temples)} temples, {with_today} with today's darshan, {live} live now, "
+    with_photos = sum(1 for t in temples if t["photos"])
+    print(f"{len(temples)} temples, {with_today} with today's darshan, {live} live now, {with_photos} with photos, "
           f"{len(failed)} failed{': ' + ', '.join(failed) if failed else ''}")
 
     if len(failed) > len(temples) // 2:
