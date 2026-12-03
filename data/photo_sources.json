@@ -1,0 +1,38 @@
+{
+  "_about": "Official daily darshan photo sources. Only verified sources.",
+  "sources": {
+    "salangpur": {
+      "type": "website",
+      "url": "https://salangpurhanumanji.org/devdarshan/",
+      "extract": "Regex https://old\\.salangpurhanumanji\\.org/uploads/[0-9a-f]{32}_(\\d{14})\\.jpg on the page. The 14 digits are the upload time YYYYMMDDhhmmss (e.g. _20261203023802 = 2026-12-03 02:38:02). Ignore wp-content/uploads banner images. There is also a per-day page: https://salangpurhanumanji.org/dev-darshan/dev-darshan-detail/dev-darshan.php?date=YYYY-MM-DD",
+      "last_photo_seen": "2026-12-03",
+      "official_evidence": "The temple's own website, the one listed in temples.json. Its Dev Darshan section is linked from the homepage navigation. The images are served from its own old.salangpurhanumanji.org host.",
+      "credit": "Shree Kashtabhanjan Dev Hanumanji Mandir, Salangpur"
+    },
+    "mayapur": {
+      "type": "website",
+      "url": "https://www.mayapur.com/media/gallery/daily-darshan",
+      "extract": "The list page has one card per day. Each card is <img alt=\"Daily Darshan\" src=\"/storage/albums/XXXX_cover.jfif\">, then <p>DD.MM.YYYY</p> (the darshan date), then <a href=\"https://www.mayapur.com/media/album/(\\d+)\">. Open the album page and match src=\"/storage/albums/(\\d+)/(\\w+)_thumbnail\\.jfif\". For the full-size image, replace _thumbnail with _image: https://www.mayapur.com/storage/albums/<album>/<key>_image.jfif. These files are JPEGs served as application/octet-stream. Example: album 763 = 02.12.2026.",
+      "last_photo_seen": "2026-12-02",
+      "official_evidence": "The official ISKCON Mayapur site, mayapur.com, which is the website listed in temples.json. The 'Daily Darshan' gallery is in the site's Media menu and its photos are hosted on mayapur.com/storage.",
+      "credit": "ISKCON Sri Dham Mayapur (mayapur.com)"
+    },
+    "khatu-shyam": {
+      "type": "website",
+      "url": "https://www.shrishyammandir.com/category/darshan/",
+      "extract": "WordPress category page with one post per day. Each post is <div ... data-post-id=\"N\" data-date=\"YYYY-MM-DDThh:mm:ss+05:30\" data-name=\"भव्य श्रृंगार दर्शन - DD <month> YYYY - श्री श्याम दर्शन\">, followed by its thumbnail src=\"https://www.shrishyammandir.com/wp-content/uploads/YYYY/MM/DD-MM-YY-1-650x987.jpeg\". Strip the -WxH suffix to get the full image (e.g. .../2026/12/03-12-26-1.jpeg, 200 image/jpeg). A post can have more than one photo (-1, -2, ...); the post page lists all of them. The WordPress REST API (/wp-json/wp/v2/posts?categories=...) may also work, but it was not tested.",
+      "last_photo_seen": "2026-12-03",
+      "official_evidence": "The site carries the name 'श्री श्याम मंदिर कमेटी (रजि.)' (Shri Shyam Mandir Committee, Regd.) and takes online donations for the committee. Third-party portals such as khatu.in send visitors to shrishyammandir.com for official darshan booking and donations. Caveat: temples.json has no website for Khatu Shyam, so confirm with the committee before release.",
+      "credit": "Shri Shyam Mandir Committee, Khatu Shyam Ji"
+    },
+    "iskcon-vrindavan": {
+      "type": "telegram",
+      "url": "https://t.me/s/iskconvrindavanofficial",
+      "channel": "iskconvrindavanofficial",
+      "extract": "Split the page on <div class=\"tgme_widget_message_wrap\". Keep only messages that contain tgme_widget_message_photo_wrap; a darshan post is a group of about 6 photos. Photo URL: background-image:url('(https://cdn\\d*\\.telesco\\.pe/file/[^']+)'). Date: the message's <time datetime=\"...\">. The caption in tgme_widget_message_text names the darshan, e.g. '02 Dec 2026 - Mangal Aratik Darshan' or 'Sringar Darshan, 1st Dec 2026'. Skip text-only messages (daily announcements) and messages whose only background-image is a telegram.org emoji.",
+      "last_photo_seen": "2026-12-02",
+      "official_evidence": "The channel is named 'ISKCON Vrindavan Official' (8.03K subscribers). Its description links to iskconvrindavan.com (the website listed in temples.json) and the temple's YouTube channel @ISKCONVrndavan. Each darshan post links back to the full gallery at iskconvrindavan.com/daily-darshan-gallery/. The temple website itself does not link to the channel. The website's own gallery is rendered by JavaScript, so a script cannot read photos from it.",
+      "credit": "ISKCON Vrindavan (Sri Sri Krishna Balaram Mandir)"
+    }
+  }
+}

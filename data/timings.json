@@ -1,0 +1,1068 @@
+{
+  "_about": "Darshan and aarti times in local temple time (24h). source = where it came from. confidence: official | secondary.",
+  "temples": {
+    "ram-mandir-ayodhya": {
+      "open": "07:00",
+      "close": "22:00",
+      "midday_close": {
+        "from": "12:30",
+        "to": "13:35"
+      },
+      "morning": [
+        {
+          "name": "Mangala Aarti",
+          "time": "04:30"
+        },
+        {
+          "name": "Shringar Aarti",
+          "time": "06:30"
+        },
+        {
+          "name": "Raj Bhog Aarti",
+          "time": "12:00"
+        }
+      ],
+      "evening": [
+        {
+          "name": "Sandhya Aarti",
+          "time": "19:00"
+        },
+        {
+          "name": "Shayan Aarti",
+          "time": "21:30"
+        }
+      ],
+      "note": "Winter schedule from 1 Nov 2026 as reported from the Trust's announcement (official site is behind a captcha). Gates open 04:00 but general darshan starts 07:00; passes needed for Mangala, Shringar and Shayan aartis. Short darshan pauses for bhog (08:00-08:10, 16:00-16:10, 18:45-19:00, 20:00-20:30, 21:15-21:30).",
+      "source": "https://curlytales.com/india/trending/ayodhya-ram-mandir-revises-darshan-timings-from-november-check-complete-schedule/",
+      "confidence": "secondary"
+    },
+    "kashi-vishwanath": {
+      "open": "04:00",
+      "close": "21:00",
+      "midday_close": {
+        "from": "11:00",
+        "to": "12:20"
+      },
+      "morning": [
+        {
+          "name": "Mangala Aarti",
+          "time": "03:00"
+        },
+        {
+          "name": "Mid-Day Bhog Aarti",
+          "time": "11:15"
+        }
+      ],
+      "evening": [
+        {
+          "name": "Sapta Rishi Aarti",
+          "time": "19:00"
+        },
+        {
+          "name": "Night Shringar Aarti",
+          "time": "21:00"
+        }
+      ],
+      "note": "Temple open 03:00-23:00. General darshan per the Trust FAQ: 04:00-11:00, 12:20-19:00 and 20:30-21:00 (no general darshan during Sapta Rishi Aarti).",
+      "source": "https://shrikashivishwanath.org/pdffile/FAQ_SHRI_KASHI_VISHWANTH_TEMPLE_2_0_pdf.pdf",
+      "confidence": "official"
+    },
+    "iskcon-vrindavan": {
+      "open": "04:30",
+      "morning": [
+        {
+          "name": "Mangala Arati",
+          "time": "04:30"
+        },
+        {
+          "name": "Sringar Darshan Arati",
+          "time": "07:15"
+        }
+      ],
+      "evening": [
+        {
+          "name": "Sandhya Arati",
+          "time": "18:30"
+        }
+      ],
+      "note": "Official site lists no schedule. Secondary sites agree on Mangala 04:30 and Sringar 07:15 in winter; Sandhya is mostly given as 18:30 (one site says 19:00). Afternoon break, Shayan Arati (20:00-20:30) and closing time disagree between sites, so they are left out.",
+      "source": "https://templetimings.in/itvt/",
+      "confidence": "secondary"
+    },
+    "prem-mandir": {
+      "open": "08:30",
+      "close": "20:30",
+      "midday_close": {
+        "from": "12:00",
+        "to": "16:30"
+      },
+      "morning": [
+        {
+          "name": "Aarti",
+          "time": "08:30"
+        },
+        {
+          "name": "Shayan Aarti",
+          "time": "12:00"
+        }
+      ],
+      "evening": [
+        {
+          "name": "Aarti",
+          "time": "16:30"
+        },
+        {
+          "name": "Shayan Aarti",
+          "time": "20:10"
+        }
+      ],
+      "note": "Musical fountain 19:00-19:30 in winter (1 Oct to 31 Mar).",
+      "source": "https://www.premmandir.org/",
+      "confidence": "official"
+    },
+    "vaishno-devi": {
+      "morning": [
+        {
+          "name": "Atka Aarti",
+          "time": "06:20"
+        }
+      ],
+      "evening": [
+        {
+          "name": "Atka Aarti",
+          "time": "18:20"
+        }
+      ],
+      "note": "Winter timings (evening Atka Aarti is at 19:20 in summer). Darshan at Bhawan runs almost round the clock and pauses during the aartis.",
+      "source": "https://www.maavaishnodevi.org/live",
+      "confidence": "official"
+    },
+    "mansa-devi": {
+      "open": "05:00",
+      "close": "21:00",
+      "morning": [
+        {
+          "name": "Morning Aarti",
+          "time": "05:30"
+        }
+      ],
+      "evening": [
+        {
+          "name": "Evening Aarti",
+          "time": "18:00"
+        }
+      ],
+      "note": "Winter timings (summer: 04:00-22:00, aartis 04:30 and 19:00). Bhog 11:00-11:15.",
+      "source": "https://mansadevi.org.in/",
+      "confidence": "official"
+    },
+    "har-ki-pauri": {
+      "morning": [
+        {
+          "name": "Morning Ganga Aarti",
+          "time": "06:50"
+        }
+      ],
+      "evening": [
+        {
+          "name": "Evening Ganga Aarti",
+          "time": "17:20"
+        }
+      ],
+      "note": "December approx. times; aarti follows sunrise/sunset and Shri Ganga Sabha fixes the exact time daily (+/-15 min). Some sites give 17:10 for the evening and 06:30 for the morning. Ghat is open round the clock. Shri Ganga Sabha's own website lists no timings (and is currently filled with spam).",
+      "source": "https://www.haridwarrishikeshtourism.com/online-puja-booking-in-haridwar.html",
+      "confidence": "secondary"
+    },
+    "golden-temple": {
+      "open": "03:00",
+      "morning": [
+        {
+          "name": "Asa di Var Kirtan",
+          "time": "03:50"
+        },
+        {
+          "name": "Prakash (Palki Sahib from Akal Takht)",
+          "time": "05:00"
+        },
+        {
+          "name": "First Hukamnama",
+          "time": "05:30"
+        }
+      ],
+      "evening": [
+        {
+          "name": "Night Hukamnama",
+          "time": "21:30"
+        },
+        {
+          "name": "Sukhasan (Palki Sahib to Akal Takht)",
+          "time": "21:45"
+        }
+      ],
+      "note": "SGPC maryada for Kattak to Magh (Oct/Nov to Feb). 03:00 is when the Kiwad (doors) open and kirtan starts. Rehras Sahib starts at sunset (no fixed clock time). Kirtan Sohila is recited at Sukhasan. Times shift by 15 min in other months.",
+      "source": "https://sgpc.net/daily-routine/",
+      "confidence": "official"
+    },
+    "khatu-shyam": {
+      "open": "05:30",
+      "close": "21:00",
+      "morning": [
+        {
+          "name": "Mangla Aarti",
+          "time": "05:30"
+        },
+        {
+          "name": "Shringar Aarti",
+          "time": "08:00"
+        },
+        {
+          "name": "Bhog Aarti",
+          "time": "12:30"
+        }
+      ],
+      "evening": [
+        {
+          "name": "Sandhya Aarti",
+          "time": "18:30"
+        },
+        {
+          "name": "Shayan Aarti",
+          "time": "21:00"
+        }
+      ],
+      "note": "Winter schedule from the Shri Shyam Mandir Committee's aarti table (summer: 04:30, 07:00, 12:30, 19:30, 22:00). The committee sometimes changes Sandhya Aarti by notice (reports give 18:15 or 19:00). Open/close is taken as Mangla to Shayan; the afternoon break isn't given officially. Temple stays open all night on Ekadashi.",
+      "source": "https://www.shrishyammandir.com/wp-content/uploads/2022/09/aarti-1-1-scaled.jpg",
+      "confidence": "official"
+    },
+    "salasar-balaji": {
+      "open": "06:00",
+      "close": "20:45",
+      "morning": [
+        {
+          "name": "Mangala Aarti",
+          "time": "05:30"
+        }
+      ],
+      "evening": [
+        {
+          "name": "Sandhya Aarti",
+          "time": "19:10"
+        },
+        {
+          "name": "Shayan Aarti",
+          "time": "22:00"
+        }
+      ],
+      "note": "The site run by the temple's Pujari Mandal gives one year-round schedule. Several secondary sites give a separate winter schedule instead (Sandhya 18:00, Shayan 21:00, plus Rajbhog 10:15). Treat evening times as uncertain.",
+      "source": "https://shreesalasarbalajimandir.com/",
+      "confidence": "official"
+    },
+    "shrinathji": {
+      "morning": [
+        {
+          "name": "Mangla",
+          "time": "05:30"
+        },
+        {
+          "name": "Rajbhog",
+          "time": "11:00"
+        }
+      ],
+      "evening": [
+        {
+          "name": "Bhog-Aarti",
+          "time": "17:00"
+        }
+      ],
+      "note": "The temple board's website lists these only as approximate timings. The eight darshans (Mangla to Shayan) move daily with the season and the Pushtimarg calendar and are announced each day, so other darshan times are left out.",
+      "source": "https://www.nathdwaratemple.org/",
+      "confidence": "official"
+    },
+    "mahakaleshwar": {
+      "morning": [
+        {
+          "name": "Bhasma Aarti",
+          "time": "04:00"
+        },
+        {
+          "name": "Dadyodak Aarti (Bal Bhog)",
+          "time": "07:30"
+        },
+        {
+          "name": "Bhog Aarti",
+          "time": "10:30"
+        }
+      ],
+      "evening": [
+        {
+          "name": "Sandhya Aarti",
+          "time": "18:30"
+        },
+        {
+          "name": "Shayan Aarti",
+          "time": "22:30"
+        }
+      ],
+      "note": "Kartik to Phalgun (winter) schedule. In Chaitra to Ashwin: Dadyodak 07:00, Bhog 10:00, Sandhya 19:00. Official site gives no general darshan hours.",
+      "source": "https://www.shrimahakaleshwar.mp.gov.in/timing",
+      "confidence": "official"
+    },
+    "omkareshwar": {
+      "open": "05:00",
+      "close": "22:30",
+      "midday_close": {
+        "from": "12:20",
+        "to": "13:15"
+      },
+      "morning": [
+        {
+          "name": "Mangal Aarti",
+          "time": "04:30"
+        }
+      ],
+      "evening": [
+        {
+          "name": "Shayan Shringar Aarti",
+          "time": "21:30"
+        }
+      ],
+      "note": "Darshan also closes around 16:00-16:30 for the Sayamkalin Shringar. Shayan Shringar Darshan runs 22:00-22:30. Narmada Aarti is held each evening at Kotitirth Ghat.",
+      "source": "https://shriomkareshwar.org/Schedules.aspx",
+      "confidence": "official"
+    },
+    "somnath": {
+      "open": "06:00",
+      "close": "22:00",
+      "morning": [
+        {
+          "name": "Morning Aarti",
+          "time": "07:00"
+        },
+        {
+          "name": "Midday Aarti",
+          "time": "12:00"
+        }
+      ],
+      "evening": [
+        {
+          "name": "Evening Aarti",
+          "time": "19:00"
+        }
+      ],
+      "note": "Sound and light show 'Jay Somnath' in the evening (not in monsoon).",
+      "source": "https://somnath.org/faq/",
+      "confidence": "official"
+    },
+    "dwarkadhish": {
+      "open": "06:30",
+      "close": "21:30",
+      "midday_close": {
+        "from": "13:00",
+        "to": "17:00"
+      },
+      "morning": [
+        {
+          "name": "Mangla Aarti",
+          "time": "06:30"
+        },
+        {
+          "name": "Shringar Aarti",
+          "time": "10:30"
+        }
+      ],
+      "evening": [
+        {
+          "name": "Sandhya Aarti",
+          "time": "19:30"
+        },
+        {
+          "name": "Shayan Aarti",
+          "time": "20:30"
+        }
+      ],
+      "note": "Darshan pauses briefly for each bhog (Snan, Shringar, Gwal, Rajbhog, Uthappan, Sandhya, Shayan). Evening reopens with Uthappan at 17:00.",
+      "source": "https://www.dwarkadhish.org/jagad-mandir/time-table/",
+      "confidence": "official"
+    },
+    "salangpur": {
+      "open": "05:30",
+      "close": "21:00",
+      "midday_close": {
+        "from": "12:00",
+        "to": "15:30"
+      },
+      "morning": [
+        {
+          "name": "Shangar Aarti",
+          "time": "05:45"
+        }
+      ],
+      "evening": [
+        {
+          "name": "Sandhya Aarti",
+          "time": "18:30"
+        }
+      ],
+      "note": "On Tuesday, Saturday and Purnima: Mangala Aarti at 05:30 and Shangar Aarti at 07:00 instead. Darshan also closes 10:30-11:15 (Rajbhog Thal) and 18:45-19:45 (Thal).",
+      "source": "https://salangpurhanumanji.org/darshan-timings/",
+      "confidence": "official"
+    },
+    "ambaji": {
+      "open": "07:30",
+      "close": "21:00",
+      "midday_close": {
+        "from": "11:30",
+        "to": "12:30"
+      },
+      "morning": [
+        {
+          "name": "Morning Aarti",
+          "time": "07:30"
+        }
+      ],
+      "evening": [
+        {
+          "name": "Evening Aarti",
+          "time": "18:30"
+        }
+      ],
+      "note": "Times shown for 3 Dec 2026: aarti 07:30-08:00, darshan 08:00-11:30 and 12:30-16:15, aarti 18:30-19:00, darshan 19:00-21:00. Darshan is also closed 16:15-18:30.",
+      "source": "https://ambajitemple.in/",
+      "confidence": "official"
+    },
+    "siddhivinayak": {
+      "open": "05:30",
+      "close": "21:50",
+      "morning": [
+        {
+          "name": "Kakad Aarti",
+          "time": "05:30"
+        }
+      ],
+      "evening": [
+        {
+          "name": "Dhup Aarti",
+          "time": "19:00"
+        },
+        {
+          "name": "Evening Aarti",
+          "time": "19:30"
+        },
+        {
+          "name": "Shej Aarti",
+          "time": "21:50"
+        }
+      ],
+      "note": "Wednesday to Monday. Tuesdays: darshan from 03:15, Kakad Aarti 05:00, night aarti 21:00, Shej Aarti 23:45. Naivedya 12:05-12:30.",
+      "source": "https://www.siddhivinayak.org/temple-schedule/",
+      "confidence": "official"
+    },
+    "mahalakshmi-mumbai": {
+      "open": "06:00",
+      "close": "22:00",
+      "morning": [
+        {
+          "name": "Morning Aarti",
+          "time": "06:45"
+        }
+      ],
+      "evening": [
+        {
+          "name": "Evening Dhoop Aarti",
+          "time": "18:15"
+        },
+        {
+          "name": "Evening Aarti",
+          "time": "19:20"
+        }
+      ],
+      "note": "Darshan closes during each aarti and during Naivedya (11:45-12:20).",
+      "source": "https://mahalakshmi-temple.com/darshan",
+      "confidence": "official"
+    },
+    "shirdi": {
+      "open": "04:45",
+      "morning": [
+        {
+          "name": "Kakad Aarti",
+          "time": "05:15"
+        },
+        {
+          "name": "Mid-day Aarti",
+          "time": "12:00"
+        }
+      ],
+      "evening": [
+        {
+          "name": "Shej Aarti",
+          "time": "22:00"
+        }
+      ],
+      "note": "Darshan in Samadhi Mandir begins 06:25. Dhoop Aarti is at sunset (no fixed clock time). Temple closes after Shej Aarti.",
+      "source": "https://sai.org.in/en/",
+      "confidence": "official"
+    },
+    "pandharpur": {
+      "morning": [
+        {
+          "name": "Kakad Aarti",
+          "time": "04:00"
+        },
+        {
+          "name": "Madhyan Aarti",
+          "time": "10:00"
+        }
+      ],
+      "evening": [
+        {
+          "name": "Dhoop Aarti",
+          "time": "18:00"
+        },
+        {
+          "name": "Shej Aarti",
+          "time": "22:30"
+        }
+      ],
+      "note": "Official 'Daily Programme' (rounded times; open/close hours aren't listed). Secondary sites give Dhoop Aarti 18:45 and Shej Aarti 23:30-00:00, with darshan roughly 06:00-23:15. Timings change around Ashadhi and Kartiki Ekadashi.",
+      "source": "https://vitthalrukminimandir.org/images/home.html",
+      "confidence": "official"
+    },
+    "kolhapur-ambabai": {
+      "open": "04:00",
+      "close": "22:30",
+      "morning": [
+        {
+          "name": "Kakad Aarti",
+          "time": "05:30"
+        }
+      ],
+      "evening": [
+        {
+          "name": "Dhup Aarti",
+          "time": "20:00"
+        },
+        {
+          "name": "Shej Aarti",
+          "time": "22:00"
+        }
+      ],
+      "note": "Official schedule: temple opens 04:00, Padyapooja 05:00, Kakad Aarti begins 05:30 (the timeline label shows 08:00 but its own text says 05:30), Mahapooja 08:30 and 11:30, Alankar Pooja 13:30, Dhup Aarti bell at 20:00, Shej Aarti 22:00, temple closes 22:30. Longer hours during Navratri and Kiranotsav.",
+      "source": "https://www.mahalaxmikolhapur.com/",
+      "confidence": "official"
+    },
+    "trimbakeshwar": {
+      "open": "05:30",
+      "close": "21:00",
+      "morning": [
+        {
+          "name": "Morning Puja",
+          "time": "07:00"
+        }
+      ],
+      "evening": [
+        {
+          "name": "Evening Puja",
+          "time": "19:00"
+        }
+      ],
+      "note": "Trust's daily programme: Morning Puja 07:00-08:30, Mid-day Puja 10:45-12:30, Evening Puja from 19:00 (the trust page misprints it as AM). Darshan 05:30-21:00. IMPORTANT: news reports (Punekar News, UNI) say the Nashik Collector closed the temple to devotees from about 5 Dec 2026 to 31 Jan 2027 for Simhastha Kumbh works (one UNI post says 7 Dec 2026 to 28 Feb 2027); daily rituals continue.",
+      "source": "https://trimbakeshwartrust.com/daily_programme",
+      "confidence": "official"
+    },
+    "jagannath-puri": {
+      "morning": [
+        {
+          "name": "Mangala Alati",
+          "time": "05:30"
+        }
+      ],
+      "evening": [
+        {
+          "name": "Sandhya Alati",
+          "time": "18:00"
+        },
+        {
+          "name": "Badasinghara Besha",
+          "time": "21:00"
+        }
+      ],
+      "note": "Dwaraphita (doors open) by 04:30; Pahuda (closing) about 23:30. The temple says ritual times are not always followed exactly; public darshan is paused during niti (e.g. Sandhya Dhupa 18:30-20:00).",
+      "source": "https://www.shreejagannatha.in/daily-rituals/",
+      "confidence": "official"
+    },
+    "mayapur": {
+      "open": "04:30",
+      "close": "20:30",
+      "midday_close": {
+        "from": "13:00",
+        "to": "16:00"
+      },
+      "morning": [
+        {
+          "name": "Mangala Arati",
+          "time": "04:30"
+        },
+        {
+          "name": "Darshan Arati",
+          "time": "07:00"
+        },
+        {
+          "name": "Rajabhoga Arati",
+          "time": "11:45"
+        }
+      ],
+      "evening": [
+        {
+          "name": "Dhoop Arati",
+          "time": "16:00"
+        },
+        {
+          "name": "Sandhya Arati",
+          "time": "18:30"
+        },
+        {
+          "name": "Shayan Arati",
+          "time": "20:15"
+        }
+      ],
+      "note": "Afternoon reopening taken as the 16:00 Dhoop Arati.",
+      "source": "https://www.mayapur.com/",
+      "confidence": "official"
+    },
+    "dakshineswar": {
+      "open": "06:30",
+      "close": "19:30",
+      "midday_close": {
+        "from": "12:30",
+        "to": "15:30"
+      },
+      "morning": [
+        {
+          "name": "Mangal Aarti",
+          "time": "04:00"
+        }
+      ],
+      "evening": [
+        {
+          "name": "Sandhya Aarti",
+          "time": "18:30"
+        },
+        {
+          "name": "Shital Bhog and Shayan",
+          "time": "20:00"
+        }
+      ],
+      "note": "Doubtful: the same official site also says that from October to March the mandir is open 06:00-12:30 and 15:00-20:30. Board of Trustees may change timings.",
+      "source": "https://www.dakshineswarkalitemple.org/",
+      "confidence": "official"
+    },
+    "kamakhya": {
+      "open": "08:00",
+      "close": "17:15",
+      "midday_close": {
+        "from": "13:00",
+        "to": "14:30"
+      },
+      "evening": [
+        {
+          "name": "Aarati of Goddess",
+          "time": "19:30"
+        }
+      ],
+      "note": "Official programme: Snana of the Pithasthana 05:30, Nitya puja 06:00, doors open for devotees 08:00, closed 13:00-14:30 for cooked offerings, doors close for the night 17:15, Aarati 19:30 (after public doors close). During Sharadiya Durga Puja the site lists doors open 09:00 and close at sunset.",
+      "source": "https://maakamakhya.org/",
+      "confidence": "official"
+    },
+    "tirumala": {
+      "open": "07:00",
+      "close": "01:00",
+      "morning": [
+        {
+          "name": "Suprabhatam",
+          "time": "03:00"
+        },
+        {
+          "name": "Thomala Seva",
+          "time": "03:30"
+        }
+      ],
+      "evening": [
+        {
+          "name": "Sahasra Deepalankarana Seva",
+          "time": "17:00"
+        },
+        {
+          "name": "Ekanta Seva",
+          "time": "01:30"
+        }
+      ],
+      "note": "Monday programme: darshan 07:00-19:00 and 20:00-01:00 (past midnight), Ekanta Seva 01:30. Darshan hours differ by weekday (e.g. Wednesday from 09:30; Friday Abhishekam).",
+      "source": "https://www.tirumala.org/DailySevas.aspx",
+      "confidence": "official"
+    },
+    "kanaka-durga": {
+      "open": "05:00",
+      "close": "22:00",
+      "midday_close": {
+        "from": "11:45",
+        "to": "12:30"
+      },
+      "morning": [
+        {
+          "name": "Suprabhatam",
+          "time": "04:00"
+        }
+      ],
+      "evening": [
+        {
+          "name": "Pancha Harathi",
+          "time": "17:45"
+        }
+      ],
+      "note": "Official darshan timings: morning darshan 05:00-11:45, Naivedyam break 11:45-12:30, afternoon darshan 12:30-17:45, Pancha Harathi 17:45-18:30 (no darshan), night darshan 18:30-22:00. Suprabhatam 04:00 comes from another block of the same site that also lists Ekanta Seva at 21:30 and evening darshan to 21:00, so the closing time may be 21:00 on some days.",
+      "source": "https://kanakadurgamma.org/",
+      "confidence": "official"
+    },
+    "mantralayam": {
+      "open": "06:00",
+      "midday_close": {
+        "from": "14:00",
+        "to": "16:00"
+      },
+      "note": "Official srsmatha.org lists no darshan hours (only seva sankalpa about 07:30 and rathotsava about 18:30). Secondary sites agree on darshan 06:00-14:00 and 16:00 onward (garbha gruha cleaning 14:00-16:00); evening close is 20:30 per the Matha's Facebook page vs 21:00 per VedaMandir/Yatradham, so it is left out.",
+      "source": "https://vedamandir.com/en/temples/sri-raghavendra-swamy-mutt-mantralayam",
+      "confidence": "secondary"
+    },
+    "guruvayur": {
+      "open": "03:00",
+      "close": "21:15",
+      "morning": [
+        {
+          "name": "Nirmalyam",
+          "time": "03:00"
+        },
+        {
+          "name": "Usha Pooja",
+          "time": "04:30"
+        },
+        {
+          "name": "Ucha Pooja",
+          "time": "11:30"
+        }
+      ],
+      "evening": [
+        {
+          "name": "Deeparadhana",
+          "time": "18:00"
+        },
+        {
+          "name": "Athazha Pooja",
+          "time": "19:45"
+        }
+      ],
+      "note": "Times are approximate and vary on Udayasthamana pooja and special days. Afternoon closing (about 13:30-16:30) is not confirmed. Official Devaswom site lists no timings.",
+      "source": "https://guruvayoor.org/pooja-time.htm",
+      "confidence": "secondary"
+    },
+    "dharmasthala": {
+      "open": "06:30",
+      "close": "20:30",
+      "midday_close": {
+        "from": "14:30",
+        "to": "17:00"
+      },
+      "morning": [
+        {
+          "name": "Maha Pooja (midday)",
+          "time": "12:00"
+        }
+      ],
+      "evening": [
+        {
+          "name": "Maha Pooja",
+          "time": "20:30"
+        }
+      ],
+      "note": "Official site lists only office hours. Secondary sites: sarva darshan 06:30-11:00 and 12:15-14:30, closed 14:30-17:00 (some say 14:00-17:00), darshan 17:00-20:30/20:40, night Maha Pooja 20:30-20:45 then Nithyabali. Hours are often longer on Sundays, Mondays and festival days.",
+      "source": "https://templesinindiainfo.com/sri-dharmasthala-manjunatha-temple-timings-history-pooja-festivals/",
+      "confidence": "secondary"
+    },
+    "meenakshi": {
+      "open": "05:00",
+      "close": "22:00",
+      "midday_close": {
+        "from": "12:30",
+        "to": "16:00"
+      },
+      "morning": [
+        {
+          "name": "Thiruvanandal Pooja",
+          "time": "05:30"
+        },
+        {
+          "name": "Vila Pooja",
+          "time": "06:30"
+        },
+        {
+          "name": "Kalasandhi Pooja",
+          "time": "10:30"
+        }
+      ],
+      "evening": [
+        {
+          "name": "Maalai Pooja",
+          "time": "16:30"
+        },
+        {
+          "name": "Arthajama Pooja",
+          "time": "19:30"
+        },
+        {
+          "name": "Palliyarai Pooja",
+          "time": "21:30"
+        }
+      ],
+      "note": "Official page lists no separate Uchikalam pooja. Daily pooja timings may change during festivals.",
+      "source": "https://maduraimeenakshi.hrce.tn.gov.in/hrcehome/index_temple.php?tid=31962&action=pooja_info",
+      "confidence": "official"
+    },
+    "palani": {
+      "open": "05:45",
+      "close": "20:00",
+      "morning": [
+        {
+          "name": "Vila Pooja",
+          "time": "06:40"
+        },
+        {
+          "name": "Sirukala Santhi",
+          "time": "08:00"
+        },
+        {
+          "name": "Kalasandhi Pooja",
+          "time": "09:00"
+        },
+        {
+          "name": "Uchikalam Pooja",
+          "time": "12:00"
+        }
+      ],
+      "evening": [
+        {
+          "name": "Sayaratchai Pooja",
+          "time": "17:30"
+        },
+        {
+          "name": "Irakkala Pooja",
+          "time": "20:30"
+        }
+      ],
+      "note": "Open continuously, no midday break. Official page: on all days of Margazhi month (from mid-December) and on major festivals the shrine opens at 04:00 and closes after 21:00 depending on crowd.",
+      "source": "https://palanimurugan.hrce.tn.gov.in/hrcehome/index_temple.php?tid=32203&action=pooja_info",
+      "confidence": "official"
+    },
+    "srirangam": {
+      "open": "06:00",
+      "close": "21:00",
+      "midday_close": {
+        "from": "12:30",
+        "to": "14:15"
+      },
+      "morning": [
+        {
+          "name": "Viswaroopa Pooja",
+          "time": "06:15"
+        },
+        {
+          "name": "Pongal Pooja",
+          "time": "07:15"
+        }
+      ],
+      "evening": [
+        {
+          "name": "Ksheerannam",
+          "time": "17:30"
+        },
+        {
+          "name": "Aravanai",
+          "time": "21:30"
+        }
+      ],
+      "note": "No darshan also during 07:15-09:00 (Pongal pooja) and 17:30-19:00 (Ksheerannam). No Viswaroopa darshan in Margazhi month or on festival days. Timings change during festivals such as Vaikunta Ekadasi (Dec-Jan). Arrive an hour before darshan closes.",
+      "source": "https://srirangamranganathar.hrce.tn.gov.in/hrcehome/index_temple.php?tid=25700&action=pooja_info",
+      "confidence": "official"
+    },
+    "tiruchendur": {
+      "open": "04:00",
+      "close": "21:00",
+      "morning": [
+        {
+          "name": "Subrabhatham Pooja",
+          "time": "05:10"
+        },
+        {
+          "name": "Viswaroopa Pooja",
+          "time": "05:30"
+        },
+        {
+          "name": "Kalasandhi Pooja",
+          "time": "08:00"
+        },
+        {
+          "name": "Uchikalam Pooja",
+          "time": "12:00"
+        }
+      ],
+      "evening": [
+        {
+          "name": "Sayaratchai Pooja",
+          "time": "17:00"
+        },
+        {
+          "name": "Palliyarai Pooja",
+          "time": "20:45"
+        }
+      ],
+      "note": "Open continuously, no midday break. Official page: in Margazhi month (from mid-December) the temple opens at 03:00 and closes at 20:00; festival days differ. Free queue line allowed only up to 19:30.",
+      "source": "https://tiruchendurmurugan.hrce.tn.gov.in/hrcehome/index_temple.php?tid=38271&action=pooja_info",
+      "confidence": "official"
+    },
+    "baidyanath": {
+      "open": "04:00",
+      "midday_close": {
+        "from": "16:00",
+        "to": "18:00"
+      },
+      "morning": [
+        {
+          "name": "Kancha Jal Puja",
+          "time": "04:10"
+        }
+      ],
+      "evening": [
+        {
+          "name": "Shringar Puja",
+          "time": "18:10"
+        }
+      ],
+      "note": "Official schedule: pat opens 04:00, Kancha Jal 04:10, pat closes 16:00, reopens 18:00, Shringar Puja 18:10, pat closes 20:00. The same site's header says 'Open daily 04:00-21:00', so the night closing (20:00 vs 21:00) is left out. Extended hours in Shravani Mela and Mahashivratri.",
+      "source": "https://babadham.org/timings/",
+      "confidence": "official"
+    },
+    "grishneshwar": {
+      "open": "05:30",
+      "close": "21:30",
+      "morning": [
+        {
+          "name": "Kakad Aarti",
+          "time": "05:30"
+        }
+      ],
+      "note": "No confirmed official trust website. Incredible India lists 05:30-21:30 with aartis at 05:30, 12:00, 19:00 and 21:30; other sites disagree on the evening aarti (18:30, 19:30, 20:00) and on whether there is a midday break, so those are left out. Shravan hours are longer (about 03:00-23:00).",
+      "source": "https://www.incredibleindia.gov.in/en/maharashtra/chhatrapati-sambhaji-nagar/grishneshwar-temple",
+      "confidence": "secondary"
+    },
+    "srisailam": {
+      "open": "06:00",
+      "morning": [
+        {
+          "name": "Suprabhatam",
+          "time": "03:30"
+        },
+        {
+          "name": "Maha Mangala Harathi",
+          "time": "04:30"
+        }
+      ],
+      "evening": [
+        {
+          "name": "Pradoshakala Maha Mangala Harathi",
+          "time": "17:30"
+        }
+      ],
+      "note": "From the Devasthanam's own seva descriptions (Suprabhatam 03:30, Maha Mangala Harathi 04:30, evening Maha Mangala Harathi 17:30) and FAQ (darshan from 06:00). Older secondary sites give Suprabhatam 05:00 and evening harathi 17:20-18:00, a 15:30-16:30 break and 22:00 closing; the official site gives Ekantha Seva at both 21:00 and 22:30, so close is left out.",
+      "source": "https://www.srisailadevasthanam.org/",
+      "confidence": "official"
+    },
+    "rameswaram": {
+      "open": "05:00",
+      "close": "20:00",
+      "midday_close": {
+        "from": "13:00",
+        "to": "15:00"
+      },
+      "morning": [
+        {
+          "name": "Thiruvanandal Pooja",
+          "time": "06:00"
+        },
+        {
+          "name": "Vila Pooja",
+          "time": "07:00"
+        },
+        {
+          "name": "Kalasandhi Pooja",
+          "time": "10:00"
+        },
+        {
+          "name": "Uchikalam Pooja",
+          "time": "12:00"
+        }
+      ],
+      "evening": [
+        {
+          "name": "Sayaratchai Pooja",
+          "time": "18:00"
+        },
+        {
+          "name": "Arthajama Pooja",
+          "time": "20:30"
+        }
+      ],
+      "note": "Temple opens 04:00; devotees admitted from 05:00 with Spadika Linga darshan 05:00-06:00, then main shrine darshan 06:00-13:00. Reopens 15:00, darshan 15:15-20:00; temple closes 21:00.",
+      "source": "https://rameswaramramanathar.hrce.tn.gov.in/hrcehome/index_temple.php?tid=35671&action=pooja_info",
+      "confidence": "official"
+    },
+    "naina-devi": {
+      "open": "04:00",
+      "close": "22:00",
+      "note": "Trust website: normal days 04:00-22:00; Navratras 02:00-24:00. No official aarti times found; secondary sites disagree.",
+      "source": "https://srinainadevi.com/",
+      "confidence": "official"
+    },
+    "kalighat": {
+      "open": "05:00",
+      "close": "22:30",
+      "midday_close": {
+        "from": "14:00",
+        "to": "17:00"
+      },
+      "evening": [
+        {
+          "name": "Sandhya Aarti",
+          "time": "18:30"
+        }
+      ],
+      "note": "No official website. Most sites agree on 05:00-14:00 and 17:00-22:30 (Yatradham says 23:30 on Tue/Sat/Sun). Mangal Aarti is given as 04:00, 05:00 or 05:30 by different sites, so it is left out.",
+      "source": "https://blog.yatradham.org/kalighat-temple-timings-pass/",
+      "confidence": "secondary"
+    },
+    "tarapith": {
+      "open": "05:30",
+      "close": "22:00",
+      "midday_close": {
+        "from": "12:00",
+        "to": "13:30"
+      },
+      "evening": [
+        {
+          "name": "Sandhya Aarti",
+          "time": "18:00"
+        }
+      ],
+      "note": "No official schedule published. Most sites: darshan 05:30-12:00, closed 12:00-13:30 for bhog, 13:30-18:00, closed 18:00-19:30 for Sandhya Aarti, 19:30-22:00. A few sites give quite different hours (e.g. 04:00-13:00 and 16:00-22:00).",
+      "source": "https://vedamandir.com/en/temples/tarapith-temple",
+      "confidence": "secondary"
+    }
+  }
+}

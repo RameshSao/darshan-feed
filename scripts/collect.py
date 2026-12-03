@@ -116,42 +116,32 @@ def parse_feed(xml: bytes) -> list[dict]:
 def live_now(channel_id: str) -> dict | None:
     """The channel's current live stream, or None.
 
-    youtube.com/channel/<id>/live carries the player data of the running stream
-    when there is one (videoDetails.isLive); otherwise the channel page or an
-    upcoming stream.
+    youtube.com/channel/<id>/live shows the running stream when there is one.
+    Its page data names that video (currentVideoEndpoint) and, while it is live,
+    marks the view counter live ("12 watching now", "isLive":true). This part is
+    there even when YouTube hides the player behind a sign-in check, which it
+    does for cloud servers such as GitHub's.
     """
     html = fetch(LIVE_PAGE.format(channel_id)).decode("utf-8", "ignore")
-    # The player data sits in different scripts depending on the page variant
-    # (servers abroad get a lighter page), so look for videoDetails anywhere.
-    details = {}
-    for m in re.finditer(r'"videoDetails":\s*\{', html):
-        try:
-            obj, _ = json.JSONDecoder().raw_decode(html[m.end() - 1:])
-        except ValueError:
-            continue
-        if obj.get("videoId"):
-            details = obj
-            break
-    vid = details.get("videoId", "")
-    live = (details.get("isLive") is True and not details.get("isUpcoming")
-            and details.get("channelId") in (None, channel_id)
-            and re.fullmatch(r"[A-Za-z0-9_-]{11}", vid or ""))
-    if "--debug-live" in sys.argv and not details:
-        k = html.find('"isLive":true')
-        ps = re.search(r'"playabilityStatus":\{"status":"([A-Z_]+)"', html)
-        cv = re.search(r'"currentVideoEndpoint":\{.{0,400}?"videoId":"([A-Za-z0-9_-]{11})"', html)
-        print(f"    ctx {channel_id}: status={ps.group(1) if ps else None} "
-              f"current={cv.group(1) if cv else None} "
-              f"around={html[max(0, k - 160):k + 40]!r}", file=sys.stderr)
+    current = re.search(
+        r'"currentVideoEndpoint":\{.{0,800}?(?:"videoId":"|watch\?v=)([A-Za-z0-9_-]{11})', html)
+    # The view counter of the current video: "isLive":true follows it while live.
+    counter = re.search(r'"videoViewCountRenderer":\{.{0,300}?"isLive":true', html)
+    title_m = re.search(
+        r'"title":\{"runs":\[\{"text":"((?:[^"\\]|\\.)*)"\}\]\},"viewCount":\{"videoViewCountRenderer"',
+        html)
+    live = bool(current and counter)
     if "--debug-live" in sys.argv:
-        print(f"    live? {channel_id}: player={'yes' if details else 'no'} "
-              f"isLive={details.get('isLive')} upcoming={details.get('isUpcoming')} "
-              f"-> {'LIVE ' + vid if live else 'no'} "
-              f"[{len(html)}b, isLive:true x{html.count(chr(34) + 'isLive' + chr(34) + ':true')}, "
-              f"videoId x{html.count(chr(34) + 'videoId' + chr(34))}]", file=sys.stderr)
+        print(f"    live? {channel_id}: current={current.group(1) if current else None} "
+              f"live-counter={'yes' if counter else 'no'}", file=sys.stderr)
     if not live:
         return None
-    return {"video_id": vid, "title": str(details.get("title", ""))[:160]}
+    raw = title_m.group(1) if title_m else ""
+    try:
+        title = json.loads(f'"{raw}"')
+    except ValueError:
+        title = raw
+    return {"video_id": current.group(1), "title": title[:160]}
 
 
 def is_darshan(title: str) -> bool:
