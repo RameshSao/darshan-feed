@@ -35,6 +35,7 @@ LIVE_PAGE = "https://www.youtube.com/channel/{}/live"
 NS = {
     "a": "http://www.w3.org/2005/Atom",
     "yt": "http://www.youtube.com/xml/schemas/2015",
+    "media": "http://search.yahoo.com/mrss/",
 }
 USER_AGENT = "Mozilla/5.0 (compatible; darshan-feed/1.0)"
 
@@ -106,6 +107,11 @@ def parse_feed(xml: bytes) -> list[dict]:
         published = entry.findtext("a:published", default="", namespaces=NS)
         if not vid or not re.fullmatch(r"[A-Za-z0-9_-]{11}", vid) or not published:
             continue
+        # A stream scheduled for later (often tomorrow's aarti) is listed
+        # already, with no views yet; it can't be watched, so it is skipped.
+        stats = entry.find("media:group/media:community/media:statistics", NS)
+        if stats is not None and stats.get("views") == "0":
+            continue
         videos.append({
             "video_id": vid,
             "title": title[:160],
@@ -157,14 +163,44 @@ def age_hours(v: dict, now: dt.datetime) -> float:
     return (now - published.replace(tzinfo=dt.timezone.utc)).total_seconds() / 3600
 
 
+def darshan_videos(videos: list[dict], match_any: bool = False) -> list[dict]:
+    """match_any: the channel posts only darshan, often titled with just the date."""
+    return [v for v in videos
+            if (match_any and not NOT_DARSHAN.search(v["title"])) or is_darshan(v["title"])]
+
+
 def pick(videos: list[dict], now: dt.datetime,
          match_any: bool = False) -> tuple[dict | None, dict | None]:
-    """match_any: the channel posts only darshan, often titled with just the date."""
-    darshan = [v for v in videos
-               if (match_any and not NOT_DARSHAN.search(v["title"])) or is_darshan(v["title"])]
+    darshan = darshan_videos(videos, match_any)
     today = next((v for v in darshan if age_hours(v, now) <= TODAY_HOURS), None)
     latest = next((v for v in darshan if age_hours(v, now) <= LATEST_DAYS * 24), None)
     return today, latest
+
+
+# Most clips shown for one day; a few channels post a dozen homams a day.
+MAX_CLIPS = 8
+IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
+
+
+def todays_clips(videos: list[dict], now: dt.datetime,
+                 match_any: bool = False) -> list[dict]:
+    """Every darshan clip posted on today's date in India (mangala, shringar,
+    sandhya, shayan...), newest first. A clip with the same title as a newer
+    one (a re-posted stream) is left out."""
+    today = now.astimezone(IST).date()
+    clips, seen = [], set()
+    for v in darshan_videos(videos, match_any):
+        posted = dt.datetime.strptime(v["published"], "%Y-%m-%dT%H:%M:%SZ")             .replace(tzinfo=dt.timezone.utc).astimezone(IST)
+        if posted.date() != today:
+            continue
+        key = re.sub(r"\W+", "", v["title"].lower())
+        if key in seen:
+            continue
+        seen.add(key)
+        clips.append(v)
+        if len(clips) == MAX_CLIPS:
+            break
+    return clips
 
 
 PHOTO_SOURCES = ROOT / "data" / "photo_sources.json"
@@ -391,11 +427,14 @@ def main() -> int:
         out["channel_url"] = f"https://www.youtube.com/channel/{cid}" if cid else ""
         out["live_url"] = f"https://www.youtube.com/channel/{cid}/live" if cid else ""
         out["today"] = out["latest"] = out["live"] = None
+        out["clips"] = []
         try:
             if cid:
-                today, latest = pick(parse_feed(fetch(FEED.format(cid))), now,
-                                     match_any=t.get("match") == "any")
+                videos = parse_feed(fetch(FEED.format(cid)))
+                match_any = t.get("match") == "any"
+                today, latest = pick(videos, now, match_any=match_any)
                 out["today"], out["latest"] = today, latest
+                out["clips"] = todays_clips(videos, now, match_any=match_any)
         except Exception as exc:
             failed.append(t["id"])
             problems[t["id"]] = f"YouTube feed could not be read: {str(exc)[:120]}"
