@@ -1,0 +1,77 @@
+name: Daily Darshan feed
+
+# Reads each temple's public YouTube feed and publishes darshan.json on the
+# `feed` branch. The app reads:
+#   https://raw.githubusercontent.com/<owner>/<repo>/feed/darshan.json
+#
+# Cost: nothing. Public repos get unlimited standard-runner minutes; one run takes
+# about a minute. No API keys or secrets are used.
+# History: `feed` is replaced by a single commit on every run, so the repo never
+# grows from these updates.
+
+on:
+  schedule:
+    # IST = UTC + 5:30. Morning aarti, midday, evening aarti.
+    - cron: '50 0 * * *'    # 06:20 IST
+    - cron: '30 4 * * *'    # 10:00 IST
+    - cron: '0 13 * * *'    # 18:30 IST
+  workflow_dispatch:
+
+permissions:
+  contents: write   # push the feed branch
+  actions: write    # keep this schedule switched on (see last step)
+
+concurrency:
+  group: darshan-feed
+  cancel-in-progress: false
+
+jobs:
+  feed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+
+      - name: Get the last published feed (keeps pictures when a feed fails)
+        run: |
+          curl -fsSL "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/feed/darshan.json" \
+            -o data/darshan.json || echo "No earlier feed yet."
+
+      - name: Collect today's darshan
+        run: python3 -I scripts/collect.py
+
+      - name: Check the file before publishing
+        run: |
+          python3 -I - <<'PY'
+          import json
+          d = json.load(open("data/darshan.json", encoding="utf-8"))
+          assert d["schema"] == 1 and len(d["temples"]) >= 10, "feed looks wrong"
+          print(len(d["temples"]), "temples OK")
+          PY
+
+      - name: Publish to the feed branch
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p /tmp/pub && cp data/darshan.json /tmp/pub/
+          cd /tmp/pub
+          git init -q -b feed
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add darshan.json
+          git commit -q -m "Darshan feed $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -q --force "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" feed
+
+      # GitHub turns off scheduled workflows in a repo with no activity for 60 days.
+      # Re-enabling it once a month keeps the feed running with no manual step.
+      - name: Keep the schedule on
+        if: github.event_name == 'schedule' && github.event.schedule == '50 0 * * *'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ "$(date -u +%d)" = "01" ]; then
+            gh api -X PUT "repos/${GITHUB_REPOSITORY}/actions/workflows/darshan.yml/enable"
+          fi
