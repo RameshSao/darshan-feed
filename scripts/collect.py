@@ -32,6 +32,10 @@ HEALTH = ROOT / "data" / "health.json"
 
 FEED = "https://www.youtube.com/feeds/videos.xml?channel_id={}"
 LIVE_PAGE = "https://www.youtube.com/channel/{}/live"
+WATCH_PAGE = "https://www.youtube.com/watch?v={}"
+# A video's ads are looked up again after this long (creators can turn them
+# on later); new videos are looked up on the run that finds them.
+ADS_RECHECK_HOURS = 24
 NS = {
     "a": "http://www.w3.org/2005/Atom",
     "yt": "http://www.youtube.com/xml/schemas/2015",
@@ -152,6 +156,71 @@ def live_now(channel_id: str) -> dict | None:
     except ValueError:
         title = raw
     return {"video_id": current.group(1), "title": title[:160]}
+
+
+def has_ads(video_id: str) -> bool | None:
+    """Whether YouTube can play ads on this video, or None if unknown.
+
+    YouTube's API has no such field, so this reads the public watch page: a
+    video that can carry ads lists its ad slots there (adPlacements,
+    playerAds or adSlots); one that can't has none. If the page is not a
+    playable video (a sign-in or bot check, removed, private), the answer
+    is unknown rather than "no ads".
+    """
+    html = fetch(WATCH_PAGE.format(video_id)).decode("utf-8", "ignore")
+    status = re.search(r'"playabilityStatus":\{"status":"([A-Z_]+)"', html)
+    if not status or status.group(1) not in ("OK", "LIVE_STREAM_OFFLINE"):
+        return None
+    return bool(re.search(r'"(?:adPlacements|playerAds|adSlots)"\s*:', html))
+
+
+def _videos_of(t: dict) -> list[dict]:
+    """Every video entry a temple carries in the feed."""
+    out = [t.get(k) for k in ("live", "today", "latest")]
+    return [v for v in out + list(t.get("clips") or []) if v and v.get("video_id")]
+
+
+def mark_ads(temples: list[dict], previous: dict, now: dt.datetime) -> tuple[int, int, int]:
+    """Sets "ads" (true/false) and "ads_checked" on every video.
+
+    The app plays a video in the app only when "ads" is false; any other video
+    opens on YouTube. Answers from earlier runs are reused for a day; an
+    unknown answer keeps the last known one. Returns (with ads, without, unknown).
+    """
+    known: dict[str, dict] = {}
+    for t in previous.values():
+        for v in _videos_of(t):
+            if "ads" in v:
+                known[v["video_id"]] = v
+    stamp = now.strftime("%Y-%m-%dT%H:%M:%SZ")
+    videos = [v for t in temples for v in _videos_of(t)]
+    todo = []
+    for v in videos:
+        k = known.get(v["video_id"])
+        if k:
+            try:
+                age = (now - dt.datetime.fromisoformat(k["ads_checked"].replace("Z", "+00:00")))
+            except (KeyError, ValueError):
+                age = None
+            v["ads"], v["ads_checked"] = k["ads"], k.get("ads_checked", stamp)
+            if age is not None and age.total_seconds() < ADS_RECHECK_HOURS * 3600:
+                continue
+        todo.append(v)
+    answers: dict[str, bool | None] = {}
+    for vid in dict.fromkeys(v["video_id"] for v in todo):
+        try:
+            answers[vid] = has_ads(vid)
+        except Exception as exc:
+            print(f"  ! ads check {vid}: {exc}", file=sys.stderr)
+            answers[vid] = None
+        time.sleep(0.3)  # be polite to YouTube
+    for v in todo:
+        a = answers.get(v["video_id"])
+        if a is not None:
+            v["ads"], v["ads_checked"] = a, stamp
+    with_ads = sum(1 for v in videos if v.get("ads") is True)
+    without = sum(1 for v in videos if v.get("ads") is False)
+    return with_ads, without, len(videos) - with_ads - without
 
 
 def is_darshan(title: str) -> bool:
@@ -472,6 +541,11 @@ def main() -> int:
         temples.append(out)
         time.sleep(0.4)  # be polite to YouTube
 
+    ads_on, ads_off, ads_unknown = mark_ads(temples, previous, now)
+    print(f"ads: {ads_on} videos with ads, {ads_off} without, {ads_unknown} unknown")
+    if ads_unknown and ads_unknown > (ads_on + ads_off):
+        problems["ads check"] = (f"Ads unknown for {ads_unknown} videos: YouTube's watch page "
+                                 "may be asking for sign-in; those videos open on YouTube")
     with_today = sum(1 for t in temples if t["today"])
     live = sum(1 for t in temples if t["live"])
     with_photos = sum(1 for t in temples if t["photos"])
@@ -485,7 +559,8 @@ def main() -> int:
         for t in temples:
             v = t["today"] or t["latest"]
             mark = "LIVE  " if t["live"] else "TODAY " if t["today"] else ("old   " if v else "none  ")
-            print(f"  {mark}{t['id']:22} {v['title'][:60] if v else ''}")
+            ads = {True: "ads ", False: "    ", None: "?   "}[(v or {}).get("ads")]
+            print(f"  {mark}{ads}{t['id']:22} {v['title'][:60] if v else ''}")
         return 0
 
     feed = {
