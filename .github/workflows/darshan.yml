@@ -19,6 +19,7 @@ on:
 permissions:
   contents: write   # push the feed branch
   actions: write    # keep this schedule switched on (see last step)
+  issues: write     # open or close the "feed needs a look" issue
 
 concurrency:
   group: darshan-feed
@@ -38,6 +39,8 @@ jobs:
         run: |
           curl -fsSL "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/feed/darshan.json" \
             -o data/darshan.json || echo "No earlier feed yet."
+          curl -fsSL "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/feed/health.json" \
+            -o data/health.json || echo "No earlier health file yet."
 
       - name: Collect today's darshan
         run: python3 -I scripts/collect.py
@@ -55,14 +58,35 @@ jobs:
         env:
           TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          mkdir -p /tmp/pub && cp data/darshan.json /tmp/pub/
+          mkdir -p /tmp/pub && cp data/darshan.json data/health.json /tmp/pub/
           cd /tmp/pub
           git init -q -b feed
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add darshan.json
+          git add darshan.json health.json
           git commit -q -m "Darshan feed $(date -u +%Y-%m-%dT%H:%MZ)"
           git push -q --force "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" feed
+
+      # Sources that keep failing open one issue (GitHub emails the repo owner);
+      # it updates quietly while problems last and closes when all are fixed.
+      # A failed run itself is emailed by GitHub as a failed workflow.
+      - name: Report lasting source problems
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          python3 -I scripts/health_report.py > /tmp/report.md
+          num=$(gh issue list --state open --label feed-health --json number -q '.[0].number')
+          if [ -s /tmp/report.md ]; then
+            if [ -n "$num" ]; then
+              gh issue edit "$num" --body-file /tmp/report.md
+            else
+              gh label create feed-health --color d93f0b --force
+              gh issue create --title "Darshan feed needs a look" --label feed-health --body-file /tmp/report.md
+            fi
+          elif [ -n "$num" ]; then
+            gh issue close "$num" --comment "All sources are working again."
+          fi
 
       # GitHub turns off scheduled workflows in a repo with no activity for 60 days.
       # Re-enabling it once a month keeps the feed running with no manual step.

@@ -26,6 +26,9 @@ ROOT = Path(__file__).resolve().parent.parent
 TEMPLES = ROOT / "data" / "temples.json"
 TIMINGS = ROOT / "data" / "timings.json"
 OUT = ROOT / "data" / "darshan.json"
+# Problems per source and since when, so only lasting ones are reported
+# (see scripts/health_report.py). Published next to darshan.json.
+HEALTH = ROOT / "data" / "health.json"
 
 FEED = "https://www.youtube.com/feeds/videos.xml?channel_id={}"
 LIVE_PAGE = "https://www.youtube.com/channel/{}/live"
@@ -360,6 +363,13 @@ def load_previous() -> dict:
         return {}
 
 
+def load_health() -> dict:
+    try:
+        return json.loads(HEALTH.read_text(encoding="utf-8")).get("problems", {})
+    except Exception:
+        return {}
+
+
 def main() -> int:
     check_only = "--check" in sys.argv
     registry = json.loads(TEMPLES.read_text(encoding="utf-8"))
@@ -371,6 +381,7 @@ def main() -> int:
     now = dt.datetime.now(dt.timezone.utc)
 
     temples, failed = [], []
+    problems: dict[str, str] = {}
     for t in registry["temples"]:
         cid = t.get("channel_id") or ""
         out = {k: t.get(k, "") for k in ("id", "name", "deity", "city", "state", "region",
@@ -387,6 +398,7 @@ def main() -> int:
                 out["today"], out["latest"] = today, latest
         except Exception as exc:
             failed.append(t["id"])
+            problems[t["id"]] = f"YouTube feed could not be read: {str(exc)[:120]}"
             print(f"  ! {t['id']}: {exc}", file=sys.stderr)
             prev = previous.get(t["id"], {})
             # Keep yesterday's picture; it is no longer "today".
@@ -406,8 +418,17 @@ def main() -> int:
                 out["photos"] = photos_for(t["id"], src, now)
             except Exception as exc:
                 print(f"  ! {t['id']} photos: {exc}", file=sys.stderr)
+                problems[t["id"] + " (photos)"] = f"Photo source failed: {str(exc)[:120]}"
                 prev = previous.get(t["id"], {})
                 out["photos"] = prev.get("photos") or []
+            else:
+                if not out["photos"]:
+                    problems[t["id"] + " (photos)"] = (
+                        f"No official photos in the last {PHOTO_DAYS} days ({src.get('type') or 'website'})")
+        if cid and t["id"] not in problems and not out["today"] and not out["latest"]:
+            problems[t["id"]] = f"No darshan video on its channel in {LATEST_DAYS} days"
+        if not cid and not src:
+            problems[t["id"]] = "No YouTube channel and no photo source"
         temples.append(out)
         time.sleep(0.4)  # be polite to YouTube
 
@@ -438,6 +459,18 @@ def main() -> int:
     }
     OUT.write_text(json.dumps(feed, ensure_ascii=False, indent=1) + "\n",
                    encoding="utf-8", newline="\n")
+    stamp = now.strftime("%Y-%m-%dT%H:%M:%SZ")
+    before = load_health()
+    health = {
+        "checked_at": stamp,
+        "problems": {
+            k: {"problem": v, "since": (before.get(k) or {}).get("since", stamp)}
+            for k, v in sorted(problems.items())
+        },
+    }
+    HEALTH.write_text(json.dumps(health, ensure_ascii=False, indent=1) + "\n",
+                      encoding="utf-8", newline="\n")
+    print(f"{len(problems)} source problems recorded in {HEALTH.relative_to(ROOT)}")
     print(f"Wrote {OUT.relative_to(ROOT)}")
     return 0
 
