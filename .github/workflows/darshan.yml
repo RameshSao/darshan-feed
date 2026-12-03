@@ -28,7 +28,7 @@ concurrency:
 jobs:
   feed:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 25  # about 2 minutes of work, then the wait for the next run
     steps:
       - name: Checkout
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
@@ -97,4 +97,23 @@ jobs:
         run: |
           if [ "$(date -u +%d%H)" = "0100" ]; then  # 1st of the month, 00:xx UTC
             gh api -X PUT "repos/${GITHUB_REPOSITORY}/actions/workflows/darshan.yml/enable"
+          fi
+
+      # GitHub's scheduler can start late, skip runs, or (on a new repo) not
+      # start at all. So each run also queues the next one about 15 minutes
+      # later; a workflow may start itself with workflow_dispatch. The
+      # concurrency group above keeps at most one run waiting, so the chain
+      # never multiplies, and the schedule restarts it if it ever breaks.
+      - name: Queue the next run
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          sleep 720
+          waiting=$(gh run list --workflow darshan.yml --json status             -q '[.[] | select(.status == "queued" or .status == "pending" or .status == "waiting")] | length')
+          if [ "${waiting:-0}" = "0" ]; then
+            gh workflow run darshan.yml
+          else
+            echo "A run is already waiting; not queueing another."
           fi
