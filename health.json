@@ -1,0 +1,13 @@
+{
+ "checked_at": "2026-12-19T15:27:13Z",
+ "problems": {
+  "ads check": {
+   "problem": "Ads unknown for 101 videos: YouTube's watch page may be asking for sign-in; those videos open on YouTube",
+   "since": "2026-12-15T00:46:11Z"
+  },
+  "iskcon-chowpatty (photos)": {
+   "problem": "No official photos in the last 2 days (telegram)",
+   "since": "2026-12-18T00:01:33Z"
+  }
+ }
+}
