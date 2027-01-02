@@ -1,0 +1,2791 @@
+{
+ "schema": 1,
+ "generated_at": "2027-01-02T12:05:52Z",
+ "live_checked_at": "2027-01-02T12:07:25Z",
+ "categories": [
+  {
+   "id": "jyotirlinga",
+   "label": "12 Jyotirlinga"
+  },
+  {
+   "id": "shakti-peeth",
+   "label": "Shakti Peeth"
+  },
+  {
+   "id": "char-dham",
+   "label": "Char Dham"
+  },
+  {
+   "id": "shiva",
+   "label": "Shiva"
+  },
+  {
+   "id": "devi",
+   "label": "Devi"
+  },
+  {
+   "id": "krishna",
+   "label": "Krishna"
+  },
+  {
+   "id": "ram",
+   "label": "Ram"
+  },
+  {
+   "id": "vishnu",
+   "label": "Vishnu"
+  },
+  {
+   "id": "hanuman",
+   "label": "Hanuman"
+  },
+  {
+   "id": "ganesh",
+   "label": "Ganesh"
+  },
+  {
+   "id": "murugan",
+   "label": "Murugan"
+  },
+  {
+   "id": "saints",
+   "label": "Saints"
+  },
+  {
+   "id": "ganga-aarti",
+   "label": "Ganga Aarti"
+  },
+  {
+   "id": "gurudwara",
+   "label": "Gurudwara"
+  }
+ ],
+ "regions": [
+  {
+   "id": "north",
+   "label": "North"
+  },
+  {
+   "id": "central",
+   "label": "Central"
+  },
+  {
+   "id": "west",
+   "label": "West"
+  },
+  {
+   "id": "east",
+   "label": "East"
+  },
+  {
+   "id": "south",
+   "label": "South"
+  },
+  {
+   "id": "international",
+   "label": "Outside India"
+  }
+ ],
+ "temples": [
+  {
+   "id": "ram-mandir-ayodhya",
+   "name": "Shri Ram Janmabhoomi Mandir",
+   "deity": "Shri Ram Lalla",
+   "city": "Ayodhya",
+   "state": "Uttar Pradesh",
+   "region": "north",
+   "categories": [
+    "ram"
+   ],
+   "channel_id": "UCIbhcJEGjI7fRfKiG_p0Mqg",
+   "website": "https://srjbtkshetra.org",
+   "needs_check": false,
+   "channel_url": "https://www.youtube.com/channel/UCIbhcJEGjI7fRfKiG_p0Mqg",
+   "live_url": "https://www.youtube.com/channel/UCIbhcJEGjI7fRfKiG_p0Mqg/live",
+   "today": {
+    "video_id": "nIN8CyPdGVM",
+    "title": "LIVE: Morning Arti of Prabhu Shriram Lalla at Ram Mandir Ayodhya 2 Jan 2027",
+    "published": "2027-01-02T01:23:24Z"
+   },
+   "latest": {
+    "video_id": "nIN8CyPdGVM",
+    "title": "LIVE: Morning Arti of Prabhu Shriram Lalla at Ram Mandir Ayodhya 2 Jan 2027",
+    "published": "2027-01-02T01:23:24Z"
+   },
+   "live": null,
+   "clips": [
+    {
+     "video_id": "nIN8CyPdGVM",
+     "title": "LIVE: Morning Arti of Prabhu Shriram Lalla at Ram Mandir Ayodhya 2 Jan 2027",
+     "published": "2027-01-02T01:23:24Z"
+    }
+   ],
+   "timings": {
+    "open": "07:00",
+    "close": "22:00",
+    "midday_close": {
+     "from": "12:30",
+     "to": "13:35"
+    },
+    "morning": [
+     {
+      "name": "Mangala Aarti",
+      "time": "04:30"
+     },
+     {
+      "name": "Shringar Aarti",
+      "time": "06:30"
+     },
+     {
+      "name": "Raj Bhog Aarti",
+      "time": "12:00"
+     }
+    ],
+    "evening": [
+     {
+      "name": "Sandhya Aarti",
+      "time": "19:00"
+     },
+     {
+      "name": "Shayan Aarti",
+      "time": "21:30"
+     }
+    ],
+    "note": "Winter schedule from 1 Nov 2026 as reported from the Trust's announcement (official site is behind a captcha). Gates open 04:00 but general darshan starts 07:00; passes needed for Mangala, Shringar and Shayan aartis. Short darshan pauses for bhog (08:00-08:10, 16:00-16:10, 18:45-19:00, 20:00-20:30, 21:15-21:30).",
+    "source": "https://curlytales.com/india/trending/ayodhya-ram-mandir-revises-darshan-timings-from-november-check-complete-schedule/",
+    "confidence": "secondary"
+   },
+   "photos": [],
+   "photo_credit": ""
+  },
+  {
+   "id": "kashi-vishwanath",
+   "name": "Shri Kashi Vishwanath",
+   "deity": "Lord Shiva (Jyotirlinga)",
+   "city": "Varanasi",
+   "state": "Uttar Pradesh",
+   "region": "north",
+   "categories": [
+    "jyotirlinga",
+    "shiva"
+   ],
+   "channel_id": "UCdMj2twWfMHXrWgX5oVdoyA",
+   "website": "https://shrikashivishwanath.org",
+   "needs_check": false,
+   "channel_url": "https://www.youtube.com/channel/UCdMj2twWfMHXrWgX5oVdoyA",
+   "live_url": "https://www.youtube.com/channel/UCdMj2twWfMHXrWgX5oVdoyA/live",
+   "today": null,
+   "latest": {
+    "video_id": "-wb4G-nUT3E",
+    "title": "लाइव दर्शन |  श्री काशी विश्वनाथ धाम",
+    "published": "2026-12-25T11:39:04Z"
+   },
+   "live": {
+    "video_id": "-wb4G-nUT3E",
+    "title": "लाइव दर्शन |  श्री काशी विश्वनाथ धाम"
+   },
+   "clips": [],
+   "timings": {
+    "open": "04:00",
+    "close": "21:00",
+    "midday_close": {
+     "from": "11:00",
+     "to": "12:20"
+    },
+    "morning": [
+     {
+      "name": "Mangala Aarti",
+      "time": "03:00"
+     },
+     {
+      "name": "Mid-Day Bhog Aarti",
+      "time": "11:15"
+     }
+    ],
+    "evening": [
+     {
+      "name": "Sapta Rishi Aarti",
+      "time": "19:00"
+     },
+     {
+      "name": "Night Shringar Aarti",
+      "time": "21:00"
+     }
+    ],
+    "note": "Temple open 03:00-23:00. General darshan per the Trust FAQ: 04:00-11:00, 12:20-19:00 and 20:30-21:00 (no general darshan during Sapta Rishi Aarti).",
+    "source": "https://shrikashivishwanath.org/pdffile/FAQ_SHRI_KASHI_VISHWANTH_TEMPLE_2_0_pdf.pdf",
+    "confidence": "official"
+   },
+   "photos": [],
+   "photo_credit": ""
+  },
+  {
+   "id": "iskcon-vrindavan",
+   "name": "ISKCON Vrindavan",
+   "deity": "Sri Sri Krishna Balaram",
+   "city": "Vrindavan",
+   "state": "Uttar Pradesh",
+   "region": "north",
+   "categories": [
+    "krishna"
+   ],
+   "channel_id": "UCAA6IsLVfbHrP1I_lzxv09Q",
+   "website": "https://iskconvrindavan.com",
+   "needs_check": false,
+   "channel_url": "https://www.youtube.com/channel/UCAA6IsLVfbHrP1I_lzxv09Q",
+   "live_url": "https://www.youtube.com/channel/UCAA6IsLVfbHrP1I_lzxv09Q/live",
+   "today": {
+    "video_id": "sAJk2V_hzZI",
+    "title": "Live From Iskcon Vrindavan",
+    "published": "2027-01-02T12:01:46Z"
+   },
+   "latest": {
+    "video_id": "sAJk2V_hzZI",
+    "title": "Live From Iskcon Vrindavan",
+    "published": "2027-01-02T12:01:46Z"
+   },
+   "live": {
+    "video_id": "sAJk2V_hzZI",
+    "title": "Live From Iskcon Vrindavan"
+   },
+   "clips": [
+    {
+     "video_id": "sAJk2V_hzZI",
+     "title": "Live From Iskcon Vrindavan",
+     "published": "2027-01-02T12:01:46Z"
+    },
+    {
+     "video_id": "v-aI9xQqxp8",
+     "title": "Live Darshan & Kirtan || 02-01-2027",
+     "published": "2027-01-02T10:22:48Z"
+    },
+    {
+     "video_id": "xfJsrFe5p_0",
+     "title": "Live Darshan & Kirtan || 01-01-2027",
+     "published": "2027-01-01T22:05:24Z"
+    }
+   ],
+   "timings": {
+    "open": "04:30",
+    "morning": [
+     {
+      "name": "Mangala Arati",
+      "time": "04:30"
+     },
+     {
+      "name": "Sringar Darshan Arati",
+      "time": "07:15"
+     }
+    ],
+    "evening": [
+     {
+      "name": "Sandhya Arati",
+      "time": "18:30"
+     }
+    ],
+    "note": "Official site lists no schedule. Secondary sites agree on Mangala 04:30 and Sringar 07:15 in winter; Sandhya is mostly given as 18:30 (one site says 19:00). Afternoon break, Shayan Arati (20:00-20:30) and closing time disagree between sites, so they are left out.",
+    "source": "https://templetimings.in/itvt/",
+    "confidence": "secondary"
+   },
+   "photos": [
+    {
+     "url": "https://cdn5.telesco.pe/file/o2VWF59disrF5P7QkD6UdP2SDUI0SrkNdhfg5g7WuWHHI1kA5OxcU38S9zdp056hSoszaMzSOdT8AEnONWTbAqhu9we43Bzd-VSQkdYLyHBfHcPxPjOx8JNrzdhenuLxEa3GiWq-X7zG1YxfvlVa6ZnXtmj89mzmbDh41fWS3_PlD82vCOsNPSukOTAy4aDPqJjgB86SagJEsxQxRJzBeQUiXJJWiEFZOOoLZLUS9D9mHnrcjJjMlp9eLrWGnyDYWOXW_Wc751BeKYAEvIeaNQVvoJ1QxuRr89xj5FekG_w6YHP8JrWuKDjHxVt8V21aQYj60wmTkevoY50OVnQdUw.jpg",
+     "date": "2027-01-02",
+     "caption": "🙏 Hare Krishna! 🌸 Tomorrow is Saphala Ekadashi! 🌸 (3rd January 2027) On this auspicious day, seek the divine blessings o"
+    },
+    {
+     "url": "https://cdn5.telesco.pe/file/UkDJoPokyOLXshuHRkIQYQ1_-W0jNpidkX4ffF3BCiR7BXRWzjoZY6AXXUq-JtxuQ1SnMwG7tbXW6cHJj_itJ-pzsYBpBHKuPEQ_oWY8Qt8VsqzKWnCHQzVq-DRCMFVFLnkSO_zq_3lKAww_VNA9stunA0BBefC2eOOJvJkHA1gxBwfiH2a9rEctIPI-rmXGUyLEHH8ongwVpgWhPgegT18JDq2HQmxtMFc0Ipcm67hKeuhvM_MxZltfw8Uwq2vEDswlZyDUCBhGvfntnfApWwnW1EWzmHqoGNVQ09QItan4cKTbq5zUdQbcFrvgZzdkJizzSZuw4tV0K01MhfjSaQ.jpg",
+     "date": "2027-01-02",
+     "caption": "Sringar Darshan, 2nd Jan 2026"
+    },
+    {
+     "url": "https://cdn5.telesco.pe/file/FwB6w1n160bsDti4CaVzpiqfpV3sHqHqmrH8eImhggO9t2J2_PNFzia0yw-a6nUtQnutTuZbv53I_CqKRkV4Pi61ezI2-UvfJ6F5f7PoYvECDiz9KZnkFjecAJe0_cNRA_jKVXR-XiLgd2MnR3mjleCV9QBGoq1r4n1s_YOgL2aHZfmkUUWzTduzHNe9QJ1NJRx_P0A-Xrf2yEGX1iEPOp0YZvEm47WeKT92AHGhlcYDJD3w9S-i1SnSNY2GbUZNMDljpxNq2yzyeD_xfByd0qwEWCSZ8Oli9ieJvI05RLqvG7Uynm_w5ptaHWbmmj7Nmhm5UtepBBnnQIV-V2IPRQ.jpg",
+     "date": "2027-01-02",
+     "caption": "Sringar Darshan, 2nd Jan 2026"
+    },
+    {
+     "url": "https://cdn5.telesco.pe/file/VqmhfBAB_zEQTUwPxsAM-z-Epfq9sPDBYjUQFOuv-hAC0PGykN8G2TrKL5CPhEkJ3-uag1BJBjj09cGkBLdk5H5DzAkX0fSk-VbPUDWrQFp4LnAjZLxMwlvHYEPdBa4DKarDhxYPPZdpW7DGrJ_RIViGkc3yKd5DLZeyoQ44FGyw1rYl0-OOcwUJpc-6jbL7PuP2TEVuxtE390dsbRCSgCwTC5fx_tvDkJmX6tpor_w9TTb9zR-gPOlTCiAyIsheX6GsIEDWpEpEvQ0HJt1mW8k2IMXj-Oe92pnOZssR-w7ULPgY2-tCFqNL86LwiKjQpKAIaFatFLpK2JsdUPt41A.jpg",
+     "date": "2027-01-02",
+     "caption": "Sringar Darshan, 2nd Jan 2026"
+    },
+    {
+     "url": "https://cdn5.telesco.pe/file/epy_fQBYB_e_W60wyx7DPZ7uyPGAJqRxT0ePbac5Q2wORSQb9PRtcOC07mrZzkoOuIJHXM-V7gnxD7ch8IBBMHpPLh1Kw52ixyQY0gm3D0_dlh_vqdTQVKpAz1PkmWm13DIubmDzk3LfxC4dy5J8atYzE2hrhefyClYHycjv_BeNS3K3tXFBJR_DOXV_lH8RbIcvFnmtjQYzPlr7bSypi-E3eionOA5TTKp924Kls6yfdRdfUKBJQAfSVaPEHQyTvJhUTCnO9kB0kqsZ8STPkX2JKfWKrdRm7seIiVIdL5biDQi5svNfx2DWn-M44FansIljg4inm8cl6WsfrMMxew.jpg",
+     "date": "2027-01-02",
+     "caption": "Sringar Darshan, 2nd Jan 2026"
+    },
+    {
+     "url": "https://cdn5.telesco.pe/file/R91P59u3yMP2U6ReSQx24eAhvIW2kazEEu6RjXSzc0n4_fGHy9Lma_C3bRLAa4UYlVLwOavAM_G9HUjkaBadPuRtR9rPQpjTmI3cv5WJnuCCMQqFCuOQTWhD-ARye-B4eXfLLYfbH4a2mZnhT1eSRShAYZa2FA815nThBHrYUqBVO--pXSEdyRC7CXC7Nd1Avrgr6ZOfBZjg3oYeNO_xjdyEbRTg5X44vKBroQAu_iUEoFpIgLzvrEGznhJ3H1DdW9ECYCTlINoRzkAY6C73oOBN4IRqopjFpJ443ohtr_h1JXvPNXw-LeA2TrIUTuCf_daPJkTOlgIWC0CCz1pMIw.jpg",
+     "date": "2027-01-02",
+     "caption": "Sringar Darshan, 2nd Jan 2026"
+    },
+    {
+     "url": "https://cdn5.telesco.pe/file/kRT75suaSg7I3XMw8cCIi1lnuMzgUb8H7XspRvDl4ApslY8EiC6815NQjXssgKC6I99TkQ0kyvwGAxyuAnajIzqIe91IVwPmdXQ6FInc5PQ9u5Nf_DJWfGI0ikqkUhufZdSBc6FOH-1rLkobPUrcHoPkbkBN2cTCtCYvjOlkqIQYzOLwaannAf35UYvEGlDxzr0Vj70KGJks-J9cBAEynrhW9A-baKXuMomo3KwQbZYcF4P4-DEN6YBB6Lbpy6gvyZJiwFRJKSg409mqXGgFW55RjA_pmF08bP6Fbr10jitI77IstsfStCGRq6G79ufQDOuVc1ARKgXJvU8tg9EJhw.jpg",
+     "date": "2027-01-02",
+     "caption": "Sringar Darshan, 2nd Jan 2026"
+    },
+    {
+     "url": "https://cdn5.telesco.pe/file/IO4KGOuAeFAiAc_NCdnvJzLALEZ2D7NjiU3y_btclzB92ddfFWU99MoeDi604QVBP_-fBVYnuuSLL6W_jSSUVgzWoEsBgzQlcjoMUy0PWrW3qcHB2i9fln_LeAT7hp8s8ddgLBE9FU2PK2c_UMBHwPaIuUM5QONv9ATyv2BJepo8asBL3yV7V7X-gEWdPV6HRr-PnJj7mXxGSsmgVX9kvpNe_hXh8ayoQhwVZDNEydcftAgmEa8JNP2kxUj-6k8wv9lOm-9EBFfdVxJU04mI8bOB01PxPLgobY6WNFoAyl_WJ-aIRre__eRm-yJpiGeG5Jkwwvq3fmPhRwbsQjLj2A.jpg",
+     "date": "2027-01-02",
+     "caption": "02 Jan 2027 - Mangal Aratik Darshan Saturday Vrindavan, India Dasami, Krsna Paksa Narayana Masa, 540 Gaurabda"
+    }
+   ],
+   "photo_credit": "ISKCON Vrindavan (Sri Sri Krishna Balaram Mandir)"
+  },
+  {
+   "id": "prem-mandir",
+   "name": "Prem Mandir",
+   "deity": "Radha Krishna",
+   "city": "Vrindavan",
+   "state": "Uttar Pradesh",
+   "region": "north",
+   "categories": [
+    "krishna"
+   ],
+   "channel_id": "UCBwLsiVWJznEsST9paC76cQ",
+   "website": "https://www.premmandir.org",
+   "needs_check": true,
+   "channel_url": "https://www.youtube.com/channel/UCBwLsiVWJznEsST9paC76cQ",
+   "live_url": "https://www.youtube.com/channel/UCBwLsiVWJznEsST9paC76cQ/live",
+   "today": {
+    "video_id": "Q4M6vP3Z_U8",
+    "title": "Hare Ram Hare Krishna🙏Prem Mandir Vrindavan से नववर्ष के दर्शन",
+    "published": "2027-01-02T05:57:01Z",
+    "ads": false,
+    "ads_checked": "2027-01-02T11:56:03Z"
+   },
+   "latest": {
+    "video_id": "Q4M6vP3Z_U8",
+    "title": "Hare Ram Hare Krishna🙏Prem Mandir Vrindavan से नववर्ष के दर्शन",
+    "published": "2027-01-02T05:57:01Z",
+    "ads": false,
+    "ads_checked": "2027-01-02T11:56:03Z"
+   },
+   "live": null,
+   "clips": [
+    {
+     "video_id": "Q4M6vP3Z_U8",
+     "title": "Hare Ram Hare Krishna🙏Prem Mandir Vrindavan से नववर्ष के दर्शन",
+     "published": "2027-01-02T05:57:01Z",
+     "ads": false,
+     "ads_checked": "2027-01-02T11:56:03Z"
+    }
+   ],
+   "timings": {
+    "open": "08:30",
+    "close": "20:30",
+    "midday_close": {
+     "from": "12:00",
+     "to": "16:30"
+    },
+    "morning": [
+     {
+      "name": "Aarti",
+      "time": "08:30"
+     },
+     {
+      "name": "Shayan Aarti",
+      "time": "12:00"
+     }
+    ],
+    "evening": [
+     {
+      "name": "Aarti",
+      "time": "16:30"
+     },
+     {
+      "name": "Shayan Aarti",
+      "time": "20:10"
+     }
+    ],
+    "note": "Musical fountain 19:00-19:30 in winter (1 Oct to 31 Mar).",
+    "source": "https://www.premmandir.org/",
+    "confidence": "official"
+   },
+   "photos": [],
+   "photo_credit": ""
+  },
+  {
+   "id": "vaishno-devi",
+   "name": "Shri Mata Vaishno Devi",
+   "deity": "Mata Vaishno Devi",
+   "city": "Katra",
+   "state": "Jammu and Kashmir",
+   "region": "north",
+   "categories": [
+    "shakti-peeth",
+    "devi"
+   ],
+   "channel_id": "UCFYQr1l7ereS27SrLJ8bBtw",
+   "website": "https://www.maavaishnodevi.org",
+   "needs_check": false,
+   "channel_url": "https://www.youtube.com/channel/UCFYQr1l7ereS27SrLJ8bBtw",
+   "live_url": "https://www.youtube.com/channel/UCFYQr1l7ereS27SrLJ8bBtw/live",
+   "today": null,
+   "latest": null,
+   "live": null,
+   "clips": [],
+   "timings": {
+    "morning": [
+     {
+      "name": "Atka Aarti",
+      "time": "06:20"
+     }
+    ],
+    "evening": [
+     {
+      "name": "Atka Aarti",
+      "time": "18:20"
+     }
+    ],
+    "note": "Winter timings (evening Atka Aarti is at 19:20 in summer). Darshan at Bhawan runs almost round the clock and pauses during the aartis.",
+    "source": "https://www.maavaishnodevi.org/live",
+    "confidence": "official"
+   },
+   "photos": [],
+   "photo_credit": ""
+  },
+  {
+   "id": "mansa-devi",
+   "name": "Shri Mata Mansa Devi",
+   "deity": "Mata Mansa Devi",
+   "city": "Panchkula",
+   "state": "Haryana",
+   "region": "north",
+   "categories": [
+    "shakti-peeth",
+    "devi"
+   ],
+   "channel_id": "UCse62u7mSlythNVB-X91vsA",
+   "website": "https://mansadevi.org.in",
+   "needs_check": false,
+   "channel_url": "https://www.youtube.com/channel/UCse62u7mSlythNVB-X91vsA",
+   "live_url": "https://www.youtube.com/channel/UCse62u7mSlythNVB-X91vsA/live",
+   "today": null,
+   "latest": {
+    "video_id": "CR0jWri8Ow0",
+    "title": "Shri Mata Mansa Devi  Live Stream",
+    "published": "2026-12-31T20:40:24Z"
+   },
+   "live": {
+    "video_id": "RwdCQxrmiVs",
+    "title": "Mata Mansa Devi Live Darshan",
+    "ads": false,
+    "ads_checked": "2027-01-02T07:57:04Z"
+   },
+   "clips": [],
+   "timings": {
+    "open": "05:00",
+    "close": "21:00",
+    "morning": [
+     {
+      "name": "Morning Aarti",
+      "time": "05:30"
+     }
+    ],
+    "evening": [
+     {
+      "name": "Evening Aarti",
+      "time": "18:00"
+     }
+    ],
+    "note": "Winter timings (summer: 04:00-22:00, aartis 04:30 and 19:00). Bhog 11:00-11:15.",
+    "source": "https://mansadevi.org.in/",
+    "confidence": "official"
+   },
+   "photos": [],
+   "photo_credit": ""
+  },
+  {
+   "id": "har-ki-pauri",
+   "name": "Har Ki Pauri Ganga Aarti",
+   "deity": "Maa Ganga",
+   "city": "Haridwar",
+   "state": "Uttarakhand",
+   "region": "north",
+   "categories": [
+    "ganga-aarti"
+   ],
+   "channel_id": "UCKi6NnIyqlz3jBqcCQJ4b0A",
+   "website": "",
+   "needs_check": false,
+   "channel_url": "https://www.youtube.com/channel/UCKi6NnIyqlz3jBqcCQJ4b0A",
+   "live_url": "https://www.youtube.com/channel/UCKi6NnIyqlz3jBqcCQJ4b0A/live",
+   "today": null,
+   "latest": null,
+   "live": null,
+   "clips": [],
+   "timings": {
+    "morning": [
+     {
+      "name": "Morning Ganga Aarti",
+      "time": "06:50"
+     }
+    ],
+    "evening": [
+     {
+      "name": "Evening Ganga Aarti",
+      "time": "17:20"
+     }
+    ],
+    "note": "December approx. times; aarti follows sunrise/sunset and Shri Ganga Sabha fixes the exact time daily (+/-15 min). Some sites give 17:10 for the evening and 06:30 for the morning. Ghat is open round the clock. Shri Ganga Sabha's own website lists no timings (and is currently filled with spam).",
+    "source": "https://www.haridwarrishikeshtourism.com/online-puja-booking-in-haridwar.html",
+    "confidence": "secondary"
+   },
+   "photos": [],
+   "photo_credit": ""
+  },
+  {
+   "id": "golden-temple",
+   "name": "Sri Harmandir Sahib",
+   "deity": "Sri Guru Granth Sahib",
+   "city": "Amritsar",
+   "state": "Punjab",
+   "region": "north",
+   "categories": [
+    "gurudwara"
+   ],
+   "channel_id": "UCYn6UEtQ771a_OWSiNBoG8w",
+   "website": "https://sgpc.net",
+   "needs_check": false,
+   "channel_url": "https://www.youtube.com/channel/UCYn6UEtQ771a_OWSiNBoG8w",
+   "live_url": "https://www.youtube.com/channel/UCYn6UEtQ771a_OWSiNBoG8w/live",
+   "today": {
+    "video_id": "4Ao2mIaJdmo",
+    "title": "Official SGPC LIVE | Gurbani Kirtan | Sachkhand Sri Harmandir Sahib, Sri Amritsar | 02.01.2027",
+    "published": "2027-01-02T10:38:11Z"
+   },
+   "latest": {
+    "video_id": "4Ao2mIaJdmo",
+    "title": "Official SGPC LIVE | Gurbani Kirtan | Sachkhand Sri Harmandir Sahib, Sri Amritsar | 02.01.2027",
+    "published": "2027-01-02T10:38:11Z"
+   },
+   "live": {
+    "video_id": "4Ao2mIaJdmo",
+    "title": "Official SGPC LIVE | Gurbani Kirtan | Sachkhand Sri Harmandir Sahib, Sri Amritsar | 02.01.2027"
+   },
+   "clips": [
+    {
+     "video_id": "4Ao2mIaJdmo",
+     "title": "Official SGPC LIVE | Gurbani Kirtan | Sachkhand Sri Harmandir Sahib, Sri Amritsar | 02.01.2027",
+     "published": "2027-01-02T10:38:11Z"
+    },
+    {
+     "video_id": "PF_2xbsMmkk",
+     "title": "Official SGPC LIVE (Audio) | Gurbani Kirtan | Sachkhand Sri Harmandir Sahib, Sri Amritsar 02.01.2027",
+     "published": "2027-01-02T08:55:05Z"
+    },
+    {
+     "video_id": "wWcnVtSSFMs",
+     "title": "Official SGPC LIVE (Audio) | Gurbani Kirtan | Sachkhand Sri Harmandir Sahib, Sri Amritsar 01.01.2027",
+     "published": "2027-01-02T07:11:25Z"
+    },
+    {
+     "video_id": "y3g3I8xfBXc",
+     "title": "Hukamnama Sachkhand Sri Harmandir Sahib Sri Darbar Sahib, Sri Amritsar | Saturday 02.01.2027",
+     "published": "2027-01-02T02:29:23Z"
+    }
+   ],
+   "timings": {
+    "open": "03:00",
+    "morning": [
+     {
+      "name": "Asa di Var Kirtan",
+      "time": "03:50"
+     },
+     {
+      "name": "Prakash (Palki Sahib from Akal Takht)",
+      "time": "05:00"
+     },
+     {
+      "name": "First Hukamnama",
+      "time": "05:30"
+     }
+    ],
+    "evening": [
+     {
+      "name": "Night Hukamnama",
+      "time": "21:30"
+     },
+     {
+      "name": "Sukhasan (Palki Sahib to Akal Takht)",
+      "time": "21:45"
+     }
+    ],
+    "note": "SGPC maryada for Kattak to Magh (Oct/Nov to Feb). 03:00 is when the Kiwad (doors) open and kirtan starts. Rehras Sahib starts at sunset (no fixed clock time). Kirtan Sohila is recited at Sukhasan. Times shift by 15 min in other months.",
+    "source": "https://sgpc.net/daily-routine/",
+    "confidence": "official"
+   },
+   "photos": [],
+   "photo_credit": ""
+  },
+  {
+   "id": "khatu-shyam",
+   "name": "Shri Khatu Shyam Ji",
+   "deity": "Shri Shyam Baba",
+   "city": "Khatu",
+   "state": "Rajasthan",
+   "region": "north",
+   "categories": [
+    "krishna"
+   ],
+   "channel_id": "UCT-3fEwrrxlwMrWgMvoqt-w",
+   "website": "",
+   "needs_check": true,
+   "channel_url": "https://www.youtube.com/channel/UCT-3fEwrrxlwMrWgMvoqt-w",
+   "live_url": "https://www.youtube.com/channel/UCT-3fEwrrxlwMrWgMvoqt-w/live",
+   "today": {
+    "video_id": "MTJMuU0h4uo",
+    "title": "Live प्रातः श्रृंगार आरती - 02 जनवरी  2027 - श्री श्याम दर्शन",
+    "published": "2027-01-02T03:01:59Z"
+   },
+   "latest": {
+    "video_id": "MTJMuU0h4uo",
+    "title": "Live प्रातः श्रृंगार आरती - 02 जनवरी  2027 - श्री श्याम दर्शन",
+    "published": "2027-01-02T03:01:59Z"
+   },
+   "live": null,
+   "clips": [
+    {
+     "video_id": "MTJMuU0h4uo",
+     "title": "Live प्रातः श्रृंगार आरती - 02 जनवरी  2027 - श्री श्याम दर्शन",
+     "published": "2027-01-02T03:01:59Z"
+    }
+   ],
+   "timings": {
+    "open": "05:30",
+    "close": "21:00",
+    "morning": [
+     {
+      "name": "Mangla Aarti",
+      "time": "05:30"
+     },
+     {
+      "name": "Shringar Aarti",
+      "time": "08:00"
+     },
+     {
+      "name": "Bhog Aarti",
+      "time": "12:30"
+     }
+    ],
+    "evening": [
+     {
+      "name": "Sandhya Aarti",
+      "time": "18:30"
+     },
+     {
+      "name": "Shayan Aarti",
+      "time": "21:00"
+     }
+    ],
+    "note": "Winter schedule from the Shri Shyam Mandir Committee's aarti table (summer: 04:30, 07:00, 12:30, 19:30, 22:00). The committee sometimes changes Sandhya Aarti by notice (reports give 18:15 or 19:00). Open/close is taken as Mangla to Shayan; the afternoon break isn't given officially. Temple stays open all night on Ekadashi.",
+    "source": "https://www.shrishyammandir.com/wp-content/uploads/2022/09/aarti-1-1-scaled.jpg",
+    "confidence": "official"
+   },
+   "photos": [
+    {
+     "url": "https://www.shrishyammandir.com/wp-content/uploads/2027/01/02-01-27-1.jpeg",
+     "date": "2027-01-02",
+     "caption": ""
+    }
+   ],
+   "photo_credit": "Shri Shyam Mandir Committee, Khatu Shyam Ji"
+  },
+  {
+   "id": "mahakaleshwar",
+   "name": "Shri Mahakaleshwar",
+   "deity": "Lord Shiva (Jyotirlinga)",
+   "city": "Ujjain",
+   "state": "Madhya Pradesh",
+   "region": "central",
+   "categories": [
+    "jyotirlinga",
+    "shiva"
+   ],
+   "channel_id": "UCEUuwXHmHckwmdANSy4c7Sw",
+   "website": "https://shrimahakaleshwar.mp.gov.in",
+   "needs_check": true,
+   "channel_url": "https://www.youtube.com/channel/UCEUuwXHmHckwmdANSy4c7Sw",
+   "live_url": "https://www.youtube.com/channel/UCEUuwXHmHckwmdANSy4c7Sw/live",
+   "today": {
+    "video_id": "cu3mBxSiV04",
+    "title": "2 January 2027",
+    "published": "2027-01-02T05:55:32Z",
+    "ads": false,
+    "ads_checked": "2027-01-02T08:35:42Z"
+   },
+   "latest": {
+    "video_id": "cu3mBxSiV04",
+    "title": "2 January 2027",
+    "published": "2027-01-02T05:55:32Z",
+    "ads": false,
+    "ads_checked": "2027-01-02T08:35:42Z"
+   },
+   "live": null,
+   "clips": [
+    {
+     "video_id": "cu3mBxSiV04",
+     "title": "2 January 2027",
+     "published": "2027-01-02T05:55:32Z",
+     "ads": false,
+     "ads_checked": "2027-01-02T08:35:42Z"
+    }
+   ],
+   "timings": {
+    "morning": [
+     {
+      "name": "Bhasma Aarti",
+      "time": "04:00"
+     },
+     {
+      "name": "Dadyodak Aarti (Bal Bhog)",
+      "time": "07:30"
+     },
+     {
+      "name": "Bhog Aarti",
+      "time": "10:30"
+     }
+    ],
+    "evening": [
+     {
+      "name": "Sandhya Aarti",
+      "time": "18:30"
+     },
+     {
+      "name": "Shayan Aarti",
+      "time": "22:30"
+     }
+    ],
+    "note": "Kartik to Phalgun (winter) schedule. In Chaitra to Ashwin: Dadyodak 07:00, Bhog 10:00, Sandhya 19:00. Official site gives no general darshan hours.",
+    "source": "https://www.shrimahakaleshwar.mp.gov.in/timing",
+    "confidence": "official"
+   },
+   "photos": [
+    {
+     "url": "https://sgp1.digitaloceanspaces.com/mahakal-web/mahakal-prod/media/2027-01-02/bhog-aarti/1798869193952_S03.jpeg",
+     "date": "2027-01-02",
+     "caption": "Bhog Aarti",
+     "thumb": "https://sgp1.digitaloceanspaces.com/mahakal-web/mahakal-prod/media/2027-01-02/bhog-aarti/thumbnails/1798869195037_7J1_thumb.jpg"
+    },
+    {
+     "url": "https://sgp1.digitaloceanspaces.com/mahakal-web/mahakal-prod/media/2027-01-02/dadyodak-aarti/1798859570008_4AX.jpeg",
+     "date": "2027-01-02",
+     "caption": "Dadyodak Aarti",
+     "thumb": "https://sgp1.digitaloceanspaces.com/mahakal-web/mahakal-prod/media/2027-01-02/dadyodak-aarti/thumbnails/1798859570673_L9Q_thumb.jpg"
+    },
+    {
+     "url": "https://sgp1.digitaloceanspaces.com/mahakal-web/mahakal-prod/media/2027-01-02/bhasma-aarti/1798851543434_C8X.jpeg",
+     "date": "2027-01-02",
+     "caption": "Bhasma Aarti",
+     "thumb": "https://sgp1.digitaloceanspaces.com/mahakal-web/mahakal-prod/media/2027-01-02/bhasma-aarti/thumbnails/1798851544083_6YH_thumb.jpg"
+    },
+    {
+     "url": "https://sgp1.digitaloceanspaces.com/mahakal-web/mahakal-prod/media/2027-01-02/bhasma-aarti/1798851541148_4VH.jpeg",
+     "date": "2027-01-02",
+     "caption": "Bhasma Aarti",
+     "thumb": "https://sgp1.digitaloceanspaces.com/mahakal-web/mahakal-prod/media/2027-01-02/bhasma-aarti/thumbnails/1798851541811_AI1_thumb.jpg"
+    },
+    {
+     "url": "https://sgp1.digitaloceanspaces.com/mahakal-web/mahakal-prod/media/2027-01-02/bhasma-aarti/1798851537639_19C.jpeg",
+     "date": "2027-01-02",
+     "caption": "Bhasma Aarti",
+     "thumb": "https://sgp1.digitaloceanspaces.com/mahakal-web/mahakal-prod/media/2027-01-02/bhasma-aarti/thumbnails/1798851539263_DK9_thumb.jpg"
+    }
+   ],
+   "photo_credit": "Shri Mahakaleshwar Temple Management Committee, Ujjain"
+  },
+  {
+   "id": "omkareshwar",
+   "name": "Shri Omkareshwar",
+   "deity": "Lord Shiva (Jyotirlinga)",
+   "city": "Omkareshwar",
+   "state": "Madhya Pradesh",
+   "region": "central",
+   "categories": [
+    "jyotirlinga",
+    "shiva"
+   ],
+   "channel_id": "UCsIZ3yYwCW4316fPX3V-4lg",
+   "website": "",
+   "needs_check": false,
+   "channel_url": "https://www.youtube.com/channel/UCsIZ3yYwCW4316fPX3V-4lg",
+   "live_url": "https://www.youtube.com/channel/UCsIZ3yYwCW4316fPX3V-4lg/live",
+   "today": {
+    "video_id": "yiE4gMiul0A",
+    "title": "Shri Omkareshwar Jyotirlig Official Live Stream",
+    "published": "2027-01-01T19:43:11Z"
+   },
+   "latest": {
+    "video_id": "yiE4gMiul0A",
+    "title": "Shri Omkareshwar Jyotirlig Official Live Stream",
+    "published": "2027-01-01T19:43:11Z"
+   },
+   "live": {
+    "video_id": "mROwA87CdVw",
+    "title": "Shri Omkareshwar Jyotirlig Official Live Stream"
+   },
+   "clips": [
+    {
+     "video_id": "yiE4gMiul0A",
+     "title": "Shri Omkareshwar Jyotirlig Official Live Stream",
+     "published": "2027-01-01T19:43:11Z"
+    }
+   ],
+   "timings": {
+    "open": "05:00",
+    "close": "22:30",
+    "midday_close": {
+     "from": "12:20",
+     "to": "13:15"
+    },
+    "morning": [
+     {
+      "name": "Mangal Aarti",
+      "time": "04:30"
+     }
+    ],
+    "evening": [
+     {
+      "name": "Shayan Shringar Aarti",
+      "time": "21:30"
+     }
+    ],
+    "note": "Darshan also closes around 16:00-16:30 for the Sayamkalin Shringar. Shayan Shringar Darshan runs 22:00-22:30. Narmada Aarti is held each evening at Kotitirth Ghat.",
+    "source": "https://shriomkareshwar.org/Schedules.aspx",
+    "confidence": "official"
+   },
+   "photos": [],
+   "photo_credit": ""
+  },
+  {
+   "id": "somnath",
+   "name": "Shree Somnath",
+   "deity": "Lord Shiva (Jyotirlinga)",
+   "city": "Prabhas Patan",
+   "state": "Gujarat",
+   "region": "west",
+   "categories": [
+    "jyotirlinga",
+    "shiva"
+   ],
+   "channel_id": "UCT1egsvA08YcdMLiEu1DTRg",
+   "website": "https://somnath.org",
+   "needs_check": false,
+   "channel_url": "https://www.youtube.com/channel/UCT1egsvA08YcdMLiEu1DTRg",
+   "live_url": "https://www.youtube.com/channel/UCT1egsvA08YcdMLiEu1DTRg/live",
+   "today": {
+    "video_id": "zTzNHHT5ppw",
+    "title": "🔴 Live Shukla Yajurvediy Rudrashtadhyayi Path, DT. 02 - January- 2027 - Saturday",
+    "published": "2027-01-02T03:04:29Z"
+   },
+   "latest": {
+    "video_id": "zTzNHHT5ppw",
+    "title": "🔴 Live Shukla Yajurvediy Rudrashtadhyayi Path, DT. 02 - January- 2027 - Saturday",
+    "published": "2027-01-02T03:04:29Z"
+   },
+   "live": {
+    "video_id": "svBSN8-yrJg",
+    "title": "🔴 Live Darshan - Shree Somnath Temple, First Jyotirlinga - 02 - January - 2027"
+   },
+   "clips": [
+    {
+     "video_id": "zTzNHHT5ppw",
+     "title": "🔴 Live Shukla Yajurvediy Rudrashtadhyayi Path, DT. 02 - January- 2027 - Saturday",
+     "published": "2027-01-02T03:04:29Z"
+    },
+    {
+     "video_id": "UKOjnQaDBP0",
+     "title": "🔴 Live Darshan - Shree Somnath Temple, First Jyotirlinga - 01 - January - 2027",
+     "published": "2027-01-01T22:35:11Z"
+    },
+    {
+     "video_id": "eg5O1WbSYuE",
+     "title": "🔴 Live Shukla Yajurvediy Rudrashtadhyayi Path, DT. 01 - January- 2027 - Friday",
+     "published": "2027-01-01T19:07:31Z"
+    }
+   ],
+   "timings": {
+    "open": "06:00",
+    "close": "22:00",
+    "morning": [
+     {
+      "name": "Morning Aarti",
+      "time": "07:00"
+     },
+     {
+      "name": "Midday Aarti",
+      "time": "12:00"
+     }
+    ],
+    "evening": [
+     {
+      "name": "Evening Aarti",
+      "time": "19:00"
+     }
+    ],
+    "note": "Sound and light show 'Jay Somnath' in the evening (not in monsoon).",
+    "source": "https://somnath.org/faq/",
+    "confidence": "official"
+   },
+   "photos": [],
+   "photo_credit": ""
+  },
+  {
+   "id": "dwarkadhish",
+   "name": "Shri Dwarkadhish",
+   "deity": "Lord Krishna",
+   "city": "Dwarka",
+   "state": "Gujarat",
+   "region": "west",
+   "categories": [
+    "char-dham",
+    "krishna"
+   ],
+   "channel_id": "UCBAvMHZO3BIfMMhOK9LMOYQ",
+   "website": "",
+   "needs_check": true,
+   "channel_url": "https://www.youtube.com/channel/UCBAvMHZO3BIfMMhOK9LMOYQ",
+   "live_url": "https://www.youtube.com/channel/UCBAvMHZO3BIfMMhOK9LMOYQ/live",
+   "today": {
+    "video_id": "Leoi4Mc-ECM",
+    "title": "राजाधिराज द्वारकाधीश जी के मङ्गला आरती दर्शन 🙏🏻 #manglaaarti #ShridwarikadhishmandirOfficial",
+    "published": "2027-01-02T01:37:11Z",
+    "ads": false,
+    "ads_checked": "2027-01-02T04:41:16Z"
+   },
+   "latest": {
+    "video_id": "Leoi4Mc-ECM",
+    "title": "राजाधिराज द्वारकाधीश जी के मङ्गला आरती दर्शन 🙏🏻 #manglaaarti #ShridwarikadhishmandirOfficial",
+    "published": "2027-01-02T01:37:11Z",
+    "ads": false,
+    "ads_checked": "2027-01-02T04:41:16Z"
+   },
+   "live": {
+    "video_id": "TfNezh-sha0",
+    "title": "Shri Dwarkadhish Mandir"
+   },
+   "clips": [
+    {
+     "video_id": "Leoi4Mc-ECM",
+     "title": "राजाधिराज द्वारकाधीश जी के मङ्गला आरती दर्शन 🙏🏻 #manglaaarti #ShridwarikadhishmandirOfficial",
+     "published": "2027-01-02T01:37:11Z",
+     "ads": false,
+     "ads_checked": "2027-01-02T04:41:16Z"
+    }
+   ],
+   "timings": {
+    "open": "06:30",
+    "close": "21:30",
+    "midday_close": {
+     "from": "13:00",
+     "to": "17:00"
+    },
+    "morning": [
+     {
+      "name": "Mangla Aarti",
+      "time": "06:30"
+     },
+     {
+      "name": "Shringar Aarti",
+      "time": "10:30"
+     }
+    ],
+    "evening": [
+     {
+      "name": "Sandhya Aarti",
+      "time": "19:30"
+     },
+     {
+      "name": "Shayan Aarti",
+      "time": "20:30"
+     }
+    ],
+    "note": "Darshan pauses briefly for each bhog (Snan, Shringar, Gwal, Rajbhog, Uthappan, Sandhya, Shayan). Evening reopens with Uthappan at 17:00.",
+    "source": "https://www.dwarkadhish.org/jagad-mandir/time-table/",
+    "confidence": "official"
+   },
+   "photos": [],
+   "photo_credit": ""
+  },
+  {
+   "id": "salangpur",
+   "name": "Shree Kashtabhanjan Dev, Salangpur",
+   "deity": "Lord Hanuman",
+   "city": "Salangpur",
+   "state": "Gujarat",
+   "region": "west",
+   "categories": [
+    "hanuman"
+   ],
+   "channel_id": "UCI1r_MNxzyvUPHyTdWDe4NA",
+   "website": "https://salangpurhanumanji.org",
+   "needs_check": false,
+   "channel_url": "https://www.youtube.com/channel/UCI1r_MNxzyvUPHyTdWDe4NA",
+   "live_url": "https://www.youtube.com/channel/UCI1r_MNxzyvUPHyTdWDe4NA/live",
+   "today": {
+    "video_id": "yzmA7b1TT8M",
+    "title": "Divya Darshan Salangpurdham :02-01-2027",
+    "published": "2027-01-02T05:33:27Z"
+   },
+   "latest": {
+    "video_id": "yzmA7b1TT8M",
+    "title": "Divya Darshan Salangpurdham :02-01-2027",
+    "published": "2027-01-02T05:33:27Z"
+   },
+   "live": {
+    "video_id": "KomUNKwJu6c",
+    "title": "🔴 Live :  Darshan 01 Shree KasthBhanjandev Hanumanji Mandir Salangpur"
+   },
+   "clips": [
+    {
+     "video_id": "yzmA7b1TT8M",
+     "title": "Divya Darshan Salangpurdham :02-01-2027",
+     "published": "2027-01-02T05:33:27Z"
+    },
+    {
+     "video_id": "bM_noilrSUM",
+     "title": "Shangar Aarti Darshan Salangpur Date:02-01-2027",
+     "published": "2027-01-02T03:30:18Z"
+    },
+    {
+     "video_id": "rBtMCmie510",
+     "title": "Mangla Aarti Darshan Salangpur Date:02-01-2027",
+     "published": "2027-01-02T02:44:58Z"
+    }
+   ],
+   "timings": {
+    "open": "05:30",
+    "close": "21:00",
+    "midday_close": {
+     "from": "12:00",
+     "to": "15:30"
+    },
+    "morning": [
+     {
+      "name": "Shangar Aarti",
+      "time": "05:45"
+     }
+    ],
+    "evening": [
+     {
+      "name": "Sandhya Aarti",
+      "time": "18:30"
+     }
+    ],
+    "note": "On Tuesday, Saturday and Purnima: Mangala Aarti at 05:30 and Shangar Aarti at 07:00 instead. Darshan also closes 10:30-11:15 (Rajbhog Thal) and 18:45-19:45 (Thal).",
+    "source": "https://salangpurhanumanji.org/darshan-timings/",
+    "confidence": "official"
+   },
+   "photos": [
+    {
+     "url": "https://old.salangpurhanumanji.org/uploads/d187341298e5460ca412291b9cdce57b_20270102023215.jpg",
+     "date": "2027-01-02",
+     "caption": ""
+    }
+   ],
+   "photo_credit": "Shree Kashtabhanjan Dev Hanumanji Mandir, Salangpur"
+  },
+  {
+   "id": "ambaji",
+   "name": "Ambaji Temple",
+   "deity": "Maa Amba",
+   "city": "Ambaji",
+   "state": "Gujarat",
+   "region": "west",
+   "categories": [
+    "shakti-peeth",
+    "devi"
+   ],
+   "channel_id": "UCUge9PCf1By7w1DEP95xXoA",
+   "website": "https://www.ambajitemple.in",
+   "needs_check": false,
+   "channel_url": "https://www.youtube.com/channel/UCUge9PCf1By7w1DEP95xXoA",
+   "live_url": "https://www.youtube.com/channel/UCUge9PCf1By7w1DEP95xXoA/live",
+   "today": null,
+   "latest": {
+    "video_id": "hr--Vki-s3s",
+    "title": "પરિવાર સાથે અંબાજીધામ દર્શન, ચાચર ચોકમાં ગરબા અને ધજા અર્પણ | શક્તિપીઠ અંબાજી",
+    "published": "2026-12-29T11:48:10Z",
+    "ads": false,
+    "ads_checked": "2027-01-01T18:22:13Z"
+   },
+   "live": null,
+   "clips": [],
+   "timings": {
+    "open": "07:30",
+    "close": "21:00",
+    "midday_close": {
+     "from": "11:30",
+     "to": "12:30"
+    },
+    "morning": [
+     {
+      "name": "Morning Aarti",
+      "time": "07:30"
+     }
+    ],
+    "evening": [
+     {
+      "name": "Evening Aarti",
+      "time": "18:30"
+     }
+    ],
+    "note": "Times shown for 3 Dec 2026: aarti 07:30-08:00, darshan 08:00-11:30 and 12:30-16:15, aarti 18:30-19:00, darshan 19:00-21:00. Darshan is also closed 16:15-18:30.",
+    "source": "https://ambajitemple.in/",
+    "confidence": "official"
+   },
+   "photos": [],
+   "photo_credit": ""
+  },
+  {
+   "id": "siddhivinayak",
+   "name": "Shree Siddhivinayak",
+   "deity": "Lord Ganesha",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "region": "west",
+   "categories": [
+    "ganesh"
+   ],
+   "channel_id": "UCF9FdiMBENIbM6jb44zWmCQ",
+   "website": "https://www.siddhivinayak.org",
+   "needs_check": false,
+   "channel_url": "https://www.youtube.com/channel/UCF9FdiMBENIbM6jb44zWmCQ",
+   "live_url": "https://www.youtube.com/channel/UCF9FdiMBENIbM6jb44zWmCQ/live",
+   "today": null,
+   "latest": {
+    "video_id": "KwsVIGdB560",
+    "title": "Shree Siddhivinayak Ganapati Temple Trust Live Stream",
+    "published": "2026-12-29T15:03:18Z",
+    "ads": false,
+    "ads_checked": "2027-01-02T11:56:03Z"
+   },
+   "live": {
+    "video_id": "KwsVIGdB560",
+    "title": "Shree Siddhivinayak Ganapati Temple Trust Live Stream",
+    "ads": false,
+    "ads_checked": "2027-01-02T11:56:03Z"
+   },
+   "clips": [],
+   "timings": {
+    "open": "05:30",
+    "close": "21:50",
+    "morning": [
+     {
+      "name": "Kakad Aarti",
+      "time": "05:30"
+     }
+    ],
+    "evening": [
+     {
+      "name": "Dhup Aarti",
+      "time": "19:00"
+     },
+     {
+      "name": "Evening Aarti",
+      "time": "19:30"
+     },
+     {
+      "name": "Shej Aarti",
+      "time": "21:50"
+     }
+    ],
+    "note": "Wednesday to Monday. Tuesdays: darshan from 03:15, Kakad Aarti 05:00, night aarti 21:00, Shej Aarti 23:45. Naivedya 12:05-12:30.",
+    "source": "https://www.siddhivinayak.org/temple-schedule/",
+    "confidence": "official"
+   },
+   "photos": [],
+   "photo_credit": ""
+  },
+  {
+   "id": "mahalakshmi-mumbai",
+   "name": "Shri Mahalakshmi Mandir",
+   "deity": "Maa Mahalakshmi",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "region": "west",
+   "categories": [
+    "devi"
+   ],
+   "channel_id": "UCqNGTFK0_nHU2Ldj3ZKScYw",
+   "website": "",
+   "needs_check": false,
+   "channel_url": "https://www.youtube.com/channel/UCqNGTFK0_nHU2Ldj3ZKScYw",
+   "live_url": "https://www.youtube.com/channel/UCqNGTFK0_nHU2Ldj3ZKScYw/live",
+   "today": null,
+   "latest": {
+    "video_id": "6_kPUze-t38",
+    "title": "Shri Mahalakshmi Mandir Mumbai Official Live Stream",
+    "published": "2026-12-29T08:47:52Z"
+   },
+   "live": null,
+   "clips": [],
+   "timings": {
+    "open": "06:00",
+    "close": "22:00",
+    "morning": [
+     {
+      "name": "Morning Aarti",
+      "time": "06:45"
+     }
+    ],
+    "evening": [
+     {
+      "name": "Evening Dhoop Aarti",
+      "time": "18:15"
+     },
+     {
+      "name": "Evening Aarti",
+      "time": "19:20"
+     }
+    ],
+    "note": "Darshan closes during each aarti and during Naivedya (11:45-12:20).",
+    "source": "https://mahalakshmi-temple.com/darshan",
+    "confidence": "official"
+   },
+   "photos": [],
+   "photo_credit": ""
+  },
+  {
+   "id": "shirdi",
+   "name": "Shri Saibaba Samadhi Mandir",
+   "deity": "Shirdi Sai Baba",
+   "city": "Shirdi",
+   "state": "Maharashtra",
+   "region": "west",
+   "categories": [
+    "saints"
+   ],
+   "channel_id": "UCKGvJDh7g_Kzocbwy7aKicA",
+   "website": "https://sai.org.in",
+   "needs_check": false,
+   "channel_url": "https://www.youtube.com/channel/UCKGvJDh7g_Kzocbwy7aKicA",
+   "live_url": "https://www.youtube.com/channel/UCKGvJDh7g_Kzocbwy7aKicA/live",
+   "today": null,
+   "latest": null,
+   "live": null,
+   "clips": [],
+   "timings": {
+    "open": "04:45",
+    "morning": [
+     {
+      "name": "Kakad Aarti",
+      "time": "05:15"
+     },
+     {
+      "name": "Mid-day Aarti",
+      "time": "12:00"
+     }
+    ],
+    "evening": [
+     {
+      "name": "Shej Aarti",
+      "time": "22:00"
+     }
+    ],
+    "note": "Darshan in Samadhi Mandir begins 06:25. Dhoop Aarti is at sunset (no fixed clock time). Temple closes after Shej Aarti.",
+    "source": "https://sai.org.in/en/",
+    "confidence": "official"
+   },
+   "photos": [],
+   "photo_credit": ""
+  },
+  {
+   "id": "pandharpur",
+   "name": "Shri Vitthal Rukmini Mandir",
+   "deity": "Lord Vitthal",
+   "city": "Pandharpur",
+   "state": "Maharashtra",
+   "region": "west",
+   "categories": [
+    "krishna"
+   ],
+   "channel_id": "UCCunHgsT7Hhogo40FHbhfDg",
+   "website": "",
+   "needs_check": false,
+   "channel_url": "https://www.youtube.com/channel/UCCunHgsT7Hhogo40FHbhfDg",
+   "live_url": "https://www.youtube.com/channel/UCCunHgsT7Hhogo40FHbhfDg/live",
+   "today": {
+    "video_id": "Yv1nn4IyHIA",
+    "title": "Pandurang Live Darshan",
+    "published": "2027-01-02T09:22:25Z"
+   },
+   "latest": {
+    "video_id": "Yv1nn4IyHIA",
+    "title": "Pandurang Live Darshan",
+    "published": "2027-01-02T09:22:25Z"
+   },
+   "live": {
+    "video_id": "Yv1nn4IyHIA",
+    "title": "Pandurang Live Darshan"
+   },
+   "clips": [
+    {
+     "video_id": "Yv1nn4IyHIA",
+     "title": "Pandurang Live Darshan",
+     "published": "2027-01-02T09:22:25Z"
+    }
+   ],
+   "timings": {
+    "morning": [
+     {
+      "name": "Kakad Aarti",
+      "time": "04:00"
+     },
+     {
+      "name": "Madhyan Aarti",
+      "time": "10:00"
+     }
+    ],
+    "evening": [
+     {
+      "name": "Dhoop Aarti",
+      "time": "18:00"
+     },
+     {
+      "name": "Shej Aarti",
+      "time": "22:30"
+     }
+    ],
+    "note": "Official 'Daily Programme' (rounded times; open/close hours aren't listed). Secondary sites give Dhoop Aarti 18:45 and Shej Aarti 23:30-00:00, with darshan roughly 06:00-23:15. Timings change around Ashadhi and Kartiki Ekadashi.",
+    "source": "https://vitthalrukminimandir.org/images/home.html",
+    "confidence": "official"
+   },
+   "photos": [],
+   "photo_credit": ""
+  },
+  {
+   "id": "kolhapur-ambabai",
+   "name": "Shri Karveer Niwasini Ambabai",
+   "deity": "Maa Mahalakshmi",
+   "city": "Kolhapur",
+   "state": "Maharashtra",
+   "region": "west",
+   "categories": [
+    "shakti-peeth",
+    "devi"
+   ],
+   "channel_id": "UCrqZBVYljla3-QVtqQ5i86g",
+   "website": "",
+   "needs_check": false,
+   "channel_url": "https://www.youtube.com/channel/UCrqZBVYljla3-QVtqQ5i86g",
+   "live_url": "https://www.youtube.com/channel/UCrqZBVYljla3-QVtqQ5i86g/live",
+   "today": {
+    "video_id": "Dk4X_ViueHM",
+    "title": "The Temple is Managed/Administered by Devasthan Management Committee, Western Maharashtra, Kolhapur",
+    "published": "2027-01-02T05:34:18Z"
+   },
+   "latest": {
+    "video_id": "Dk4X_ViueHM",
+    "title": "The Temple is Managed/Administered by Devasthan Management Committee, Western Maharashtra, Kolhapur",
+    "published": "2027-01-02T05:34:18Z"
+   },
+   "live": null,
+   "clips": [
+    {
+     "video_id": "Dk4X_ViueHM",
+     "title": "The Temple is Managed/Administered by Devasthan Management Committee, Western Maharashtra, Kolhapur",
+     "published": "2027-01-02T05:34:18Z"
+    }
+   ],
+   "timings": {
+    "open": "04:00",
+    "close": "22:30",
+    "morning": [
+     {
+      "name": "Kakad Aarti",
+      "time": "05:30"
+     }
+    ],
+    "evening": [
+     {
+      "name": "Dhup Aarti",
+      "time": "20:00"
+     },
+     {
+      "name": "Shej Aarti",
+      "time": "22:00"
+     }
+    ],
+    "note": "Official schedule: temple opens 04:00, Padyapooja 05:00, Kakad Aarti begins 05:30 (the timeline label shows 08:00 but its own text says 05:30), Mahapooja 08:30 and 11:30, Alankar Pooja 13:30, Dhup Aarti bell at 20:00, Shej Aarti 22:00, temple closes 22:30. Longer hours during Navratri and Kiranotsav.",
+    "source": "https://www.mahalaxmikolhapur.com/",
+    "confidence": "official"
+   },
+   "photos": [],
+   "photo_credit": ""
+  },
+  {
+   "id": "jagannath-puri",
+   "name": "Shree Jagannatha Temple",
+   "deity": "Lord Jagannath",
+   "city": "Puri",
+   "state": "Odisha",
+   "region": "east",
+   "categories": [
+    "char-dham",
+    "krishna"
+   ],
+   "channel_id": "UCstacpPsNLSiGcYe7qbF14Q",
+   "website": "https://www.shreejagannatha.in",
+   "needs_check": false,
+   "channel_url": "https://www.youtube.com/channel/UCstacpPsNLSiGcYe7qbF14Q",
+   "live_url": "https://www.youtube.com/channel/UCstacpPsNLSiGcYe7qbF14Q/live",
+   "today": {
+    "video_id": "J-_Hzp95nyU",
+    "title": "Shree Mandir Patitapabana Mahaprabhu Divine Darshan 02 January 2027 #Puri #JaiJagannatha",
+    "published": "2027-01-02T00:53:44Z"
+   },
+   "latest": {
+    "video_id": "J-_Hzp95nyU",
+    "title": "Shree Mandir Patitapabana Mahaprabhu Divine Darshan 02 January 2027 #Puri #JaiJagannatha",
+    "published": "2027-01-02T00:53:44Z"
+   },
+   "live": null,
+   "clips": [
+    {
+     "video_id": "J-_Hzp95nyU",
+     "title": "Shree Mandir Patitapabana Mahaprabhu Divine Darshan 02 January 2027 #Puri #JaiJagannatha",
+     "published": "2027-01-02T00:53:44Z"
+    }
+   ],
+   "timings": {
+    "morning": [
+     {
+      "name": "Mangala Alati",
+      "time": "05:30"
+     }
+    ],
+    "evening": [
+     {
+      "name": "Sandhya Alati",
+      "time": "18:00"
+     },
+     {
+      "name": "Badasinghara Besha",
+      "time": "21:00"
+     }
+    ],
+    "note": "Dwaraphita (doors open) by 04:30; Pahuda (closing) about 23:30. The temple says ritual times are not always followed exactly; public darshan is paused during niti (e.g. Sandhya Dhupa 18:30-20:00).",
+    "source": "https://www.shreejagannatha.in/daily-rituals/",
+    "confidence": "official"
+   },
+   "photos": [],
+   "photo_credit": ""
+  },
+  {
+   "id": "mayapur",
+   "name": "Sri Dham Mayapur",
+   "deity": "Sri Sri Radha Madhava",
+   "city": "Mayapur",
+   "state": "West Bengal",
+   "region": "east",
+   "categories": [
+    "krishna"
+   ],
+   "channel_id": "UCypj9Vvizo4cCERfDFIG3zw",
+   "website": "https://www.mayapur.com",
+   "needs_check": false,
+   "channel_url": "https://www.youtube.com/channel/UCypj9Vvizo4cCERfDFIG3zw",
+   "live_url": "https://www.youtube.com/channel/UCypj9Vvizo4cCERfDFIG3zw/live",
+   "today": {
+    "video_id": "Ar1NnfVUUrs",
+    "title": "Bhoga Arati Sri Dham Mayapur - January 02, 2027 |",
+    "published": "2027-01-02T09:14:25Z"
+   },
+   "latest": {
+    "video_id": "Ar1NnfVUUrs",
+    "title": "Bhoga Arati Sri Dham Mayapur - January 02, 2027 |",
+    "published": "2027-01-02T09:14:25Z"
+   },
+   "live": {
+    "video_id": "n3330OrXqGk",
+    "title": "Sri Sri Radha Madhava Procession | Sri Dham Mayapur  January 02 ,2027 |"
+   },
+   "clips": [
+    {
+     "video_id": "Ar1NnfVUUrs",
+     "title": "Bhoga Arati Sri Dham Mayapur - January 02, 2027 |",
+     "published": "2027-01-02T09:14:25Z"
+    },
+    {
+     "video_id": "-c0USBsq-Rk",
+     "title": "Darshan Arati Sri Dham Mayapur - January 2nd, 2027",
+     "published": "2027-01-02T02:34:30Z",
+     "ads": false,
+     "ads_checked": "2027-01-02T00:13:25Z"
+    },
+    {
+     "video_id": "oetrGtEPV88",
+     "title": "Mangal Arati Sri Dham Mayapur - January 2nd, 2027",
+     "published": "2027-01-02T00:05:04Z"
+    }
+   ],
+   "timings": {
+    "open": "04:30",
+    "close": "20:30",
+    "midday_close": {
+     "from": "13:00",
+     "to": "16:00"
+    },
+    "morning": [
+     {
+      "name": "Mangala Arati",
+      "time": "04:30"
+     },
+     {
+      "name": "Darshan Arati",
+      "time": "07:00"
+     },
+     {
+      "name": "Rajabhoga Arati",
+      "time": "11:45"
+     }
+    ],
+    "evening": [
+     {
+      "name": "Dhoop Arati",
+      "time": "16:00"
+     },
+     {
+      "name": "Sandhya Arati",
+      "time": "18:30"
+     },
+     {
+      "name": "Shayan Arati",
+      "time": "20:15"
+     }
+    ],
+    "note": "Afternoon reopening taken as the 16:00 Dhoop Arati.",
+    "source": "https://www.mayapur.com/",
+    "confidence": "official"
+   },
+   "photos": [
+    {
+     "url": "https://www.mayapur.com/storage/albums/795/JZDIUcZQ_image.jfif",
+     "date": "2027-01-01",
+     "caption": "",
+     "thumb": "https://www.mayapur.com/storage/albums/795/JZDIUcZQ_thumbnail.jfif"
+    },
+    {
+     "url": "https://www.mayapur.com/storage/albums/795/Zr2y1XdR_image.jfif",
+     "date": "2027-01-01",
+     "caption": "",
+     "thumb": "https://www.mayapur.com/storage/albums/795/Zr2y1XdR_thumbnail.jfif"
+    },
+    {
+     "url": "https://www.mayapur.com/storage/albums/795/IlgQUZlB_image.jfif",
+     "date": "2027-01-01",
+     "caption": "",
+     "thumb": "https://www.mayapur.com/storage/albums/795/IlgQUZlB_thumbnail.jfif"
+    },
+    {
+     "url": "https://www.mayapur.com/storage/albums/795/vA7Z45c4_image.jfif",
+     "date": "2027-01-01",
+     "caption": "",
+     "thumb": "https://www.mayapur.com/storage/albums/795/vA7Z45c4_thumbnail.jfif"
+    },
+    {
+     "url": "https://www.mayapur.com/storage/albums/795/xneuq8Zq_image.jfif",
+     "date": "2027-01-01",
+     "caption": "",
+     "thumb": "https://www.mayapur.com/storage/albums/795/xneuq8Zq_thumbnail.jfif"
+    },
+    {
+     "url": "https://www.mayapur.com/storage/albums/795/Ib1ysqfG_image.jfif",
+     "date": "2027-01-01",
+     "caption": "",
+     "thumb": "https://www.mayapur.com/storage/albums/795/Ib1ysqfG_thumbnail.jfif"
+    },
+    {
+     "url": "https://www.mayapur.com/storage/albums/795/MiQ26hul_image.jfif",
+     "date": "2027-01-01",
+     "caption": "",
+     "thumb": "https://www.mayapur.com/storage/albums/795/MiQ26hul_thumbnail.jfif"
+    },
+    {
+     "url": "https://www.mayapur.com/storage/albums/795/eY26PETS_image.jfif",
+     "date": "2027-01-01",
+     "caption": "",
+     "thumb": "https://www.mayapur.com/storage/albums/795/eY26PETS_thumbnail.jfif"
+    }
+   ],
+   "photo_credit": "ISKCON Sri Dham Mayapur (mayapur.com)"
+  },
+  {
+   "id": "dakshineswar",
+   "name": "Dakshineswar Kali Temple",
+   "deity": "Maa Bhavatarini",
+   "city": "Kolkata",
+   "state": "West Bengal",
+   "region": "east",
+   "categories": [
+    "devi"
+   ],
+   "channel_id": "UCzz1F1BYfBg_D23SpOnsRMw",
+   "website": "https://www.dakshineswarkalitemple.org",
+   "needs_check": false,
+   "channel_url": "https://www.youtube.com/channel/UCzz1F1BYfBg_D23SpOnsRMw",
+   "live_url": "https://www.youtube.com/channel/UCzz1F1BYfBg_D23SpOnsRMw/live",
+   "today": {
+    "video_id": "J5k8grHze1Q",
+    "title": "জয় মা ভবতারিণী! 🙏",
+    "published": "2027-01-02T04:55:37Z"
+   },
+   "latest": {
+    "video_id": "J5k8grHze1Q",
+    "title": "জয় মা ভবতারিণী! 🙏",
+    "published": "2027-01-02T04:55:37Z"
+   },
+   "live": null,
+   "clips": [
+    {
+     "video_id": "J5k8grHze1Q",
+     "title": "জয় মা ভবতারিণী! 🙏",
+     "published": "2027-01-02T04:55:37Z"
+    }
+   ],
+   "timings": {
+    "open": "06:30",
+    "close": "19:30",
+    "midday_close": {
+     "from": "12:30",
+     "to": "15:30"
+    },
+    "morning": [
+     {
+      "name": "Mangal Aarti",
+      "time": "04:00"
+     }
+    ],
+    "evening": [
+     {
+      "name": "Sandhya Aarti",
+      "time": "18:30"
+     },
+     {
+      "name": "Shital Bhog and Shayan",
+      "time": "20:00"
+     }
+    ],
+    "note": "Doubtful: the same official site also says that from October to March the mandir is open 06:00-12:30 and 15:00-20:30. Board of Trustees may change timings.",
+    "source": "https://www.dakshineswarkalitemple.org/",
+    "confidence": "official"
+   },
+   "photos": [],
+   "photo_credit": ""
+  },
+  {
+   "id": "tirumala",
+   "name": "Tirumala Tirupati (SVBC)",
+   "deity": "Lord Venkateswara",
+   "city": "Tirupati",
+   "state": "Andhra Pradesh",
+   "region": "south",
+   "categories": [
+    "vishnu"
+   ],
+   "channel_id": "UCS2Y83GD-fc7qqgNW5uj41g",
+   "website": "https://www.tirumala.org",
+   "needs_check": false,
+   "channel_url": "https://www.youtube.com/channel/UCS2Y83GD-fc7qqgNW5uj41g",
+   "live_url": "https://www.youtube.com/channel/UCS2Y83GD-fc7qqgNW5uj41g/live",
+   "today": {
+    "video_id": "rdXkr2-YpUg",
+    "title": "శ్రీ సూర్య నారాయణ స్వామి వారి జన్మ  నక్షత్రం సందర్భంగా గా తిరుచ్చి సేవ ॥ తిరుచానూరు || SVBC TTD",
+    "published": "2027-01-01T07:50:25Z",
+    "ads": false,
+    "ads_checked": "2027-01-01T09:36:55Z"
+   },
+   "latest": {
+    "video_id": "rdXkr2-YpUg",
+    "title": "శ్రీ సూర్య నారాయణ స్వామి వారి జన్మ  నక్షత్రం సందర్భంగా గా తిరుచ్చి సేవ ॥ తిరుచానూరు || SVBC TTD",
+    "published": "2027-01-01T07:50:25Z",
+    "ads": false,
+    "ads_checked": "2027-01-01T09:36:55Z"
+   },
+   "live": {
+    "video_id": "V1YaYawk9c8",
+    "title": ""
+   },
+   "clips": [],
+   "timings": {
+    "open": "07:00",
+    "close": "01:00",
+    "morning": [
+     {
+      "name": "Suprabhatam",
+      "time": "03:00"
+     },
+     {
+      "name": "Thomala Seva",
+      "time": "03:30"
+     }
+    ],
+    "evening": [
+     {
+      "name": "Sahasra Deepalankarana Seva",
+      "time": "17:00"
+     },
+     {
+      "name": "Ekanta Seva",
+      "time": "01:30"
+     }
+    ],
+    "note": "Monday programme: darshan 07:00-19:00 and 20:00-01:00 (past midnight), Ekanta Seva 01:30. Darshan hours differ by weekday (e.g. Wednesday from 09:30; Friday Abhishekam).",
+    "source": "https://www.tirumala.org/DailySevas.aspx",
+    "confidence": "official"
+   },
+   "photos": [],
+   "photo_credit": ""
+  },
+  {
+   "id": "kanaka-durga",
+   "name": "Sri Kanaka Durga Temple",
+   "deity": "Maa Kanaka Durga",
+   "city": "Vijayawada",
+   "state": "Andhra Pradesh",
+   "region": "south",
+   "categories": [
+    "devi"
+   ],
+   "channel_id": "UCh82LJ6iwg68CLTHmy4BX1w",
+   "website": "",
+   "needs_check": true,
+   "channel_url": "https://www.youtube.com/channel/UCh82LJ6iwg68CLTHmy4BX1w",
+   "live_url": "https://www.youtube.com/channel/UCh82LJ6iwg68CLTHmy4BX1w/live",
+   "today": {
+    "video_id": "GkAotfW2JNI",
+    "title": "భక్తుల సౌకర్యమే లక్ష్యంగా ఉచిత బస్సు సేవలు | Kanaka Durga Temple Free Bus Services| 02-01-2027",
+    "published": "2027-01-02T11:35:04Z",
+    "ads": false,
+    "ads_checked": "2027-01-02T11:41:30Z"
+   },
+   "latest": {
+    "video_id": "GkAotfW2JNI",
+    "title": "భక్తుల సౌకర్యమే లక్ష్యంగా ఉచిత బస్సు సేవలు | Kanaka Durga Temple Free Bus Services| 02-01-2027",
+    "published": "2027-01-02T11:35:04Z",
+    "ads": false,
+    "ads_checked": "2027-01-02T11:41:30Z"
+   },
+   "live": {
+    "video_id": "i2rfrgwqzO0",
+    "title": "🔴LIVE: ఇంద్రకీలాద్రిపై భవానీ దీక్షల విరమణ | DAY 4  | 02-1-2027  | Sri Kanaka Durga Temple"
+   },
+   "clips": [
+    {
+     "video_id": "GkAotfW2JNI",
+     "title": "భక్తుల సౌకర్యమే లక్ష్యంగా ఉచిత బస్సు సేవలు | Kanaka Durga Temple Free Bus Services| 02-01-2027",
+     "published": "2027-01-02T11:35:04Z",
+     "ads": false,
+     "ads_checked": "2027-01-02T11:41:30Z"
+    },
+    {
+     "video_id": "w_zKRB7ST9E",
+     "title": "దుర్గమ్మ దర్శనం కోసం భక్తుల వెల్లువ.. ఇంద్రకీలాద్రిపై ఆధ్యాత్మిక సందడి | Bhavani Deeksha |02-01-2027",
+     "published": "2027-01-02T11:30:39Z",
+     "ads": false,
+     "ads_checked": "2027-01-02T11:46:21Z"
+    },
+    {
+     "video_id": "_g_qA_g7YDs",
+     "title": "దేవస్థానం సహకారంతో సజావుగా అమ్మవారి దర్శనం | Bhavani Devotee  #kanakadurgatemple| 02-01-2027",
+     "published": "2027-01-02T06:03:53Z"
+    },
+    {
+     "video_id": "07-ggETsXlI",
+     "title": "అమ్మవారి దర్శనం అద్భుతం.. సేవలు అమోఘం | Bhavani Devotee Feedback | Kanaka Durga Temple | 02-01-2027",
+     "published": "2027-01-02T05:26:28Z",
+     "ads": false,
+     "ads_checked": "2027-01-02T08:54:51Z"
+    },
+    {
+     "video_id": "u_JJMiihY3g",
+     "title": "🔴LIVE: ఇంద్రకీలాద్రిపై భవానీ దీక్షల విరమణ | DAY 3  | 01-1-2027  | Sri Kanaka Durga Temple",
+     "published": "2027-01-02T02:38:36Z"
+    },
+    {
+     "video_id": "XOpQpx4-gdI",
+     "title": "15 నిమిషాల్లోనే అమ్మ దర్శనం.. గతేడాది కంటే ఈసారి ఏర్పాట్లు అద్భుతం | Bhavani Devotee Feedback",
+     "published": "2027-01-02T02:30:19Z",
+     "ads": false,
+     "ads_checked": "2027-01-02T08:04:53Z"
+    },
+    {
+     "video_id": "1fVTglHd2Bc",
+     "title": "అపారమైన మహిమలు గల శక్తి స్వరూపిణి | Sri Kanaka Durgamma Divine Darshan",
+     "published": "2027-01-02T01:30:23Z",
+     "ads": false,
+     "ads_checked": "2027-01-02T08:04:53Z"
+    },
+    {
+     "video_id": "i2rfrgwqzO0",
+     "title": "🔴LIVE: ఇంద్రకీలాద్రిపై భవానీ దీక్షల విరమణ | DAY 4  | 02-1-2027  | Sri Kanaka Durga Temple",
+     "published": "2027-01-01T19:01:42Z"
+    }
+   ],
+   "timings": {
+    "open": "05:00",
+    "close": "22:00",
+    "midday_close": {
+     "from": "11:45",
+     "to": "12:30"
+    },
+    "morning": [
+     {
+      "name": "Suprabhatam",
+      "time": "04:00"
+     }
+    ],
+    "evening": [
+     {
+      "name": "Pancha Harathi",
+      "time": "17:45"
+     }
+    ],
+    "note": "Official darshan timings: morning darshan 05:00-11:45, Naivedyam break 11:45-12:30, afternoon darshan 12:30-17:45, Pancha Harathi 17:45-18:30 (no darshan), night darshan 18:30-22:00. Suprabhatam 04:00 comes from another block of the same site that also lists Ekanta Seva at 21:30 and evening darshan to 21:00, so the closing time may be 21:00 on some days.",
+    "source": "https://kanakadurgamma.org/",
+    "confidence": "official"
+   },
+   "photos": [],
+   "photo_credit": ""
+  },
+  {
+   "id": "mantralayam",
+   "name": "Sri Raghavendra Swamy Mutt",
+   "deity": "Sri Raghavendra Swamy",
+   "city": "Mantralayam",
+   "state": "Andhra Pradesh",
+   "region": "south",
+   "categories": [
+    "saints"
+   ],
+   "channel_id": "UCc3Qt9Uwwg19RnvpEAHUMTA",
+   "website": "",
+   "needs_check": true,
+   "channel_url": "https://www.youtube.com/channel/UCc3Qt9Uwwg19RnvpEAHUMTA",
+   "live_url": "https://www.youtube.com/channel/UCc3Qt9Uwwg19RnvpEAHUMTA/live",
+   "today": {
+    "video_id": "QyrWkzUqfS0",
+    "title": "SRI MOOLA  RAMA DEVARA  POOJA 2.01.2027",
+    "published": "2027-01-02T05:04:01Z"
+   },
+   "latest": {
+    "video_id": "QyrWkzUqfS0",
+    "title": "SRI MOOLA  RAMA DEVARA  POOJA 2.01.2027",
+    "published": "2027-01-02T05:04:01Z"
+   },
+   "live": null,
+   "clips": [
+    {
+     "video_id": "QyrWkzUqfS0",
+     "title": "SRI MOOLA  RAMA DEVARA  POOJA 2.01.2027",
+     "published": "2027-01-02T05:04:01Z"
+    }
+   ],
+   "timings": {
+    "open": "06:00",
+    "midday_close": {
+     "from": "14:00",
+     "to": "16:00"
+    },
+    "note": "Official srsmatha.org lists no darshan hours (only seva sankalpa about 07:30 and rathotsava about 18:30). Secondary sites agree on darshan 06:00-14:00 and 16:00 onward (garbha gruha cleaning 14:00-16:00); evening close is 20:30 per the Matha's Facebook page vs 21:00 per VedaMandir/Yatradham, so it is left out.",
+    "source": "https://vedamandir.com/en/temples/sri-raghavendra-swamy-mutt-mantralayam",
+    "confidence": "secondary"
+   },
+   "photos": [],
+   "photo_credit": ""
+  },
+  {
+   "id": "guruvayur",
+   "name": "Guruvayur Sri Krishna Temple",
+   "deity": "Guruvayurappan",
+   "city": "Guruvayur",
+   "state": "Kerala",
+   "region": "south",
+   "categories": [
+    "krishna"
+   ],
+   "channel_id": "UCgYLLt5Drs2Scd-J--JqDzQ",
+   "website": "https://guruvayurdevaswom.in",
+   "needs_check": false,
+   "channel_url": "https://www.youtube.com/channel/UCgYLLt5Drs2Scd-J--JqDzQ",
+   "live_url": "https://www.youtube.com/channel/UCgYLLt5Drs2Scd-J--JqDzQ/live",
+   "today": {
+    "video_id": "Avdey16cbH8",
+    "title": "ഗുരുവായൂരപ്പന്റെ ഉച്ചപൂജ അലങ്കാരവർണ്ണന | 02 January 2027 | Guruvayurappan Uchapuja Alankaram",
+    "published": "2027-01-02T08:42:55Z"
+   },
+   "latest": {
+    "video_id": "Avdey16cbH8",
+    "title": "ഗുരുവായൂരപ്പന്റെ ഉച്ചപൂജ അലങ്കാരവർണ്ണന | 02 January 2027 | Guruvayurappan Uchapuja Alankaram",
+    "published": "2027-01-02T08:42:55Z"
+   },
+   "live": {
+    "video_id": "roUL7Rqdm5o",
+    "title": "അഷ്ടപദി സംഗീതോത്സവത്തിൻ്റെ പ്രാരംഭമായ സെമിനാർ",
+    "ads": false,
+    "ads_checked": "2027-01-01T14:11:08Z"
+   },
+   "clips": [
+    {
+     "video_id": "Avdey16cbH8",
+     "title": "ഗുരുവായൂരപ്പന്റെ ഉച്ചപൂജ അലങ്കാരവർണ്ണന | 02 January 2027 | Guruvayurappan Uchapuja Alankaram",
+     "published": "2027-01-02T08:42:55Z"
+    },
+    {
+     "video_id": "6lFUdLxFlSQ",
+     "title": "Nagaswara Thavil Sangeetholsavam 2027 Special Kacheri Live #thavil  #nadaswaram #guruvayur",
+     "published": "2027-01-02T02:25:47Z"
+    }
+   ],
+   "timings": {
+    "open": "03:00",
+    "close": "21:15",
+    "morning": [
+     {
+      "name": "Nirmalyam",
+      "time": "03:00"
+     },
+     {
+      "name": "Usha Pooja",
+      "time": "04:30"
+     },
+     {
+      "name": "Ucha Pooja",
+      "time": "11:30"
+     }
+    ],
+    "evening": [
+     {
+      "name": "Deeparadhana",
+      "time": "18:00"
+     },
+     {
+      "name": "Athazha Pooja",
+      "time": "19:45"
+     }
+    ],
+    "note": "Times are approximate and vary on Udayasthamana pooja and special days. Afternoon closing (about 13:30-16:30) is not confirmed. Official Devaswom site lists no timings.",
+    "source": "https://guruvayoor.org/pooja-time.htm",
+    "confidence": "secondary"
+   },
+   "photos": [],
+   "photo_credit": ""
+  },
+  {
+   "id": "dharmasthala",
+   "name": "Sri Kshetra Dharmasthala",
+   "deity": "Sri Manjunatha Swamy",
+   "city": "Dharmasthala",
+   "state": "Karnataka",
+   "region": "south",
+   "categories": [
+    "shiva"
+   ],
+   "channel_id": "UCgD17OSGI8nByB17TT98CcA",
+   "website": "https://www.shridharmasthala.org",
+   "needs_check": false,
+   "channel_url": "https://www.youtube.com/channel/UCgD17OSGI8nByB17TT98CcA",
+   "live_url": "https://www.youtube.com/channel/UCgD17OSGI8nByB17TT98CcA/live",
+   "today": null,
+   "latest": {
+    "video_id": "oTA5ruEDKyg",
+    "title": "⭕LIVE  :ಶ್ರೀ ಧರ್ಮಸ್ಥಳ ಮಂಜುನಾಥೇಶ್ವರ ಕೃಪಾಪೋಷಿತ ಯಕ್ಷಗಾನ ಮಂಡಳಿ",
+    "published": "2026-12-30T19:39:56Z"
+   },
+   "live": null,
+   "clips": [],
+   "timings": {
+    "open": "06:30",
+    "close": "20:30",
+    "midday_close": {
+     "from": "14:30",
+     "to": "17:00"
+    },
+    "morning": [
+     {
+      "name": "Maha Pooja (midday)",
+      "time": "12:00"
+     }
+    ],
+    "evening": [
+     {
+      "name": "Maha Pooja",
+      "time": "20:30"
+     }
+    ],
+    "note": "Official site lists only office hours. Secondary sites: sarva darshan 06:30-11:00 and 12:15-14:30, closed 14:30-17:00 (some say 14:00-17:00), darshan 17:00-20:30/20:40, night Maha Pooja 20:30-20:45 then Nithyabali. Hours are often longer on Sundays, Mondays and festival days.",
+    "source": "https://templesinindiainfo.com/sri-dharmasthala-manjunatha-temple-timings-history-pooja-festivals/",
+    "confidence": "secondary"
+   },
+   "photos": [],
+   "photo_credit": ""
+  },
+  {
+   "id": "meenakshi",
+   "name": "Madurai Meenakshi Amman",
+   "deity": "Maa Meenakshi",
+   "city": "Madurai",
+   "state": "Tamil Nadu",
+   "region": "south",
+   "categories": [
+    "devi"
+   ],
+   "channel_id": "UCotHxqZyV7edB_gF7TmSnZw",
+   "website": "https://maduraimeenakshi.hrce.tn.gov.in",
+   "needs_check": true,
+   "channel_url": "https://www.youtube.com/channel/UCotHxqZyV7edB_gF7TmSnZw",
+   "live_url": "https://www.youtube.com/channel/UCotHxqZyV7edB_gF7TmSnZw/live",
+   "today": null,
+   "latest": {
+    "video_id": "IzljVmvQGns",
+    "title": "Madurai Meenakshi Temple Live Streaming Live Stream",
+    "published": "2026-12-09T21:32:41Z"
+   },
+   "live": null,
+   "clips": [],
+   "timings": {
+    "open": "05:00",
+    "close": "22:00",
+    "midday_close": {
+     "from": "12:30",
+     "to": "16:00"
+    },
+    "morning": [
+     {
+      "name": "Thiruvanandal Pooja",
+      "time": "05:30"
+     },
+     {
+      "name": "Vila Pooja",
+      "time": "06:30"
+     },
+     {
+      "name": "Kalasandhi Pooja",
+      "time": "10:30"
+     }
+    ],
+    "evening": [
+     {
+      "name": "Maalai Pooja",
+      "time": "16:30"
+     },
+     {
+      "name": "Arthajama Pooja",
+      "time": "19:30"
+     },
+     {
+      "name": "Palliyarai Pooja",
+      "time": "21:30"
+     }
+    ],
+    "note": "Official page lists no separate Uchikalam pooja. Daily pooja timings may change during festivals.",
+    "source": "https://maduraimeenakshi.hrce.tn.gov.in/hrcehome/index_temple.php?tid=31962&action=pooja_info",
+    "confidence": "official"
+   },
+   "photos": [],
+   "photo_credit": ""
+  },
+  {
+   "id": "palani",
+   "name": "Arulmigu Dhandayuthapani Swamy",
+   "deity": "Lord Murugan",
+   "city": "Palani",
+   "state": "Tamil Nadu",
+   "region": "south",
+   "categories": [
+    "murugan"
+   ],
+   "channel_id": "UC6kg5EbBPixNm3r2-LZkAxw",
+   "website": "https://palani.hrce.tn.gov.in",
+   "needs_check": true,
+   "channel_url": "https://www.youtube.com/channel/UC6kg5EbBPixNm3r2-LZkAxw",
+   "live_url": "https://www.youtube.com/channel/UC6kg5EbBPixNm3r2-LZkAxw/live",
+   "today": {
+    "video_id": "xVHKlSZsHIo",
+    "title": "காலபூஜை 🔴நேரடி  ஒளிப்பரப்பு.......",
+    "published": "2027-01-02T10:51:06Z"
+   },
+   "latest": {
+    "video_id": "xVHKlSZsHIo",
+    "title": "காலபூஜை 🔴நேரடி  ஒளிப்பரப்பு.......",
+    "published": "2027-01-02T10:51:06Z"
+   },
+   "live": {
+    "video_id": "jwF_cyg97FU",
+    "title": "தங்கரத உலா நேரடி ஒளிபரப்பு",
+    "ads": false,
+    "ads_checked": "2027-01-02T10:41:15Z"
+   },
+   "clips": [
+    {
+     "video_id": "xVHKlSZsHIo",
+     "title": "காலபூஜை 🔴நேரடி  ஒளிப்பரப்பு.......",
+     "published": "2027-01-02T10:51:06Z"
+    },
+    {
+     "video_id": "U543XcX1Yu0",
+     "title": "நேரடி  ஒளிப்பரப்பு.......",
+     "published": "2027-01-02T03:11:53Z"
+    }
+   ],
+   "timings": {
+    "open": "05:45",
+    "close": "20:00",
+    "morning": [
+     {
+      "name": "Vila Pooja",
+      "time": "06:40"
+     },
+     {
+      "name": "Sirukala Santhi",
+      "time": "08:00"
+     },
+     {
+      "name": "Kalasandhi Pooja",
+      "time": "09:00"
+     },
+     {
+      "name": "Uchikalam Pooja",
+      "time": "12:00"
+     }
+    ],
+    "evening": [
+     {
+      "name": "Sayaratchai Pooja",
+      "time": "17:30"
+     },
+     {
+      "name": "Irakkala Pooja",
+      "time": "20:30"
+     }
+    ],
+    "note": "Open continuously, no midday break. Official page: on all days of Margazhi month (from mid-December) and on major festivals the shrine opens at 04:00 and closes after 21:00 depending on crowd.",
+    "source": "https://palanimurugan.hrce.tn.gov.in/hrcehome/index_temple.php?tid=32203&action=pooja_info",
+    "confidence": "official"
+   },
+   "photos": [],
+   "photo_credit": ""
+  },
+  {
+   "id": "srisailam",
+   "name": "Srisaila Devasthanam",
+   "deity": "Sri Mallikarjuna Swamy (Jyotirlinga)",
+   "city": "Srisailam",
+   "state": "Andhra Pradesh",
+   "region": "south",
+   "categories": [
+    "jyotirlinga",
+    "shiva"
+   ],
+   "channel_id": "UCNIzL2dT2gZxQae2LHXvl0A",
+   "website": "https://www.srisailadevasthanam.org",
+   "needs_check": true,
+   "channel_url": "https://www.youtube.com/channel/UCNIzL2dT2gZxQae2LHXvl0A",
+   "live_url": "https://www.youtube.com/channel/UCNIzL2dT2gZxQae2LHXvl0A/live",
+   "today": {
+    "video_id": "MTxMyMyiPLo",
+    "title": "02-01-2027 || Chandi Homam - Srisaila Devasthanam || Paroksha Seva || SrisailaTv",
+    "published": "2027-01-02T05:36:00Z"
+   },
+   "latest": {
+    "video_id": "MTxMyMyiPLo",
+    "title": "02-01-2027 || Chandi Homam - Srisaila Devasthanam || Paroksha Seva || SrisailaTv",
+    "published": "2027-01-02T05:36:00Z"
+   },
+   "live": {
+    "video_id": "mtu4OtVcABI",
+    "title": "Srisaila TV"
+   },
+   "clips": [
+    {
+     "video_id": "MTxMyMyiPLo",
+     "title": "02-01-2027 || Chandi Homam - Srisaila Devasthanam || Paroksha Seva || SrisailaTv",
+     "published": "2027-01-02T05:36:00Z"
+    },
+    {
+     "video_id": "Yod5RVsmTNU",
+     "title": "02-01-2027 || Veda Aashervachanam at Srisaila Kshetram || Srisailam || Paroksha Seva || SrisailaTv",
+     "published": "2027-01-02T04:52:39Z"
+    },
+    {
+     "video_id": "NzJq2ZPrnHY",
+     "title": "02-01-2027 || Sri Valli Devasena Subramanya Swamy Kalyanam || Paroksaha Seva Srisailam ||Srisailatv",
+     "published": "2027-01-02T04:45:57Z"
+    },
+    {
+     "video_id": "VNzM7Kb7794",
+     "title": "01-01-2027 | Sri Bhramaramba Mallikarjuna Swamyvarla Leela Kalyanam || Paroksha Seva || SrisailaTv",
+     "published": "2027-01-02T02:55:06Z"
+    },
+    {
+     "video_id": "TTrOWtHK33o",
+     "title": "02-01-2027 || Maha Mrutyunjaya Homam -Srisaila Devasthanam || Paroksha Seva || SrisailaTv",
+     "published": "2027-01-02T01:53:42Z"
+    },
+    {
+     "video_id": "Ms1QLBbJ9c4",
+     "title": "01-01-2027 || Ooyala Seva to Srisaila Sri Bhramaramba Mallikarjuna Swamyvaru || Srisailatv",
+     "published": "2027-01-02T01:36:31Z"
+    },
+    {
+     "video_id": "vdUBhs1StIA",
+     "title": "01-01-2027 || Sri Valli Devasena Subramanya Swamy Kalyanam || Paroksaha Seva Srisailam ||Srisailatv",
+     "published": "2027-01-01T18:41:07Z"
+    }
+   ],
+   "timings": {
+    "open": "06:00",
+    "morning": [
+     {
+      "name": "Suprabhatam",
+      "time": "03:30"
+     },
+     {
+      "name": "Maha Mangala Harathi",
+      "time": "04:30"
+     }
+    ],
+    "evening": [
+     {
+      "name": "Pradoshakala Maha Mangala Harathi",
+      "time": "17:30"
+     }
+    ],
+    "note": "From the Devasthanam's own seva descriptions (Suprabhatam 03:30, Maha Mangala Harathi 04:30, evening Maha Mangala Harathi 17:30) and FAQ (darshan from 06:00). Older secondary sites give Suprabhatam 05:00 and evening harathi 17:20-18:00, a 15:30-16:30 break and 22:00 closing; the official site gives Ekantha Seva at both 21:00 and 22:30, so close is left out.",
+    "source": "https://www.srisailadevasthanam.org/",
+    "confidence": "official"
+   },
+   "photos": [],
+   "photo_credit": ""
+  },
+  {
+   "id": "naina-devi",
+   "name": "Shri Naina Devi Ji",
+   "deity": "Mata Naina Devi",
+   "city": "Bilaspur",
+   "state": "Himachal Pradesh",
+   "region": "north",
+   "categories": [
+    "shakti-peeth",
+    "devi"
+   ],
+   "channel_id": "UCeHrvDbvedJ6b_RPJWmQJFw",
+   "website": "",
+   "needs_check": false,
+   "channel_url": "https://www.youtube.com/channel/UCeHrvDbvedJ6b_RPJWmQJFw",
+   "live_url": "https://www.youtube.com/channel/UCeHrvDbvedJ6b_RPJWmQJFw/live",
+   "today": {
+    "video_id": "_9nJVE7hfUk",
+    "title": "🟢 लाईव दर्शन माता श्री नयना देवी जी, जिला  बिलासपुर, हिमाचल प्रदेश",
+    "published": "2027-01-02T05:44:41Z"
+   },
+   "latest": {
+    "video_id": "_9nJVE7hfUk",
+    "title": "🟢 लाईव दर्शन माता श्री नयना देवी जी, जिला  बिलासपुर, हिमाचल प्रदेश",
+    "published": "2027-01-02T05:44:41Z"
+   },
+   "live": {
+    "video_id": "_9nJVE7hfUk",
+    "title": "🟢 लाईव दर्शन माता श्री नयना देवी जी, जिला  बिलासपुर, हिमाचल प्रदेश"
+   },
+   "clips": [
+    {
+     "video_id": "_9nJVE7hfUk",
+     "title": "🟢 लाईव दर्शन माता श्री नयना देवी जी, जिला  बिलासपुर, हिमाचल प्रदेश",
+     "published": "2027-01-02T05:44:41Z"
+    }
+   ],
+   "timings": {
+    "open": "04:00",
+    "close": "22:00",
+    "note": "Trust website: normal days 04:00-22:00; Navratras 02:00-24:00. No official aarti times found; secondary sites disagree.",
+    "source": "https://srinainadevi.com/",
+    "confidence": "official"
+   },
+   "photos": [],
+   "photo_credit": ""
+  },
+  {
+   "id": "iskcon-bangalore",
+   "name": "ISKCON Bangalore",
+   "deity": "Sri Sri Radha Krishnachandra",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "region": "south",
+   "categories": [
+    "krishna"
+   ],
+   "channel_id": "",
+   "website": "https://www.iskconbangalore.org",
+   "needs_check": false,
+   "channel_url": "",
+   "live_url": "",
+   "today": null,
+   "latest": null,
+   "live": null,
+   "clips": [],
+   "timings": null,
+   "photos": [
+    {
+     "url": "https://www.iskconbangalore.org/wp-content/uploads/2027/01/IMG-20270102-WA0015.jpg",
+     "date": "2027-01-02",
+     "caption": "",
+     "thumb": "https://www.iskconbangalore.org/wp-content/uploads/2027/01/IMG-20270102-WA0015-240x300.jpg"
+    },
+    {
+     "url": "https://www.iskconbangalore.org/wp-content/uploads/2027/01/IMG-20270102-WA0022.jpg",
+     "date": "2027-01-02",
+     "caption": "",
+     "thumb": "https://www.iskconbangalore.org/wp-content/uploads/2027/01/IMG-20270102-WA0022-240x300.jpg"
+    },
+    {
+     "url": "https://www.iskconbangalore.org/wp-content/uploads/2027/01/IMG-20270102-WA0019.jpg",
+     "date": "2027-01-02",
+     "caption": "",
+     "thumb": "https://www.iskconbangalore.org/wp-content/uploads/2027/01/IMG-20270102-WA0019-240x300.jpg"
+    },
+    {
+     "url": "https://www.iskconbangalore.org/wp-content/uploads/2027/01/IMG-20270102-WA0018.jpg",
+     "date": "2027-01-02",
+     "caption": "",
+     "thumb": "https://www.iskconbangalore.org/wp-content/uploads/2027/01/IMG-20270102-WA0018-240x300.jpg"
+    },
+    {
+     "url": "https://www.iskconbangalore.org/wp-content/uploads/2027/01/IMG-20270102-WA0020.jpg",
+     "date": "2027-01-02",
+     "caption": "",
+     "thumb": "https://www.iskconbangalore.org/wp-content/uploads/2027/01/IMG-20270102-WA0020-240x300.jpg"
+    },
+    {
+     "url": "https://www.iskconbangalore.org/wp-content/uploads/2027/01/IMG-20270102-WA0021.jpg",
+     "date": "2027-01-02",
+     "caption": "",
+     "thumb": "https://www.iskconbangalore.org/wp-content/uploads/2027/01/IMG-20270102-WA0021-240x300.jpg"
+    },
+    {
+     "url": "https://www.iskconbangalore.org/wp-content/uploads/2027/01/IMG-20270102-WA0023.jpg",
+     "date": "2027-01-02",
+     "caption": "",
+     "thumb": "https://www.iskconbangalore.org/wp-content/uploads/2027/01/IMG-20270102-WA0023-240x300.jpg"
+    },
+    {
+     "url": "https://www.iskconbangalore.org/wp-content/uploads/2027/01/IMG-20270102-WA0017.jpg",
+     "date": "2027-01-02",
+     "caption": "",
+     "thumb": "https://www.iskconbangalore.org/wp-content/uploads/2027/01/IMG-20270102-WA0017-240x300.jpg"
+    }
+   ],
+   "photo_credit": "ISKCON Bangalore (iskconbangalore.org)"
+  },
+  {
+   "id": "iskcon-chowpatty",
+   "name": "ISKCON Chowpatty",
+   "deity": "Sri Sri Radha Gopinath",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "region": "west",
+   "categories": [
+    "krishna"
+   ],
+   "channel_id": "",
+   "website": "https://iskconchowpatty.com",
+   "needs_check": false,
+   "channel_url": "",
+   "live_url": "",
+   "today": null,
+   "latest": null,
+   "live": null,
+   "clips": [],
+   "timings": null,
+   "photos": [
+    {
+     "url": "https://cdn5.telesco.pe/file/PLbtMR1xoNt0dTKVvsygQOABw3LflMIvWc8CdmZkWbdYWrX0nvI0lJKGXxdFlTLvKXgX0htmZAnPPIcypTuiJXn19slhauPiAYjat6veTZ6vJuMeohtzikvw1VbmLPZTTK07RqTDpwihwtrlrU7OBenkar0O1NAmkg1hkD5pW9UcogE-g6So466CPXc4YGQmjRlCX2eGaMPIBxUEkcz8cRJCabOWe05B02BDn0UAEvpvOpBwUN2j53AcP3uaQwP7SncyAJgIcNwTv4NN1QLR676tdBu3oFyKSSlwcjvMp65tB5NJCGCuNds-0EAzB3KP6flFP7WJnQnnSkJYYWWdrw.jpg",
+     "date": "2027-01-02",
+     "caption": "Shringar Darshan on 2nd January 2027"
+    },
+    {
+     "url": "https://cdn5.telesco.pe/file/Tb1G3o8FJtnl-qECiJd4WblYxYz9hiJpzcl9Cl6i-29-W31cyY7lXt77jDSbWPr1qZpFcsxDCWCJI5iWd66xjQf6eTAL6uUzAIfcdzLyb-StPsnEEYQB6tqwcNFBhJ29Saex7tDFseyVnE6q2Nrsq3RhCnfJ4_VmS5nTLVwCye8uLPRE_RfhhmElRhpsxmEyoZWOlCN445uqf-s7GGJrnRQghmFFTznuPpTEPeBboV1F0bTLIRyndKApliHWqt5PStEWCreXk25TdTHwnf3kdhlYTa1WJM6uH7MRdHV4EoSbjtVW_YxYGs6oweA2x1xL9hmo0qZ8ax15uniN83Isqg.jpg",
+     "date": "2027-01-02",
+     "caption": "Shringar Darshan on 2nd January 2027"
+    },
+    {
+     "url": "https://cdn5.telesco.pe/file/buxiwO8_5Fqg_6HzSx5jFoA5Pi5do0H4lkVt-_Yfto1MJLBuKPamVWft0NEEnvYtR0-x52MIxX5XsXi95io-0nqyCOu5XYHsSHjpMRNvWZ7emg5qYw4AkI1rWCICluQD0pNBTGOOHnmrlMOG12DRXvOJTh-gsK67rv9hfkcggZXzM-zaaqMxvkLteJFD9b0jKEMWDGxdBp8XjfiqZkj3fIUV_rFSZWbVrKcs7qt8t6f3LfFLEii-Wc_-i1E75pkP-n92O_RTM7gdT_P3rfmJVISarA2bTXjfxUSzo8Ay-b3s-QmlpuX0V6ZMu6i8HfJsF8v05QyEYAgVOPhAXVIyaQ.jpg",
+     "date": "2027-01-02",
+     "caption": "Shringar Darshan on 2nd January 2027"
+    },
+    {
+     "url": "https://cdn5.telesco.pe/file/LiA8RL9yHXnBjBTO0yG3FigLkNLzFrvvhPfYyVT6xFpzt_3ceMjIwVu3ZXBJizS6VlkcJJuPOxfc9nu_uix55DpMnpf5YGCR9V4Hl5yOdhs_cjli520zWjZhPoY3mAcYshl_8HX987p8AhYlqN1o7tY7-kWrcV8EqrNIQKZ0qUfG4ieucVFinhUbi2UbvIbgKqve3lvXEluII1JfexzL6T1TbWvVk8unZQ08OM5ShNybDss8xLG1NfSmRwN9IPz0nVRrCmOdEOvDrpd_TaLtrEQ3hd8LUyNFFtMGmGZja-a7QN6EK8i2baxJWw78RAGME4OBPcUoMiw_JsYelCBFZA.jpg",
+     "date": "2027-01-02",
+     "caption": "Shringar Darshan on 2nd January 2027"
+    },
+    {
+     "url": "https://cdn5.telesco.pe/file/CxBhHcgUf5bxL8WyPGK4GQXB5u8pM1mxHDkMNcP3qKrZkCPRqZXV8ebb8-OoyfymTCCF2BDDznUmMakPFUt22BHXSof7iMrb8Ll3D7zi3TbiOtug5wdKyqd-Yq__lua-u6w-zC5O1gOW7ZVib3nR_pNj47y8VwdicQcKtsGdZIFFGoKySyucDjK_zNwOkfEOTUFCZseCGVNyR9c4--IYG4-DZLBSBZpR_wqYmnXDNrCSHtvAxiIBYL0LbYbTI14Ubam0BIMIhyIvcyx-amcraRDFDL2ziepqaQg41Bw18Uibr82N9XSrwjMjoUpLc5IwRAb927uh0aG4TdOdsxUdZQ.jpg",
+     "date": "2027-01-02",
+     "caption": "Shringar Darshan on 2nd January 2027"
+    },
+    {
+     "url": "https://cdn5.telesco.pe/file/a2LDrskW2-wL1-wxhH53rBNe0pKlHAW5TxTQaJiAm050vB1D7wm2iq0oJ7Xjd2Mp8okoKFb1j7YnQOOrbiOCuLNckJ3ARDt818KedWVGRNQpfJd39grdMCGfh3_LfF1XTDJpcbFkdtvJleWEq1aNa6A5xAC4H7w16Dvg4zCdYloxfpiriX5L2AalMvCAzod0IghB11SjJNfTtJm8FO9eYPJRlOs8X-0cetLtkKYrbXfCzAZSTMXV3GPRfSpGAgPdVyW32S4WJ6Ex-M30Yd2zjrXdC1M7AioC4QBiCBTN64S4gp8T8slWX6PkesCmsEmXGUPSrXkWV-CYrFNLyVwuig.jpg",
+     "date": "2027-01-02",
+     "caption": "Shringar Darshan on 2nd January 2027"
+    },
+    {
+     "url": "https://cdn5.telesco.pe/file/QKoH31LZiHwfXtUP9GjIRNTs2_gWGLTAV8Yd_7wnDDGyYb66qIaNOXgS4GRm3Zi4I4soT8FRw6ZcJpeaFymLtL8KCCyKOcd2-UZZh9PVR4ugrtMx5xlsd2FcAgXWQvxWKvsOM9aVfGGVpVvG8e9rQ6YQCsokbY4HOQEpz6RDM9rF3jLRYrY1jrjYf4kYHqZBL95cHKAqCDWi4hUNq9oq7UGaXxpRhalFwBhYTeq-VLIIk7CNw_oB-WuFta3CHlgwTNb0NHerm5U0-seczbpcnxUofqUmwz9uT89r9aXuWYHnKQ1JOcRE9850RX7lmsOb2tk0airdqcXJL8aN3bzF5A.jpg",
+     "date": "2027-01-02",
+     "caption": "Shringar Darshan on 2nd January 2027"
+    },
+    {
+     "url": "https://cdn5.telesco.pe/file/Rd9NTTVzVhwQ3ih_GAY_4YVXfUVrLloRlLQtEg4N_5XN6bjSQ2JOF3_Eg78ab7mE3I6ePJIKdxDGWi48jMNyKQAZt8F6qk44nWBNEPECXmCsRjvCzILszDl7DNskG7Z1Tv0jzGVUOmFw_0ch1Ms3N_R7IioaVJ1ZlZ3ItEPQd74nSiGlT6V-hxRus0g9hL-l7oB15F5W-0avcyBd6q_unL9IBGL3rtWHmxXdrRS8Qezd5LJclv13XPOrlzAjGEbjW5umFZsXzOSoVPKoXZV5sBWFUkPrYwaQoHbMlmtq9HzrQOLR_T67LetmPRTvWc_JvY1NM8jxbsjJx7z-bX3hbQ.jpg",
+     "date": "2027-01-02",
+     "caption": "Shringar Darshan on 2nd January 2027"
+    }
+   ],
+   "photo_credit": "ISKCON Chowpatty, Sri Sri Radha Gopinath Temple, Mumbai"
+  },
+  {
+   "id": "dagdusheth-ganpati",
+   "name": "Shrimant Dagdusheth Halwai Ganpati",
+   "deity": "Lord Ganesha",
+   "city": "Pune",
+   "state": "Maharashtra",
+   "region": "west",
+   "categories": [
+    "ganesh"
+   ],
+   "channel_id": "UCFUYpQptYcTT_IKWf2GlESg",
+   "website": "https://www.dagdushethganpati.com",
+   "needs_check": false,
+   "channel_url": "https://www.youtube.com/channel/UCFUYpQptYcTT_IKWf2GlESg",
+   "live_url": "https://www.youtube.com/channel/UCFUYpQptYcTT_IKWf2GlESg/live",
+   "today": {
+    "video_id": "xNf9eefAACI",
+    "title": "श्रीमंत दगडूशेठ हलवाई गणपती मंदिर, पुणे LIVE DARSHAN | सुप्रभातम आरती | 02 जानेवारी 2027 #aarti",
+    "published": "2027-01-01T17:02:09Z",
+    "ads": false,
+    "ads_checked": "2027-01-01T17:10:01Z"
+   },
+   "latest": {
+    "video_id": "xNf9eefAACI",
+    "title": "श्रीमंत दगडूशेठ हलवाई गणपती मंदिर, पुणे LIVE DARSHAN | सुप्रभातम आरती | 02 जानेवारी 2027 #aarti",
+    "published": "2027-01-01T17:02:09Z",
+    "ads": false,
+    "ads_checked": "2027-01-01T17:10:01Z"
+   },
+   "live": null,
+   "clips": [],
+   "timings": null,
+   "photos": [],
+   "photo_credit": ""
+  },
+  {
+   "id": "tuljabhavani",
+   "name": "Shri Tuljabhavani Mandir",
+   "deity": "Maa Tulja Bhavani",
+   "city": "Tuljapur",
+   "state": "Maharashtra",
+   "region": "west",
+   "categories": [
+    "shakti-peeth",
+    "devi"
+   ],
+   "channel_id": "UCZnQxy86K-kAdO4uLGPKaVg",
+   "website": "https://shrituljabhavani.org",
+   "needs_check": false,
+   "channel_url": "https://www.youtube.com/channel/UCZnQxy86K-kAdO4uLGPKaVg",
+   "live_url": "https://www.youtube.com/channel/UCZnQxy86K-kAdO4uLGPKaVg/live",
+   "today": {
+    "video_id": "PjXS0KZ_614",
+    "title": "तुळजापूर निवासिनी जगदंबा मातेचे आजचे मोहक कृपा दर्शन",
+    "published": "2027-01-01T08:34:03Z",
+    "ads": false,
+    "ads_checked": "2027-01-02T11:36:38Z"
+   },
+   "latest": {
+    "video_id": "PjXS0KZ_614",
+    "title": "तुळजापूर निवासिनी जगदंबा मातेचे आजचे मोहक कृपा दर्शन",
+    "published": "2027-01-01T08:34:03Z",
+    "ads": false,
+    "ads_checked": "2027-01-02T11:36:38Z"
+   },
+   "live": null,
+   "clips": [],
+   "timings": null,
+   "photos": [],
+   "photo_credit": ""
+  },
+  {
+   "id": "udupi-krishna",
+   "name": "Udupi Shri Krishna Matha",
+   "deity": "Sri Krishna",
+   "city": "Udupi",
+   "state": "Karnataka",
+   "region": "south",
+   "categories": [
+    "krishna"
+   ],
+   "channel_id": "UCU8sH35SG9r0uZOY6aLb2mw",
+   "website": "https://shrikrishnamatha.org",
+   "needs_check": false,
+   "channel_url": "https://www.youtube.com/channel/UCU8sH35SG9r0uZOY6aLb2mw",
+   "live_url": "https://www.youtube.com/channel/UCU8sH35SG9r0uZOY6aLb2mw/live",
+   "today": {
+    "video_id": "QfaWGUxaNfI",
+    "title": "Udupi Shree Krishna Mukhyaprana Darshana - 02/01/27 #udupi #shrikrishna #shrikrishnamatha",
+    "published": "2027-01-02T10:49:42Z"
+   },
+   "latest": {
+    "video_id": "QfaWGUxaNfI",
+    "title": "Udupi Shree Krishna Mukhyaprana Darshana - 02/01/27 #udupi #shrikrishna #shrikrishnamatha",
+    "published": "2027-01-02T10:49:42Z"
+   },
+   "live": null,
+   "clips": [
+    {
+     "video_id": "QfaWGUxaNfI",
+     "title": "Udupi Shree Krishna Mukhyaprana Darshana - 02/01/27 #udupi #shrikrishna #shrikrishnamatha",
+     "published": "2027-01-02T10:49:42Z"
+    }
+   ],
+   "timings": null,
+   "photos": [],
+   "photo_credit": ""
+  },
+  {
+   "id": "jhandewalan",
+   "name": "Jhandewala Devi Mandir",
+   "deity": "Maa Jhandewali",
+   "city": "New Delhi",
+   "state": "Delhi",
+   "region": "north",
+   "categories": [
+    "devi"
+   ],
+   "channel_id": "UCIJRBcw5zjonzYSUXrunsVw",
+   "website": "https://jhandewalamandir.org",
+   "needs_check": false,
+   "channel_url": "https://www.youtube.com/channel/UCIJRBcw5zjonzYSUXrunsVw",
+   "live_url": "https://www.youtube.com/channel/UCIJRBcw5zjonzYSUXrunsVw/live",
+   "today": {
+    "video_id": "yUU0_j5OSPI",
+    "title": "Jhandewala Devi Mandir Live Darshan | भोग आरती | 02 जनवरी 2027",
+    "published": "2027-01-02T07:02:27Z"
+   },
+   "latest": {
+    "video_id": "yUU0_j5OSPI",
+    "title": "Jhandewala Devi Mandir Live Darshan | भोग आरती | 02 जनवरी 2027",
+    "published": "2027-01-02T07:02:27Z"
+   },
+   "live": null,
+   "clips": [
+    {
+     "video_id": "yUU0_j5OSPI",
+     "title": "Jhandewala Devi Mandir Live Darshan | भोग आरती | 02 जनवरी 2027",
+     "published": "2027-01-02T07:02:27Z"
+    },
+    {
+     "video_id": "gzFE-F9lzk8",
+     "title": "Jhandewala Devi Mandir Live Darshan | प्रातः काल श्रृंगार आरती | 02 जनवरी 2027",
+     "published": "2027-01-02T04:07:15Z"
+    },
+    {
+     "video_id": "5ZZfvfYGmqY",
+     "title": "Jhandewala Devi Mandir Chowki Live | श्री अर्जुन सूरी जी | 01 जनवरी 2027",
+     "published": "2027-01-01T21:51:12Z"
+    }
+   ],
+   "timings": null,
+   "photos": [],
+   "photo_credit": ""
+  },
+  {
+   "id": "iskcon-london",
+   "name": "ISKCON London (Soho)",
+   "deity": "Sri Sri Radha Londonishvara",
+   "city": "London",
+   "state": "United Kingdom",
+   "region": "international",
+   "categories": [
+    "krishna"
+   ],
+   "channel_id": "",
+   "website": "https://iskcon.london",
+   "needs_check": false,
+   "country": "United Kingdom",
+   "channel_url": "",
+   "live_url": "",
+   "today": null,
+   "latest": null,
+   "live": null,
+   "clips": [],
+   "timings": null,
+   "photos": [
+    {
+     "url": "https://cdn4.telesco.pe/file/aW4YzxqKHBPqyTzc9i8IzVprmieF9rjXYTVKDpjxCKImRwzuYAddRCn1T81mJ71mcmYqDCwrue0RaHnbwXZyCNA4P3W6s9nbwQHMf_x26ANlHRiHXrB_dQbOJfDDurvgIXbTYag-UBHizlSz6R8jMfpGd_uE6H7ZMv_ZDosqsJsB-34EOCB24MNh3OwNKSTQictcafj96ernwCfu0qmLWt-FYYPyNcVzTI43rYPRAPg9X2sDIQVJz_81ZgMDcQbVmIHQ6652odOXx-n8oR6uQmT1x1JSTcVJ5v_33Sgk0-hEvn304k0Adm_4qW1umQrbyeFyRedVK2C51XQfiiBc3A.jpg",
+     "date": "2027-01-02",
+     "caption": "Darshan 02.01.27 - Orange with parrots outfits Todays Darshan Album is now available to view and download on the ISKCON "
+    },
+    {
+     "url": "https://cdn4.telesco.pe/file/v24W3Jhp2qUHBXXxPcpUtjJaD7cAOodk892aQb5lPY8oa3msi2UrWkGrH_7VPUiDFDdMx0RlX9qGm9_ULPS0GPYTMo7M6xGfGFSyOsHvpEdpYXpKTBc_u1KFZJvTh9KEZ0PEiZXYmkfMd_8rl5pNi6LpfLP3aVAFQqjPZebWb0laBKJaKJK-A2pOd7aXnpXtvMnzgUIwvPMiauS3ewklEf97qjf06BxBvU15ep7uXLsaPLwxe8m9Wg90COl1QnkF-aX1tqHH6VVcbsBajP4gJGUG4QJ7PwswwKBjJavzl3fobPlv6Iu_rrHINesjETzHkm4lZ9e-gd8vpN0ctMFM-g.jpg",
+     "date": "2027-01-02",
+     "caption": "Darshan 02.01.27 - Orange with parrots outfits Todays Darshan Album is now available to view and download on the ISKCON "
+    },
+    {
+     "url": "https://cdn4.telesco.pe/file/o_Om7jOTl6kq7HFWJMNLb-o3E8fIU0pNhUSP8yqcGB-EEKFmEDPRiqhojX69RsUaSUFuGj7MHK3qVTpDOJEzEKaXvwjewy9iSsUMak4YGw_ODxsg6bpdzX2MPn3U4yHZyL8MPW3GCnYYi687z6SBNax5F8B43PyfY4AqG-_FFJWaqT9yjb8cgH2YFddjtBArCmm0mFgtxwyqrugEhqwpd3gCRZxN-_eiKGvf-AMxkQ2P7d9cxryci1X9tPdunFpPbMRYjoQlLWWQf12szj0ddCL_-SfzPM7LwFRxWStS7UjnHY0UTm54-ANPVLxjRgk8VBHdHGCfYkgsg2i4xzDcaQ.jpg",
+     "date": "2027-01-02",
+     "caption": "Darshan 02.01.27 - Orange with parrots outfits Todays Darshan Album is now available to view and download on the ISKCON "
+    },
+    {
+     "url": "https://cdn4.telesco.pe/file/QAW2Uwus9lzw-CRKzbVh2lec6lXxl91D8DqFxmV9tTQSLaWKD-u39CXlOst9U25WAdpkJ21Dt1IXU549SXcmYdHuOw9OkdXeojgaHe0HueHmHsqknCd2oZ8tOq1rqsxjkfYQ39261b5w9LnRZgzWLm_LT39NFX4FzINh5TgQFu4FPnhDtjJ50taZgMF9CN2U4UpboW97VGUsI_qaVC56HTp9a0N5UZEWa33saf-KiNdo_8CBslhLu_UGOLVkJXIy-KWwnC3oFpQQuEP7G1nXZKdbsER0w6M9zWX14QT08Sr4lwGoofuA_L3uXD-Sfxbm06RfNrcGCSlBRl_OC8NHpQ.jpg",
+     "date": "2027-01-02",
+     "caption": "Darshan 02.01.27 - Orange with parrots outfits Todays Darshan Album is now available to view and download on the ISKCON "
+    },
+    {
+     "url": "https://cdn4.telesco.pe/file/grTnKvFRcm_aFHNlx_0yXEoNSDPUVMxjltdpnHRSaE8aYdpBQVS2S4J-hoOXoTOPoSnjF2lQjpvt9J8nsT9lTHI5kbinIhdJdqMLItp9v5PqjeYyfXhpLQzi99Q009Fi_GjaiIp1_E-3meHz21pUqGzyMEiP3bU2WyKbml3TIaNChgZpMHkaxGg8bClTBIu4sSOflUqYMHMJUGESZMQ3M0eYOCDkcmKsKWn-hl6czb3OaZudoMieAsycJS9FyqUtDTYX7djM0GWXMwjSU4unMLIyB4bbC1UkqGTCUvHqH5JXbjaT39SKKvbrCCmtwcev7UKeGnyR8ClwbFTwUS_9GQ.jpg",
+     "date": "2027-01-02",
+     "caption": "Darshan 02.01.27 - Orange with parrots outfits Todays Darshan Album is now available to view and download on the ISKCON "
+    },
+    {
+     "url": "https://cdn4.telesco.pe/file/JMRvA72Ib7RfEpZ-SVjOD4IA2gPlMfwKcdP8iE9cTb-sbjJIHVdcmlHpD8DGH4GPF6CkV5al5jFoIER8E6YWXrvUHWDYx9UI9IVyxO04VkKEm5gIP7JIdi0C86Mu_Bs8_5Sms3UmoWOT-dr64a593UhnSfyGPbML8QGiad8jKWKXxxowigRMuYwfVwW-tt8ZShlL1G_2P-NXDLDpHvWM-QOA-VlOIqihtT1qNnJL4YLXczZ4dz5BKIC0KpgJisT25M_qJWswAhTCtPyj-sjUw3svYlXRqNXCnH9ByogMoDj--lYV3DkmfCcTU4x7fMYUja1LLSDpk0URXm_vUIn9UQ.jpg",
+     "date": "2027-01-02",
+     "caption": "Darshan 02.01.27 - Orange with parrots outfits Todays Darshan Album is now available to view and download on the ISKCON "
+    },
+    {
+     "url": "https://cdn4.telesco.pe/file/mvOfQt_WwvAaxqltwQcW0a9fRdGwbPZgKoiBNkrPjwiiO_L-7lTH9uJ8S0ja5mDIcmNr3RH7OpkAmluDimmSK4wnS9RTlFPQPQBMxRZbD-pPDt8-SUuJBD5KF4F4yd4MtsVBMw1mv0bQGdZ6O7p-vIZl3lAKqsWaiKfjYXcwaalu-iMC9NtVMNHK5jpfNb8Ii39trGBzHTqT2fSRrhh8ufxeiW1CS_uBFqOTXtBQ-U0AdcpjdQdmH5mLVntTflrARYDYhPpo2MPhzMIP-NPcHe2f2cPcMbICZn8SiyDLrZHKtVJwcGh03-NaokJXqh3xxhxHYmVYta_vDxevyPb5hQ.jpg",
+     "date": "2027-01-02",
+     "caption": "Darshan 02.01.27 - Orange with parrots outfits Todays Darshan Album is now available to view and download on the ISKCON "
+    },
+    {
+     "url": "https://cdn4.telesco.pe/file/N0mKoimoqDx_YV979S_mAvSTtPVIbmmPBroUTeOS8OdRJqPAQeH7xRx2EAkmB3oK6u333KjXz3KASJOtsONp1zqLn2XdL-xTpek6cZmTd4Et9g-xr9KT3OVnsTnVAMd9ie-Je1GdHiB8Od3eRcwU4C_-8J2o7lJCkG6QDJ3hiAo492Dc6TnexAH35U9w-zeLwphoAruvLYgSbjcBQvclVl8IMzgsC6xS1Fjrsg9buD2pYHM2J1PXVzEvMA9Z6SViLblbtOf96BfajC1jB273-SP4Zehhu65dIpGw4Ev5dcuif2h7sJv94POh259nR6-C8FQxz--iEhpqgaILk7B80A.jpg",
+     "date": "2027-01-02",
+     "caption": "Darshan 02.01.27 - Orange with parrots outfits Todays Darshan Album is now available to view and download on the ISKCON "
+    }
+   ],
+   "photo_credit": "ISKCON London, Radha-Krishna Temple, Soho"
+  },
+  {
+   "id": "baps-neasden-london",
+   "name": "BAPS Shri Swaminarayan Mandir, Neasden",
+   "deity": "Bhagwan Swaminarayan",
+   "city": "London",
+   "state": "United Kingdom",
+   "region": "international",
+   "categories": [
+    "saints"
+   ],
+   "channel_id": "",
+   "website": "https://londonmandir.baps.org",
+   "needs_check": false,
+   "country": "United Kingdom",
+   "channel_url": "",
+   "live_url": "",
+   "today": null,
+   "latest": null,
+   "live": null,
+   "clips": [],
+   "timings": null,
+   "photos": [
+    {
+     "url": "https://londonmandir.baps.org/wp-content/themes/BAPS/images/daily-murti/20270102/ddm_02.jpg",
+     "date": "2027-01-02",
+     "caption": ""
+    },
+    {
+     "url": "https://londonmandir.baps.org/wp-content/themes/BAPS/images/daily-murti/20270102/ddm_c_02.jpg",
+     "date": "2027-01-02",
+     "caption": ""
+    },
+    {
+     "url": "https://londonmandir.baps.org/wp-content/themes/BAPS/images/daily-murti/20270102/gm_02.jpg",
+     "date": "2027-01-02",
+     "caption": ""
+    },
+    {
+     "url": "https://londonmandir.baps.org/wp-content/themes/BAPS/images/daily-murti/20270102/gm_c_02.jpg",
+     "date": "2027-01-02",
+     "caption": ""
+    },
+    {
+     "url": "https://londonmandir.baps.org/wp-content/themes/BAPS/images/daily-murti/20270102/hkm_02.jpg",
+     "date": "2027-01-02",
+     "caption": ""
+    },
+    {
+     "url": "https://londonmandir.baps.org/wp-content/themes/BAPS/images/daily-murti/20270102/hkm_c_02.jpg",
+     "date": "2027-01-02",
+     "caption": ""
+    },
+    {
+     "url": "https://londonmandir.baps.org/wp-content/themes/BAPS/images/daily-murti/20270102/sr_02.jpg",
+     "date": "2027-01-02",
+     "caption": ""
+    },
+    {
+     "url": "https://londonmandir.baps.org/wp-content/themes/BAPS/images/daily-murti/20270102/sp_02.jpg",
+     "date": "2027-01-02",
+     "caption": ""
+    }
+   ],
+   "photo_credit": "BAPS Shri Swaminarayan Mandir, London (Neasden Temple)"
+  },
+  {
+   "id": "baps-abu-dhabi",
+   "name": "BAPS Hindu Mandir, Abu Dhabi",
+   "deity": "Bhagwan Swaminarayan",
+   "city": "Abu Dhabi",
+   "state": "United Arab Emirates",
+   "region": "international",
+   "categories": [
+    "saints"
+   ],
+   "channel_id": "",
+   "website": "https://www.mandir.ae",
+   "needs_check": false,
+   "country": "United Arab Emirates",
+   "channel_url": "",
+   "live_url": "",
+   "today": null,
+   "latest": null,
+   "live": null,
+   "clips": [],
+   "timings": null,
+   "photos": [
+    {
+     "url": "https://cdn4.telesco.pe/file/cVQ0eu6yLzmy8F0a6MPHPZhorcbqTj79Pqc93w0pFHA0go03CTdtnNf7pNWOcuAAaXNq13KANv4oWtbATSQfwzVthdiUb6ZY9ZB2_AgQ7yhQc6Cu0YFHc0QbbgQOCHdGnXx98danpIVv0MgaSgGdiGaRvz3Wp4xFQ7wnyE5tMtLRd3918RS5X4v6dP608LjiN0aBOtp28gV4c_InG3pFgr1-RdLG15XaWPhH7vvRolW_sxfNBDEN4E6HHPyjfxu92EiJHFJJn_KMuVJn8Mf51YCqC8r02YOQRItstBCaGwUfe1HymG91DAvYQrZailPwN3hNFsr4nvkA0BCdDLQdDw.jpg",
+     "date": "2027-01-02",
+     "caption": "Murti Darshan January 02, 2027 Magshar Vad Dasham Samvat 2083"
+    },
+    {
+     "url": "https://cdn4.telesco.pe/file/jUQyMPGI-VGwjuWrmBRhGdgP1xkCXjiKJBIMdvycz3n_fwj18kYd_lszu377xZstVD0fKgIvTKTDo2xGwi-pZ3aXP9n_YQp0ySC_3ga-ApcZQ-LCThN0ofESt9XTQv6zeH5O2XTqpn8a-pWAINUjtRLWKFxxvwqnPlzsa32lFATsuiU_x489G9uvJl0oZMtWScC465dA9pMwd2qsUWN6Y0YxpBfWYCUm_IccjGpV26l3vC61dC-AV3dNtZgYlpdraZ3QzFFgZkVBmlzLnkqmMXoJpTDm9p6jJwbMgCEwRojDcYZPsp5D3vl9Myo6b-4NAiTWqT5mpacjXKuF-diW7Q.jpg",
+     "date": "2027-01-02",
+     "caption": "Murti Darshan January 02, 2027 Magshar Vad Dasham Samvat 2083"
+    },
+    {
+     "url": "https://cdn4.telesco.pe/file/uEB3SW7an6-aZB9FVbuzV8ob1A9nmrhxOHdutiFNRHplMa6LwBlCgA8oFl8AZJdIIy2bFyEEP2glyIR-KtNf6b4lAjBJk8sU7j2EegNlcJ82K5kgn-SP53iFOuPdKmfDGT9qCvYWevLMKOV7hVl5Gl3nYZ6ZvQMojfCx-VMh1ulNKlUCd_k-WlCN5RtnMBHtyTBYprAw_R02b5Hq2eakktLVnVaWjv1LPeR6yH9DiAb7rziAHKxOlej9zu8jH_z9da_E5mOUqNAirx7m5KHk6gO2EWR9uDwXw6J36LHYwuvgMeSU7AEs4WXW6rLENu8jsB8JvFeYZd_E40IzeU3Ujw.jpg",
+     "date": "2027-01-02",
+     "caption": "Murti Darshan January 02, 2027 Magshar Vad Dasham Samvat 2083"
+    },
+    {
+     "url": "https://cdn4.telesco.pe/file/ta5MBoOkIAX2JdGqECU3zhZ3JU1af1pxhbXZLqCS9RlZgaMgF517J4i30Qa0jv3BUNbbCBokGGo1ebG2WajBa3jkseKjptkD1kObFuSRQBu2658Pz83Igt_duRSHs3kBEd2LFDCkfnEdmy_LDO2IK0dSek42l3bmC-uRK4p414NmY6Hzwf9rve1OdkpyqfZNy7TQXri6qy2x9ovWo5E6bYiW2ZncdNVvUXd2A5oOGX8XdovsEsfJKwA2n_NS0PZ33D6R9i2G55UyssXWqqop0kO4vVXxYbMWssch7EG_vGug1-xHASJNCFHm7VdCHWbYQDVCDLxOXifUG025slJQGw.jpg",
+     "date": "2027-01-02",
+     "caption": "Murti Darshan January 02, 2027 Magshar Vad Dasham Samvat 2083"
+    },
+    {
+     "url": "https://cdn4.telesco.pe/file/mtf8qZ1p8JDd4UfNWFzTThab8yehjjCyxSCjglqPK5RC1ikwUJDjd1vWrAmahwkhJ5VejUo5OAdt75z_ARYV50ah-dw-I7F4yd7gkgFh4Y7sjal07rAagKUNDMBUEmvyIFblg11W2DQ14CEDBSn3CBGyCsGx4336IjyHNDj4i7nmowUYJc_NvjC_GOiWn-QC5nktY3DxGdGa7zBsNSIZT6cd_UxfW1e5tOiqBlQaufdhfrIf-NjWIxM6dS3QikNZ45Kq0ZH9k5Qa0B8ESWiy8GaNsULXQI1dgiIhtW1451oBvbqEoCi49oE_IvFG6Sj0XZp6cYxjI9xavTI4NUHDnA.jpg",
+     "date": "2027-01-02",
+     "caption": "Murti Darshan January 02, 2027 Magshar Vad Dasham Samvat 2083"
+    },
+    {
+     "url": "https://cdn4.telesco.pe/file/FvmQhR5C7EMpv9WVFBwE21J1P5XHoMUHcwGdVwn69e2A_Yjr0ad_Ni8ci4Wry_TcF3ZZYXDJTtszanEE7qQYkaTAKcG3gCQPMp3SoOIu-gP5TZBLze-CpCHugoayGLCBhPr6BTUfK7LNQYmB6LDPcLGKHcUddp768B8StqlcG8FJAnc27i5WdE_9X_v3jkkgbWCeFdm9jfZqoHyJoC-Y3l9HX6zw8FRGgWcpfPhZO-ccRboX0_z_qT60HHpWnQ_d3Z0WvuS6Untt-C5Ix67hNbTc0l9mASYsM0NoyDxEn2lApK1Z0uA2ATw0OV_AgPOHconyacw9XDijz0TKHxcMKw.jpg",
+     "date": "2027-01-02",
+     "caption": "Murti Darshan January 02, 2027 Magshar Vad Dasham Samvat 2083"
+    },
+    {
+     "url": "https://cdn4.telesco.pe/file/JvC9JU-B3yppE1PO2XW_tupWsZRF3TTibBmmaK4GW8UmdmCCTJ8E6y_p_KwzsbogB3sNs8pjcaiomr6ge0CjF8HiSs0FulXbaTiBc4wlFXPbu2gGVuvfQGldl2w_1WFMNCmp1dbg9hWAY41ZSpKcwOB0DgIcJIGWu1c3tSvbQ6Dqgwl-yP6rG-QLRJoxIzmop-PU2wxSAar3NIAyZC-pVD5Bh0nQ0f3ZosDmefEE74aHNpcmQuXuls1xRzb7jyFJhd86Lf0GnjuFNMxMGf9VX6SSQqcblky4v82-eZenbud6PfMCfBCZmsBatE_atwDQPyfp57GhlrekoIWC0r58DQ.jpg",
+     "date": "2027-01-02",
+     "caption": "Murti Darshan January 02, 2027 Magshar Vad Dasham Samvat 2083"
+    }
+   ],
+   "photo_credit": "BAPS Hindu Mandir, Abu Dhabi"
+  }
+ ]
+}

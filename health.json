@@ -1,0 +1,9 @@
+{
+ "checked_at": "2027-01-02T12:05:52Z",
+ "problems": {
+  "ads check": {
+   "problem": "Ads unknown for 98 videos: YouTube's watch page may be asking for sign-in; those videos open on YouTube",
+   "since": "2027-01-01T19:08:36Z"
+  }
+ }
+}
